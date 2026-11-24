@@ -8,7 +8,8 @@
 :book_title: On the Five Regular Bodies
 :book_subtitle: Libellus de Quinque Corporibus Regularibus — Critical Latin, 1509 Vernacular & First Complete English Edition
 :author: Piero della Francesca
-:year: c. 1482–1492
+:year: 1482
+:year_label: ca. 1482–1492
 :tracks: English: index | Latin: title-la
 :excerpt: Piero della Francesca's landmark Renaissance treatise uniting classical Euclidean stereometry with abacus radical algebra, mutual Platonic inscriptions, and Archimedean solids.
 
