@@ -1,0 +1,333 @@
+{
+  "schema": "photon.card.v1",
+  "site": {
+    "org": "geometor",
+    "org_name": "GEOMETOR",
+    "repo": "piero",
+    "repo_name": "piero",
+    "title": "Piero della Francesca",
+    "base_url": "https://geometor.github.io/piero",
+    "github_url": "https://github.com/geometor/piero",
+    "emblem": "https://geometor.github.io/piero/_static/medallion.svg"
+  },
+  "cards": {
+    "about/index": {
+      "id": "about/index",
+      "docname": "about/index",
+      "type": "article",
+      "title": "About",
+      "url": "https://geometor.github.io/piero/about/",
+      "description": "geometor.piero is developed and maintained by phiarchitect as part of the GEOMETOR organization.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image_alt": "About"
+    },
+    "bibliography": {
+      "id": "bibliography",
+      "docname": "bibliography",
+      "type": "article",
+      "title": "Bibliography",
+      "url": "https://geometor.github.io/piero/bibliography.html",
+      "description": "Piero della Francesca, Libellus de Quinque Corporibus Regularibus.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image_alt": "Bibliography",
+      "labels": [
+        "bibliography",
+        "cite-primary-work"
+      ]
+    },
+    "changelog": {
+      "id": "changelog",
+      "docname": "changelog",
+      "type": "article",
+      "title": "changelog",
+      "url": "https://geometor.github.io/piero/changelog.html",
+      "description": "Initialize geometor.piero (codex archetype): Folio-verified Digital Scriptorium codex of Libellus de Quinque Corporibus Regularibus by Piero della Francesca.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image_alt": "changelog"
+    },
+    "connect": {
+      "id": "connect",
+      "docname": "connect",
+      "type": "section",
+      "title": "Connect",
+      "url": "https://geometor.github.io/piero/connect.html",
+      "description": "GEOMETOR is an open-source research and publishing initiative by phi ARCHITECT exploring constructive geometry, the divine proportion, and historical mathematical treatises.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image_alt": "Connect",
+      "labels": [
+        "connect"
+      ]
+    },
+    "demos/demo": {
+      "id": "demos/demo",
+      "docname": "demos/demo",
+      "type": "article",
+      "title": "Demo",
+      "url": "https://geometor.github.io/piero/demos/demo.html",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image_alt": "Demo"
+    },
+    "demos/index": {
+      "id": "demos/index",
+      "docname": "demos/index",
+      "type": "article",
+      "title": "Demos",
+      "url": "https://geometor.github.io/piero/demos/",
+      "description": "Executable demonstration scripts in demos/:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image_alt": "Demos"
+    },
+    "glossary": {
+      "id": "glossary",
+      "docname": "glossary",
+      "type": "article",
+      "title": "Glossary",
+      "url": "https://geometor.github.io/piero/glossary.html",
+      "description": "Open-source scholarly and symbolic engineering workspace containing geometor.piero.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image_alt": "Glossary"
+    },
+    "index": {
+      "id": "index",
+      "docname": "index",
+      "type": "project",
+      "title": "Piero della Francesca",
+      "url": "https://geometor.github.io/piero/",
+      "description": "Piero della Francesca (c. 1415–1492), master painter and geometer of Borgo Sansepolcro, bridged classical Euclidean stereometry with Renaissance perspective and abacus algebra. This archive presents his Libellus de Quinque Corporibus…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image_alt": "Piero della Francesca Medallion"
+    },
+    "log/26.319-000000/index": {
+      "id": "log/26.319-000000/index",
+      "docname": "log/26.319-000000/index",
+      "type": "log",
+      "title": "Initialize piero (codex)",
+      "url": "https://geometor.github.io/piero/log/26.319-000000/",
+      "description": "Initialized geometor.piero (codex archetype) via clerk init: Folio-verified Digital Scriptorium codex of Libellus de Quinque Corporibus Regularibus by Piero della Francesca.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image_alt": "Initialize piero (codex)",
+      "facets": {
+        "author": "phiarchitect",
+        "date": "26.319-000000",
+        "tags": [
+          "init",
+          "codex"
+        ],
+        "categories": [
+          "initialization"
+        ]
+      }
+    },
+    "log/index": {
+      "id": "log/index",
+      "docname": "log/index",
+      "type": "article",
+      "title": "Log",
+      "url": "https://geometor.github.io/piero/log/",
+      "description": "Chronological development and research log for geometor.piero.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image_alt": "Log"
+    },
+    "modules/api/src/geometor/piero/__main__/index": {
+      "id": "modules/api/src/geometor/piero/__main__/index",
+      "docname": "modules/api/src/geometor/piero/__main__/index",
+      "type": "article",
+      "title": "src.geometor.piero.__main__",
+      "url": "https://geometor.github.io/piero/modules/api/src/geometor/piero/__main__/",
+      "description": "Package entry point for python -m geometor.piero.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image_alt": "src.geometor.piero.__main__"
+    },
+    "modules/api/src/geometor/piero/app/index": {
+      "id": "modules/api/src/geometor/piero/app/index",
+      "docname": "modules/api/src/geometor/piero/app/index",
+      "type": "article",
+      "title": "src.geometor.piero.app",
+      "url": "https://geometor.github.io/piero/modules/api/src/geometor/piero/app/",
+      "description": "Command-line interface for geometor.piero.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image_alt": "src.geometor.piero.app"
+    },
+    "modules/api/src/geometor/piero/index": {
+      "id": "modules/api/src/geometor/piero/index",
+      "docname": "modules/api/src/geometor/piero/index",
+      "type": "article",
+      "title": "src.geometor.piero",
+      "url": "https://geometor.github.io/piero/modules/api/src/geometor/piero/",
+      "description": "Public package interface for geometor.piero.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image_alt": "src.geometor.piero"
+    },
+    "modules/index": {
+      "id": "modules/index",
+      "docname": "modules/index",
+      "type": "article",
+      "title": "Modules",
+      "url": "https://geometor.github.io/piero/modules/",
+      "description": "API summary for geometor.piero:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image_alt": "Modules"
+    },
+    "people/index": {
+      "id": "people/index",
+      "docname": "people/index",
+      "type": "article",
+      "title": "People",
+      "url": "https://geometor.github.io/piero/people/",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image_alt": "People",
+      "labels": [
+        "persons"
+      ]
+    },
+    "people/piero": {
+      "id": "people/piero",
+      "docname": "people/piero",
+      "type": "person",
+      "title": "Piero della Francesca",
+      "url": "https://geometor.github.io/piero/people/piero.html",
+      "description": "Primary author associated with Libellus de Quinque Corporibus Regularibus.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image_alt": "Piero della Francesca",
+      "facets": {
+        "death_year": "1492",
+        "death_year_sort": 1492,
+        "lifespan": "c. 1415–1492"
+      },
+      "labels": [
+        "person-piero"
+      ]
+    },
+    "quinque_corporibus/index": {
+      "id": "quinque_corporibus/index",
+      "docname": "quinque_corporibus/index",
+      "type": "book",
+      "title": "On the Five Regular Bodies",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/",
+      "subtitle": "Libellus de Quinque Corporibus Regularibus — Critical Latin, 1509 Vernacular & First Complete English Edition",
+      "description": "Piero della Francesca’s landmark Renaissance treatise uniting classical Euclidean stereometry with abacus radical algebra, mutual Platonic inscriptions, and Archimedean solids.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image_alt": "On the Five Regular Bodies",
+      "facets": {
+        "author": "Piero della Francesca",
+        "year": "1482",
+        "year_sort": 1482,
+        "year_label": "ca. 1482–1492",
+        "year_display": "ca. 1482–1492"
+      },
+      "labels": [
+        "quinque_corporibus-index"
+      ]
+    },
+    "quinque_corporibus/title-la": {
+      "id": "quinque_corporibus/title-la",
+      "docname": "quinque_corporibus/title-la",
+      "type": "book_title",
+      "title": "Libellus de Quinque Corporibus Regularibus",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/title-la.html",
+      "subtitle": "Petrus Burgensis (c. 1482–1492) · Cod. Urb. lat. 632",
+      "description": "Epistola Nuncupatoria (f. 1r–1v) — Dedicatio ad Guidobaldum Montefeltrinum Ducem Urbini.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image_alt": "Libellus de Quinque Corporibus Regularibus",
+      "facets": {
+        "author": "Petrus Burgensis (Piero della Francesca)"
+      },
+      "labels": [
+        "quinque_corporibus-title-la"
+      ]
+    },
+    "sources/index": {
+      "id": "sources/index",
+      "docname": "sources/index",
+      "type": "article",
+      "title": "Sources",
+      "url": "https://geometor.github.io/piero/sources/",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image_alt": "Sources",
+      "labels": [
+        "sources"
+      ]
+    },
+    "sources/vatican-urb-lat-632": {
+      "id": "sources/vatican-urb-lat-632",
+      "docname": "sources/vatican-urb-lat-632",
+      "type": "source_record",
+      "title": "Libellus de quinque corporibus regularibus (Cod. Urb. lat. 632)",
+      "url": "https://geometor.github.io/piero/sources/vatican-urb-lat-632.html",
+      "description": "Autograph Vatican manuscript Cod. Urb. lat. 632 alongside Girolamo Mancini’s 1915 Lincei edition.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image_alt": "Libellus de quinque corporibus regularibus (Cod. Urb. lat. 632)",
+      "facets": {
+        "author": "Piero della Francesca",
+        "year": "1480",
+        "year_sort": 1480,
+        "year_display": "1480",
+        "era": "DigiVatLib IIIF",
+        "site_url": "https://digi.vatlib.it/view/MSS_Urb.lat.632",
+        "languages": [
+          "Latin"
+        ]
+      },
+      "labels": [
+        "source-vatican-urb-lat-632"
+      ]
+    },
+    "todos/index": {
+      "id": "todos/index",
+      "docname": "todos/index",
+      "type": "article",
+      "title": "Todos",
+      "url": "https://geometor.github.io/piero/todos/",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image_alt": "Todos"
+    },
+    "usage/index": {
+      "id": "usage/index",
+      "docname": "usage/index",
+      "type": "section",
+      "title": "Usage",
+      "url": "https://geometor.github.io/piero/usage/",
+      "description": "This archive is built with PHOTON Publish as an interconnected semantic book codex.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image_alt": "Usage",
+      "labels": [
+        "usage"
+      ]
+    }
+  },
+  "labels": {
+    "bibliography": "bibliography",
+    "cite-primary-work": "bibliography",
+    "connect": "connect",
+    "persons": "people/index",
+    "person-piero": "people/piero",
+    "quinque_corporibus-index": "quinque_corporibus/index",
+    "quinque_corporibus-title-la": "quinque_corporibus/title-la",
+    "sources": "sources/index",
+    "source-vatican-urb-lat-632": "sources/vatican-urb-lat-632",
+    "usage": "usage/index"
+  }
+}
