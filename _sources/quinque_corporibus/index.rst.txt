@@ -12,6 +12,8 @@
 :year_label: ca. 1482–1492
 :tracks: English: index | Latin: title-la
 :excerpt: Piero della Francesca's landmark Renaissance treatise uniting classical Euclidean stereometry with abacus radical algebra, mutual Platonic inscriptions, and Archimedean solids.
+:kicker: Cod. Urb. lat. 632 · Mancini 1915 · Venice 1509 · 4 Treatises (~140 Cases)
+:description: Dedicated to Guidobaldo da Montefeltro, Duke of Urbino, uniting plane polygon chords, the five Platonic solids inscribed in a sphere, mutual polyhedral inscriptions (including the icosahedron…
 
 .. _quinque_corporibus-index:
 
