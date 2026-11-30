@@ -17,18 +17,9 @@ Piero della Francesca
 Works in This Archive
 ---------------------
 
-.. container:: home-book-hero no-thumb
-
-   .. container:: home-book-body
-
-      .. rubric:: Cod. Urb. lat. 632 · Mancini 1915 · Venice 1509 · 4 Treatises (~140 Cases)
-
-      **On the Five Regular Bodies (*Libellus de Quinque Corporibus Regularibus*)** — Dedicated to Guidobaldo da Montefeltro, Duke of Urbino, uniting plane polygon chords, the five Platonic solids inscribed in a sphere, mutual polyhedral inscriptions (including the icosahedron inside a cube), five truncated Archimedean solids, and the 6-edge tetrahedron volume formula.
-
-      .. container:: home-actions
-
-         * :doc:`Open On the Five Regular Bodies → <quinque_corporibus/index>`
-         * :doc:`Latin Title Page → <quinque_corporibus/title-la>`
+.. card:: quinque_corporibus/index
+   :layout: hero
+   :highlights: Latin Title Page <quinque_corporibus/title-la>
 
 Key Features
 ------------
