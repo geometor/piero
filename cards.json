@@ -23,19 +23,42 @@
       "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
       "image_alt": "About"
     },
-    "bibliography": {
-      "id": "bibliography",
-      "docname": "bibliography",
+    "bibliography/index": {
+      "id": "bibliography/index",
+      "docname": "bibliography/index",
       "type": "article",
       "title": "Bibliography",
-      "url": "https://geometor.github.io/piero/bibliography.html",
+      "url": "https://geometor.github.io/piero/bibliography/",
       "kicker": "GEOMETOR • piero",
-      "description": "Piero della Francesca, Libellus de Quinque Corporibus Regularibus.",
-      "description_source": "fallback",
+      "description": "Works cited and referenced inside the original treatises (through 1492).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
       "image_alt": "Bibliography",
       "labels": [
-        "bibliography",
+        "bibliography"
+      ]
+    },
+    "bibliography/primary-work": {
+      "id": "bibliography/primary-work",
+      "docname": "bibliography/primary-work",
+      "type": "reference",
+      "title": "Libellus de Quinque Corporibus Regularibus",
+      "url": "https://geometor.github.io/piero/bibliography/primary-work.html",
+      "kicker": "GEOMETOR • piero",
+      "description": "Piero della Francesca, Libellus de Quinque Corporibus Regularibus.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image_alt": "Libellus de Quinque Corporibus Regularibus",
+      "facets": {
+        "author": "Piero della Francesca",
+        "year": "1485",
+        "year_sort": 1485,
+        "year_display": "1485"
+      },
+      "bib": {
+        "citation_key": "primary_work"
+      },
+      "labels": [
         "cite-primary-work"
       ]
     },
@@ -350,8 +373,8 @@
     }
   },
   "labels": {
-    "bibliography": "bibliography",
-    "cite-primary-work": "bibliography",
+    "bibliography": "bibliography/index",
+    "cite-primary-work": "bibliography/primary-work",
     "connect": "connect",
     "persons": "people/index",
     "person-piero": "people/piero",
