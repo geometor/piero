@@ -54,7 +54,7 @@ Reference & Project
       .. rubric:: Scholarly Apparatus
 
       * :doc:`People <people/index>` — Piero della Francesca, Guidobaldo da Montefeltro, Luca Pacioli, Euclid, and Girolamo Mancini
-      * :doc:`Bibliography <bibliography>` — Manuscript, 1509 print, and modern critical editions
+      * :doc:`Bibliography </bibliography/index>` — Manuscript, 1509 print, and modern critical editions
       * :doc:`Glossary <glossary>` — Renaissance Latin and abacus-algebra terminology
 
    .. container:: home-col
@@ -77,7 +77,7 @@ Reference & Project
    log/index
    modules/index
    people/index
-   bibliography
+   bibliography/index
    glossary
    changelog
    connect
