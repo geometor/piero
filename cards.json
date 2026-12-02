@@ -312,7 +312,8 @@
       "title": "Sources",
       "url": "https://geometor.github.io/piero/sources/",
       "kicker": "GEOMETOR • piero",
-      "description_source": "empty",
+      "description": "On the Five Regular Bodies is compiled from Public Domain critical witnesses into a structured Digital Scriptorium Book Codex, preserving canonical section identifiers and faithful primary-source text.",
+      "description_source": "fallback",
       "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
       "image_alt": "Sources",
       "labels": [
