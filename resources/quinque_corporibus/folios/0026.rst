@@ -1,0 +1,11 @@
+perquiritur.
+
+Habes duas nonas ipsius census equales 4 rebus, quas reducas ad unum censum, habebis unum censum equantem 18 res, que divise per 1 contingunt 18, et tantum res valet, que est latus ipsius quadrati: isque numerus in se multiplicatus reddit 324, et 72 sunt quatuor latera, quorum quodlibet est 18, et quater 18 reddit 72, qui est :math:`\frac{2}{9}` de 324, ergo etc.
+
+Eius quadrati equilateri cuius diameter est 6 plus suo latere, latus investigari.
+
+Ponas latus suum esse 1 rem, multiplices secum, efficiet 1 censum, quem duplices, fient 2 census. Dices igitur diametrum esse 1 rem plusquam 6. Multiplices unam rem plura 6 in unam rem plura 6, habebis unum censum et 12 res et 36 numerum equantes unum censum. Restaura partes. Tolle a parte qualibet unum censum. Habebis unum censum equantem 12 res et 36 numerum. Dimidientur res, erunt 6, et se multiplicate erunt 36, quas iungas numero qui est 36, fient 72. Et radicem 72 et plures 6, que fuerunt res dimidiate, valet res, quam posuimus esse ipsum latus unum quadrati. Ergo una res valet ipsum latus, valet radicem ipsius numeri 72 et ultra res dimidiatas, silicet 6, et eius diameter fuerat 12 et radix ipsius 72.
+
+Si latus quadrati multiplicetur cum suo diametro, et eveniat radix numeri 32, quantus sit ipsum latus et diameter eiusdem perquiritur.
+
+Scis quod diameter tantum potest quantum duo sua latera

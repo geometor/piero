@@ -1,0 +1,18 @@
+Editorial Notes — Folio 0049 (f. 22r)
+=====================================
+
+- **Manuscript foliation**: ``22`` in dark ink at the upper right margin.
+- **Marginalia**:
+  - Rubricated Roman case numeral ``.L.`` in the left margin beside the two-line red initial ``S`` (line 3).
+  - Rubricated Roman case numeral ``.LI.`` in the left margin beside the red initial ``C`` (line 20).
+  - Rubricated Roman case numeral ``.LII.`` in the left margin beside the two-line red initial ``S`` (line 25).
+- **Scribal & algebraic notes**:
+  - Line 4: MS writes ``resecant`` (plural slip for ``resecat``).
+  - Lines 9–12: Piero's *abaco* algebraic notation marks *res* (:math:`x`) with a horizontal bar over the numeral (``1. rem``, ``1. re``, ``9 1/2``) and *census* (:math:`x^2`) with a miniature square superscript above ``1`` (``1. censu``, ``censu .1.``).
+  - Line 11: MS writes ``erint`` (for ``erunt``).
+  - Line 12: MS writes ``hebebis`` (for ``habebis``).
+  - Lines 20–24: Consistent spelling ``circunferentia`` (``n`` before ``f``); Case LI solves :math:`C = \sqrt{4\pi A} = \sqrt{4 \cdot 3\frac{1}{7} \cdot 28} = \sqrt{352}`.
+  - Line 28: MS writes ``quatragesimā`` (with ``t``) and ``quatuō`` (expanded to ``quatuor``).
+- **Diagrams**:
+  - ``0049.g1``: Left red-ink circle labeled ``50`` with vertical diameter ``10`` divided into upper ``3`` and lower ``7`` by an oblique chord whose segments are labeled ``3 1/2`` and ``6`` (Case L).
+  - ``0049.g2``: Right red-ink circle labeled ``51`` with vertical diameter, interior label ``Superficies . 48`` (scribal slip for ``28``), and rotated outer-arc label ``Circūferentia Rx 352`` (Case LI).

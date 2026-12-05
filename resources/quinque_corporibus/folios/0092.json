@@ -1,0 +1,36 @@
+{
+  "folio": "0092",
+  "ms_folio": "f. 43v",
+  "section": "tractatus_3",
+  "role": "content",
+  "cases_started": ["XII"],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0092.g1",
+      "file": "0092.g1.png",
+      "svg_file": "",
+      "bbox": [330, 1618, 538, 522],
+      "bbox_xyxy": [330, 1618, 868, 2140],
+      "type": "diagram",
+      "label": "Case XI — Cube Inscribed in Icosahedron",
+      "caption": "Red-ink circular projection of a regular icosahedron containing an inscribed cube (labeled 11), with Italian radical annotations.",
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0092.g2",
+      "file": "0092.g2.png",
+      "svg_file": "",
+      "bbox": [870, 1618, 575, 527],
+      "bbox_xyxy": [870, 1618, 1445, 2145],
+      "type": "diagram",
+      "label": "Case XII — Tetrahedron Inscribed in Icosahedron",
+      "caption": "Red-ink circular projection of a regular icosahedron containing an inscribed tetrahedron (labeled 12), with Italian radical annotations.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

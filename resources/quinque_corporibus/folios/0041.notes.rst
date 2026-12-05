@@ -1,0 +1,14 @@
+Editorial Notes — Folio 0041 (f. 18r)
+=====================================
+
+- **Manuscript foliation**: ``18`` in dark ink at the upper right margin; a small ``17`` appears at the lower right corner.
+- **Marginalia**: Rubricated Roman case numeral ``XXXVIII`` in the left margin beside the rubricated initial ``E`` (line 9).
+- **Rubrics & initials**:
+  - Inline red rubric ``De Figura Sexanguli . vel Hexigoni .`` on line 4 (preserving Piero's spelling ``Hexigoni``), followed by an illuminated blue-and-gold initial ``S`` (lines 5–6).
+- **Scribal notes**:
+  - Line 1: MS writes :math:`56\frac{1}{2}` (slip for :math:`56\frac{1}{4}` from ``f. 17v``), yet immediately computes its exact square :math:`3164\frac{1}{16}`.
+  - Lines 2–3: MS writes :math:`5125681\frac{1}{4}` (slip for :math:`5125781\frac{1}{4}`, which appears correctly in the diagram ``0040.g1``) and repeats :math:`5042\frac{1}{2}` from ``f. 17v``.
+  - Line 3: Expunged ``q`` at end of line before ``quem preposuimus`` on line 4.
+  - Line 16–17: Alternating spelling ``catheti`` / ``cateti``.
+- **Diagrams**:
+  - ``0041.g1``: Red-ink regular hexagon ``A, b, c, d, E, F`` inscribed in a circle (labeled ``38``) with inscribed equilateral triangle ``ACE``, vertical diameter ``Ad``, side ``EF = 6``, and interior label ``superficie Rx 8748`` (Case XXXVIII).

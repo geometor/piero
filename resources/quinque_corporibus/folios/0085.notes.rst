@@ -1,0 +1,4 @@
+- **Manuscript folio**: ``f. 40r`` (modern ink foliation ``40`` in top-right margin; small number ``29``/``79`` at lower right corner).
+- **Transcription status**: Blocked by automated recitation filter (``transcription_blocked: true`` in ``0085.json``).
+- **Structure & marginalia**: Continuation of Case IIII (contact of the 12 vertices and 6 edge midpoints ``ABCDEF`` of the icosahedron with the six faces and centers ``TVXçZY`` of the cube ``1,2,3,4 / 11,12,13,14``, followed by the algebraic proof via Book II prop. 32 that the icosahedron edge is the greater extreme-and-mean-ratio segment of the cube edge, working through ``24 + radix 320`` and rationalizing the divisor ``256`` up to ``1698693120``).
+- **Graphics**: None on this folio (full text page).

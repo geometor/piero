@@ -1,0 +1,36 @@
+{
+  "folio": "0032",
+  "ms_folio": "f. 13v",
+  "section": "tractatus_1",
+  "role": "content",
+  "cases_started": ["XXVII", "XXVIII"],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0032.g1",
+      "file": "0032.g1.png",
+      "svg_file": "",
+      "bbox": [425, 1630, 490, 495],
+      "bbox_xyxy": [425, 1630, 915, 2125],
+      "type": "diagram",
+      "label": "Fig. 27 (Tr. I, Casus XXVII)",
+      "caption": "Square ABCD (side 6) with dividing line EF = 6 from E (1 ulna from A, EB = 5) to F on BD (BF = Rx 11).",
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0032.g2",
+      "file": "0032.g2.png",
+      "svg_file": "",
+      "bbox": [880, 1630, 480, 495],
+      "bbox_xyxy": [880, 1630, 1360, 2125],
+      "type": "diagram",
+      "label": "Fig. 28 (Tr. I, Casus XXVIII)",
+      "caption": "Regular pentagon of side 4 inscribed in a circle, with vertical diameter and Italian inscription giving the diameter as Rx(32 + Rx(204 4/5)).",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

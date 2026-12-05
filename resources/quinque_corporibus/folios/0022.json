@@ -1,0 +1,36 @@
+{
+  "folio": "0022",
+  "ms_folio": "f. 8v",
+  "section": "tractatus_1",
+  "role": "content",
+  "cases_started": [],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0022.g1",
+      "file": "0022.g1.png",
+      "svg_file": "",
+      "bbox": [140, 1585, 649, 540],
+      "bbox_xyxy": [140, 1585, 789, 2125],
+      "type": "diagram",
+      "label": "Triangle A-b-c with Oblique Area-Bisecting Cut E-F",
+      "caption": "Red-ink triangle A b c (15, 13, 14) with vertical altitude A d and oblique bisector E F in the lower-left margin of f. 8v.",
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0022.g2",
+      "file": "0022.g2.png",
+      "svg_file": "",
+      "bbox": [730, 1585, 596, 508],
+      "bbox_xyxy": [730, 1585, 1326, 2093],
+      "type": "diagram",
+      "label": "Triangle A-b-c with Cevian c-e-F and Auxiliary Perpendicular F-g",
+      "caption": "Red-ink triangle A b c (15, 13, 14) with altitude A d, auxiliary perpendicular F g, and cevian c e F in the lower-right margin of f. 8v.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

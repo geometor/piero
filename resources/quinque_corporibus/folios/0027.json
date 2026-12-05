@@ -1,0 +1,37 @@
+{
+  "folio": "0027",
+  "ms_folio": "f. 11r",
+  "section": "tractatus_1",
+  "role": "content",
+  "cases_started": [],
+  "verified_vision": true,
+  "transcription_blocked": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0027.g1",
+      "file": "0027.g1.png",
+      "svg_file": "",
+      "bbox": [290, 1626, 495, 464],
+      "bbox_xyxy": [290, 1626, 785, 2090],
+      "type": "diagram",
+      "label": "Fig. (f. 11r, left)",
+      "caption": "Square in red ink with sides labeled 2 and diagonal labeled Rx 8.",
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0027.g2",
+      "file": "0027.g2.png",
+      "svg_file": "",
+      "bbox": [755, 1626, 545, 464],
+      "bbox_xyxy": [755, 1626, 1300, 2090],
+      "type": "diagram",
+      "label": "Fig. (f. 11r, right)",
+      "caption": "Square in red ink with sides labeled Rx 50 and diagonal labeled 10.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

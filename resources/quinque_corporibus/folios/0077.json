@@ -1,0 +1,37 @@
+{
+  "folio": "0077",
+  "ms_folio": "f. 36r",
+  "section": "tractatus_2",
+  "role": "content",
+  "cases_started": ["XXXIIII", "XXXV"],
+  "verified_vision": true,
+  "transcription_blocked": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0077.g1",
+      "file": "0077.g1.png",
+      "svg_file": "",
+      "bbox": [190, 1615, 485, 490],
+      "bbox_xyxy": [190, 1615, 675, 2105],
+      "type": "diagram",
+      "label": "Icosahedron of Surface Area 200 — Edge (Case XXXIIII)",
+      "caption": "Red-ink diagram of regular icosahedron of surface area 200 for Case XXXIIII on f. 36r, annotated with 34, superficies 200, and edge radix de radix 533 1/3.",
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0077.g2",
+      "file": "0077.g2.png",
+      "svg_file": "",
+      "bbox": [820, 1605, 485, 500],
+      "bbox_xyxy": [820, 1605, 1305, 2105],
+      "type": "diagram",
+      "label": "Icosahedron of Surface Area 200 in a Sphere (Case XXXV)",
+      "caption": "Red-ink diagram of regular icosahedron of surface area 200 in a sphere for Case XXXV on f. 36r, annotated with 35, superficies 200, and fourth-root sphere diameter formula.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

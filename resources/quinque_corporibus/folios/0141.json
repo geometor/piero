@@ -1,0 +1,23 @@
+{
+  "folio": "0141",
+  "ms_folio": "f. 68r",
+  "section": "tractatus_4",
+  "role": "content",
+  "cases_started": [],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0141.g1",
+      "file": "0141.g1.png",
+      "svg_file": "",
+      "bbox": [265, 385, 900, 800],
+      "bbox_xyxy": [265, 385, 1165, 1185],
+      "type": "diagram",
+      "label": "Final Diagram: Triangle ABC with Inscribed Circle EFG (Tr. IV, f. 68r)",
+      "caption": "Large concluding red-ink diagram of triangle ABC (sides 13, 14, 15) with inscribed circle EFG (center D, diameter 8), radii DE, DF, DG, chords EF and EG meeting DB and DC orthogonally at H and K, and perpendiculars FI and GL onto base BC.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

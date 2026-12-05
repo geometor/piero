@@ -1,0 +1,36 @@
+{
+  "folio": "0068",
+  "ms_folio": "f. 31v",
+  "section": "tractatus_2",
+  "role": "content",
+  "cases_started": ["XXV", "XXVI"],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0068.g1",
+      "file": "0068.g1.png",
+      "svg_file": "",
+      "bbox": [360, 1625, 535, 505],
+      "bbox_xyxy": [360, 1625, 895, 2130],
+      "type": "diagram",
+      "label": "Octahedron of Surface Area 100 (Case XXV)",
+      "caption": "Red-ink diagram of regular octahedron for Case XXV, annotated with superficies 100 and diameter radix de radix 3333 1/3.",
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0068.g2",
+      "file": "0068.g2.png",
+      "svg_file": "",
+      "bbox": [955, 1605, 535, 530],
+      "bbox_xyxy": [955, 1605, 1490, 2135],
+      "type": "diagram",
+      "label": "Octahedron of Volume 400 in a Sphere (Case XXVI)",
+      "caption": "Red-ink diagram of regular octahedron in a sphere for Case XXVI, annotated with quadratura 400 and diameter radix cuba de 2400.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

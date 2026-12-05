@@ -1,0 +1,16 @@
+Folio 0105 (f. 50r) — Editorial & Paleographic Notes
+====================================================
+
+- **Manuscript**: Biblioteca Apostolica Vaticana, Cod. Urb. lat. 632, f. 50r (scan ``0105``, 1600 x 2358 px).
+- **Foliation & Signatures**: Top-right Arabic folio number ``50``; bottom-right quire/catch mark ``4``.
+- **Section**: Continuation of Tractatus Quartus, Case 1 (72-faced polyhedron inscribed in a sphere): circumsphere diameter :math:`\sqrt{32 + \sqrt{768}}` and surface-area calculation via meridian chords and face altitudes (``PQ``, ``QR``, ``GR``).
+- **Initials**: Enlarged two-line red initial ``N`` beginning ``Nunc si superficiem vis invenire.``
+- **Marginalia & Corrections**:
+  - Superscript ``2`` above ``circulum`` at the end of l. 10.
+  - Right margin at l. 21, keyed by ``//`` after ``ab AB ad CD``: ``secunde figure`` (with a small circular reference mark), clarifying that ``AB`` and ``CD`` belong to the second (auxiliary face-strip) figure.
+- **Textual & Orthographic Notes**:
+  - Lines 1–3 repeat ``habet vim dyametri 64 ... Invenias dimensorem de 32 detracta`` from the bottom of f. 49v (``0104``) by page-turn dittography.
+  - ``est est 2 brachiorum`` (l. 8): verbatim scribal dittography of ``est``.
+  - ``exagonum`` (l. 13): manuscript reads ``exagonū`` (for genitive ``exagoni``).
+- **Diagram (``0105.g1.png``)**:
+  - Bottom-margin red-ink diagram combining the 12-divided circle (with vertical diameter ``A``–``d``, horizontal chords ``EI`` and ``FH``, center, and internal points ``O``, ``P``, ``Q``, ``R``) and outer meridian segments along the upper-right arc.

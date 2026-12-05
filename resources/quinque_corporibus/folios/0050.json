@@ -1,0 +1,36 @@
+{
+  "folio": "0050",
+  "ms_folio": "f. 22v",
+  "section": "tractatus_1",
+  "role": "content",
+  "cases_started": ["LIII", "LIIII"],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0050.g1",
+      "file": "0050.g1.png",
+      "svg_file": "",
+      "bbox": [330, 1625, 455, 460],
+      "bbox_xyxy": [330, 1625, 785, 2085],
+      "type": "diagram",
+      "label": "Fig. 52 (Tr. I, Casus LII)",
+      "caption": "Red-ink circle (labeled 52) with vertical diameter 7 and upper-left chord cutting off 1/8 of the circumference, annotated 4 13/16 m Rx 18 97/128.",
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0050.g2",
+      "file": "0050.g2.png",
+      "svg_file": "",
+      "bbox": [840, 1640, 445, 445],
+      "bbox_xyxy": [840, 1640, 1285, 2085],
+      "type": "diagram",
+      "label": "Fig. 53 (Tr. I, Casus LIII)",
+      "caption": "Red-ink circle (labeled 53) with vertical diameter, center g, and upper chord A-b cutting off 1/6 of the circumference, annotated 6 5/12 m Rx 28 35/256.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

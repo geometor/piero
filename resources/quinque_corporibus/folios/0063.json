@@ -1,0 +1,36 @@
+{
+  "folio": "0063",
+  "ms_folio": "f. 29r",
+  "section": "tractatus_2",
+  "role": "content",
+  "cases_started": ["XIIII", "XV"],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0063.g1",
+      "file": "0063.g1.png",
+      "svg_file": "",
+      "bbox": [305, 905, 115, 167],
+      "bbox_xyxy": [305, 905, 420, 1072],
+      "type": "plate",
+      "label": "Illuminated Initial S (De Corpore Cubo)",
+      "caption": "Gold-and-white-vine illuminated initial S opening the section De corpore cubo on f. 29r.",
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0063.g2",
+      "file": "0063.g2.png",
+      "svg_file": "",
+      "bbox": [250, 1615, 485, 445],
+      "bbox_xyxy": [250, 1615, 735, 2060],
+      "type": "diagram",
+      "label": "Triangular Pyramid Sliced to Remove Volume 40 (Case XIIII)",
+      "caption": "Red-ink diagram of triangular pyramid ABCD sliced by a plane parallel to the base removing volume 40 from 280, annotated with axis radix cuba de 142 6/7.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

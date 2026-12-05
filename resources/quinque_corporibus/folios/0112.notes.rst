@@ -1,0 +1,16 @@
+Folio 0112 (f. 53v) — Editorial & Paleographic Notes
+====================================================
+
+- **Manuscript**: Biblioteca Apostolica Vaticana, Cod. Urb. lat. 632, f. 53v (scan ``0112``, 1600 x 2375 px).
+- **Section**: Conclusion of Tractatus Quartus, Case **III** (32-faced truncated dodecahedron), followed by the opening of Case **IIII** (14-faced **truncated octahedron**: 6 squares and 8 regular hexagons of edge 2).
+- **Rubrics & Initials**:
+  - Red marginal numeral ``.IIII.`` at l. 24 beside two-line red initial ``C`` (``Corporis``).
+  - Two-line red initial ``H`` at l. 28 (``Hoc corpus``).
+  - Decorative line-filler flourish (``• // =``) before ``continentis queritur.`` on l. 27.
+- **Textual & Arithmetic Notes**:
+  - Line 1: interlinear ``hoc`` inserted above cancelled ``pp``.
+  - Lines 20 & 23: ``11796480000`` omits one trailing zero relative to :math:`(\sqrt{42467328000} + \sqrt{18874368000})^2 = 117964800000`.
+  - Line 22: ``42461328000`` (scribal slip for ``42467328000``, cf. l. 18).
+  - Line 23: ``faciuncte`` (verbatim scribal contamination of ``faciunt`` by the preceding ``iuncte``).
+- **Diagram (``0112.g1.png``)**:
+  - Lower-left red-ink orthographic drawing of the **truncated dodecahedron** (illustrating Case **III**: 12 regular decagons and 20 equilateral triangles circumscribed by a red circle, centered on a decagonal face surrounded by alternating triangles and decagons).

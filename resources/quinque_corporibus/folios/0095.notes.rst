@@ -1,0 +1,13 @@
+- **Manuscript folio**: ``f. 45r`` (modern ink foliation ``45`` in top-right margin).
+- **Transcription status**: Blocked by automated recitation filter (``transcription_blocked: true`` in ``0095.json``).
+- **Structure & marginalia**: Four cases begin on this leaf, marked by red Roman numerals ``· XVI ·``, ``· XVII ·``, ``· XVIII ·``, and ``· XIX ·`` in the left margin:
+  - **Case XVI**: Volume (*quadratura*) of a sphere of axis 7 (= ``179 2/3``), citing Archimedes *De Spera et Chilindris* II.1 (rubricated initials ``P``, ``S``).
+  - **Case XVII**: Cube equal in surface area to a sphere of axis 7 (cube edge = ``radix 25 2/3``, rubricated initials ``S``, ``H``).
+  - **Case XVIII**: Sphere equal in surface area to a cube of edge 4 (surface = ``96``, sphere axis = ``radix 30 6/11``, rubricated initials ``S``, ``A``).
+  - **Case XIX**: Opens with rubricated initial ``S`` (cube equal in volume to a sphere of axis 7; solution continues onto ``f. 45v``).
+- **Diagrams**: Five pale red-ink diagrams in the right and lower margins:
+  - ``0095.g1.png`` (right margin, upper): Circle for Case XVII (``17``, ``Superficies 154``).
+  - ``0095.g2.png`` (right margin, middle): Square for Case XVII (``17``, ``Rx de 25 2/3``).
+  - ``0095.g3.png`` (right margin, lower): Cube/square for Case XVIII (``4``, ``18``, ``quadrato 64. Superficies 96.``).
+  - ``0095.g4.png`` (bottom-left): Circle for Case XVI (``16``, ``quadratura 179 2/3``, diameter ``7``).
+  - ``0095.g5.png`` (bottom-right): Circle for Case XVIII (``18``, vertical diameter ``Rx de 30 6/11``).

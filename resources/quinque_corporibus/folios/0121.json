@@ -1,0 +1,35 @@
+{
+  "folio": "0121",
+  "ms_folio": "f. 58r",
+  "section": "tractatus_4",
+  "role": "content",
+  "cases_started": [
+    "IX"
+  ],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0121.g1",
+      "file": "0121.g1.png",
+      "svg_file": "",
+      "bbox": [
+        265,
+        1630,
+        870,
+        505
+      ],
+      "bbox_xyxy": [
+        265,
+        1630,
+        1135,
+        2135
+      ],
+      "type": "diagram",
+      "label": "Reference 4-6-8 Triangle LMN with Altitudes and Centroid X (Case IX)",
+      "caption": "Red-ink construction of the 4-6-8 triangle LMN showing interior altitude NR, external altitudes to S and T, and centroid X, f. 58r.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

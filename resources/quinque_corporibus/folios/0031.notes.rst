@@ -1,0 +1,15 @@
+Editorial Notes — Folio 0031 (f. 13r)
+=====================================
+
+- **Manuscript foliation**: ``13`` in dark ink at the upper right margin.
+- **Marginalia**:
+  - Rubricated Roman case numeral ``XXVI`` in the left margin beside the rubricated initial ``S`` (line 5).
+  - Right marginal addition in brown ink (beside lines 10–11), keyed by a double-slash / cross insertion sign after ``quid esset .3.``: ``multiplica ter .6. fient .18.`` (with a small cross ``+`` in the left margin at the corresponding line).
+- **Scribal notes**:
+  - Line 7: MS reads ``BD`` (geometric slip for ``CD``).
+  - Lines 10 & 21: MS reads ``DF`` where the segment along ``CD`` from ``C`` is ``CF = 3`` (since ``CD = 6``, both ``CF`` and ``DF`` equal ``3``).
+  - Line 18: MS has a small deleted/doubled stroke between ``habes quod`` and ``HK``.
+  - Line 25: MS reads ``reliquitar`` / ``reliquitur`` (preserved as ``reliquitur``).
+- **Diagrams**: Two side-by-side red-ink squares in the lower margin illustrating Case XXVI (the right diagram is a bolder redraw of the left):
+  - ``0031.g1``: Left square ``ABCD`` (sides ``6``) with diagonal ``BC``, dividing line ``EF`` meeting ``BC`` at ``K``, orthogonal lines ``GH`` and ``LI`` through ``K``, and labels ``2 1/4``, ``3 3/4``, ``Rx 15 5/8``, ``Rx 28 1/8``, ``Rx 10 1/8``, ``Rx 5 5/8``.
+  - ``0031.g2``: Right redrawn square ``ABCD`` with the same construction and bold ink values ``2 1/4``, ``3 3/4``, ``Rx 15 5/8``, ``Rx 28 1/8``, ``Rx 10 1/8``, ``Rx 5 5/8``.

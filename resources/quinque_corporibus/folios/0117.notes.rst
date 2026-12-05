@@ -1,0 +1,15 @@
+Folio 0117 (f. 56r) — Editorial & Paleographic Notes
+====================================================
+
+- **Manuscript**: Biblioteca Apostolica Vaticana, Cod. Urb. lat. 632, f. 56r (scan ``0117``, 1600 x 2358 px).
+- **Foliation**: Top-right Arabic folio number ``56``.
+- **Section**: Continuation of Tractatus Quartus, Case **VI** (8-faced **truncated tetrahedron** inscribed in a sphere of diameter 12): exact edge :math:`\sqrt{26\frac{2}{11}}`, surface area :math:`\sqrt{3848\frac{8}{11}}`, and volume of the four cut-off corner tetrahedra :math:`\sqrt{3988\frac{388}{1331}}`.
+- **Rubrics & Initials**:
+  - Two-line red initial ``F`` at l. 3 (``Facito``).
+  - Red-ink pilcrows (``¶``) inside the text block marking section transitions at l. 12 (``Nunc de superficie``) and l. 17 (``Pro quadratura``), plus a red diagonal stroke after ``fuit.`` on l. 12.
+- **Textual & Orthographic Notes**:
+  - ``4or`` (ll. 6, 13): expanded to ``quatuor``.
+  - ``scindendo suis quatuor angulos`` (l. 19) and ``triplica unam basium`` (ll. 19–20): preserved verbatim.
+  - All symbolic fractions match exact arithmetic (:math:`s^2 = \frac{288}{11} = 26\frac{2}{11}`, :math:`A^2 = \frac{42336}{11} = 3848\frac{8}{11}`, four corners :math:`V_4^2 = \frac{5308416}{1331} = 3988\frac{388}{1331}`).
+- **Diagram (``0117.g1.png``)**:
+  - Lower-center red-ink perspective drawing of the regular tetrahedron ``a, b, c, d`` with its four corners truncated along trisection points to form the 8-faced truncated tetrahedron, annotated along edge ``ab`` with ``R 26 2/11``.

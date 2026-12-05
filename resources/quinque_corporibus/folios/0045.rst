@@ -1,0 +1,9 @@
+esse radicem ipsius :math:`1200\frac{1}{2}`. Potest hoc alia ratione fieri, quia cuiuslibet circuli si fiat multiplicatio diametri sui in latus maioris quadrati supradicti, eueniet ottagoni superficies in eo descripti. Ideo multiplica diametrum in se, qui est 7, reddit 49, et 49 multiplicatus cum :math:`24\frac{1}{2}` reddit :math:`1200\frac{1}{2}`, et radix :math:`1200\frac{1}{2}` est ottagoni superficies.
+
+**XLII.** Superficies ottagoni est 100. Quot erit diameter eius rotunditatis que illum circumscribit?
+
+Ut in precedenti demonstratum fuit, diameter qui est 7 dat de superficie radicem ipsius :math:`1200\frac{1}{2}`. Igitur radix :math:`1200\frac{1}{2}` superficiei dat de diametro 7. Dic itaque: si :math:`1200\frac{1}{2}` de superficie ottagoni dat de diametro circuli ubi descriptus 7, quid dabit 100? Reduc 100 ad radicem, fiet 10000. Et quia proportio a superficie ad superficiem est dupla in proportione unius lateris alterius superficiei ad latus alterius, referas igitur 7 ad radicem radicis, fiet 2401, qui per 10000 multiplicatus 24010000 reddit, quem partiare per :math:`1200\frac{1}{2}`, reductis prius ad eandem naturam, erit 48020000. Si partiaris per 2401, euenient 20000. Et radix radicis ipsius 20000 dic esse diametrum circuli continentis ottagonum cuius superficies est 100, quod querebatur.
+
+**XLIII.** Ottagoni cuius latus est 4, diametrum circuli ubi descriptus est inueniri.
+
+Cuiuslibet ottagoni ea proportio est a diametro circuli ubi descriptus est ad suum latus que est 2 ad 2 deducta radice ipsius 2. Quod probatum habes per XXI III Euclidis, ubi declaratur quod quadrangulus intra circulum laterum equalium et angulorum, et diameter AC potest quantum due linee AB et BC, quia AC opponitur angulo B qui est rectus per

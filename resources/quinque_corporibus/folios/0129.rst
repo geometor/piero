@@ -1,0 +1,31 @@
+O figas pedem circini, et cum altero pede circini circina
+quantitatem .EO. que est .3. fiet unus semicirculus qui erit
+EKI. Postea trahas lineam a puncto .H. contingentem se-
+micirculum in puncto .K. et lineam perpendicularem in puncto
+A. Postea trahe a puncto, ut a centro .O. OH. quem per penul-
+timam primi Euclidis potest quantum ille due linee HE. et EO.
+Tu habes quod .HE. est .4. quod potest .16. et EO. est .3. quod potest .9. si-
+mul iuncta conficiunt .25. et radix de .25. est .HO. que est .5.
+Tu habes unum triangulum, cuius unum latus est .3. aliud .4. et ter-
+tium .5. Nunc invenias cathetum cadentem supra .5. quem
+invenies esse radix :math:`5\frac{19}{25}`, quem duplica ut radicem, facit :math:`23\frac{1}{25}`.
+que est .KE. Et fecisti triangulum qui est .HEK. cuius
+invenias catetum cadentem super .HE. et HE potest .16. et HK potest
+16. simul iuncta faciunt .32. extrahe potentiam de .KE. que
+est :math:`23\frac{1}{25}` remanet :math:`8\frac{24}{25}` quod divide per duplum basis quod est
+4. erit .8. Dividas igitur :math:`8\frac{24}{25}` per .8. fiet :math:`1\frac{3}{25}`, quod multiplica in se fa-
+cit :math:`1\frac{159}{625}`. extrahe de potentia de .HK. que est .16. remanet
+:math:`14\frac{406}{625}` [#f0129_1]_ sua radix est cathetus KM. Igitur .HM. quod est :math:`1\frac{159}{625}` dat
+de catheto radix de :math:`14\frac{466}{625}`. Quid tibi dabit de potentia .HE. que
+est .16. Multiplica .16. cum :math:`14\frac{466}{625}` fit :math:`235\frac{581}{625}`. quam dividas per
+:math:`1\frac{159}{625}` fit :math:`188\frac{4}{49}`. tanta est potentia catheti AE. quia intelligi-
+tur .A. esse elevatom [#f0129_2]_ super .E. perpendiculariter, pro ut apparet in
+hac secunda figura, in qua est scripta medietas spere que est
+EKI. et eius centrum est .O. Et dictum superius fuit .HE. esse
+4. et ita .HK., et EO .3. quod est medium axis spere. Et .HO.
+potest quantum due linee .HE. et EO. quia angulus .E. est
+rectus. HE. quod est .4. potest .16. et EO. est .3. potest .9. si-
+mul iuncta faciunt .25. Tu habes triangulum .HEO. in-
+
+.. [#f0129_1] Scribal slip in MS (`406/625`) for :math:`14\frac{466}{625}`, written correctly in the following two lines and on f. 62v.
+.. [#f0129_2] So MS (`elevatom`), for `elevatum`.

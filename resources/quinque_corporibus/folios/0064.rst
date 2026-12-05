@@ -1,0 +1,9 @@
+quem partire per 1, evenient 48. Et 48 est vis diametri spere que cubum continet. Igitur diametri spere est radix 48. Sed ut clarius intelligatur. Habes cubum ABCDEFGH. Extendas lineam AD, que per penultimam primi Euclidis potest quantum he due linee AB et BD, quarum quelibet est 4, et in se multiplicate cum multiplicatione sua efficiunt 32. Itaque vis AD est 32. Et si trahas AH, eadem ratione potest quantum due linee AD et DH, que continent angulum D, qui rectus est. Et DH est 4, qui potest 16, et AD potest 32, qui additus ipsi 16 efficit 48, que est vis AH, que linea transit per centrum cubi et spere. Et angulus A et angulus H contingunt circumferentiam spere. Igitur AH est diameter spere, et sua vis est 48, et circunscribit cubum cuius vis lateris est 16, que est :math:`\frac{1}{3}` possibilitatis diametri.
+
+**XVI.** Sit spera cuius diameter sit 7, circunscribens cubum, queritur quantitas lateris eiusdem.
+
+Hec contrario modo se habet a precedenti, quia habes diametrum spere qui est 7. Et queris latus cubi. Scis quod ea est proportio a vi diametri spere ad vim lateris cubi, sicut 3 ad 1. Itaque dic. Si 3 esset 49, quot esset 1. Multiplica semel 49, reddet 49, partire per 3, evenient :math:`16\frac{1}{3}`, et :math:`16\frac{1}{3}` est vis lateris cubi. Itaque dic quod latus cubi sit radix :math:`16\frac{1}{3}`, quia quemadmodum dixi vis diametri spere est tripla ad vim lateris cubi.
+
+**XVII.** Cum sit cubus a spera circunscriptus cuius diameter est 7, quanta sit sit eius cubi superficies? Reperiendum est.
+
+Vide prius que sit vis diametri spere eam continentis, que fiet 49. Et per eam que precessit habes quod vis diametri spere lateris cubi ab ea contenti est sicut 3 ad 1. Igitur vis lateris cubi est :math:`\frac{1}{3}` de vi diametri spere, que est 49. Et vis

@@ -1,0 +1,8 @@
+Folio 0141 (MS f. 68r) — Tractatus Quartus (Explicit & Final Diagram)
+=====================================================================
+
+- **Foliation**: Arabic numeral ``68`` in the upper-right margin; faint later/alternate numeral ``69`` at the bottom-right corner.
+- **Explicit**: Single concluding line completing the treatise (continuing mid-word ``Et la`` from f. 67v): ``tus .AC. est .15. quod quesitum fuerat.`` followed by Piero's terminal flourish.
+- **Offset**: Faint inverted offset in the lower-left blank margin from the circular Vatican Library ownership stamp on facing verso f. 67v (folio 0140).
+- **Diagrams**:
+  - ``0141.g1`` (center): Large concluding red-ink diagram of triangle ``ABC`` (sides 13, 14, 15) with inscribed circle ``EFG`` (center ``d``/``D``, diameter 8, tangent to ``BC`` at ``E`` with ``BE = 6`` and ``CE = 8``), radii ``DE``, ``DF``, ``DG``, angle-bisector segments ``DB``, ``DC``, chords ``EF`` and ``EG`` meeting ``DB`` and ``DC`` orthogonally at ``h`` (``H``) and ``K``, and altitudes ``FI`` and ``GL`` dropped onto base ``BC``.

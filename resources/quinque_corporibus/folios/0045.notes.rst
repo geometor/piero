@@ -1,0 +1,13 @@
+Editorial Notes — Folio 0045 (f. 20r)
+=====================================
+
+- **Manuscript foliation**: ``20`` in dark ink at the upper right margin; a small ``19`` appears at the lower right corner.
+- **Marginalia**:
+  - Rubricated Roman case numeral ``XLII`` in the left margin beside the rubricated initial ``S`` (line 7).
+  - Rubricated Roman case numeral ``XLIII`` in the left margin beside the rubricated initial ``O`` (line 21).
+- **Scribal notes**:
+  - Line 1: Rubricated pilcrow before ``Potest hoc alia ratione fieri``.
+  - Line 17: ``nāz`` expanded to ``naturam`` (``ad eandem naturam``).
+  - Line 25: MS reads ``p .xxi.am .iii.ii`` (Euclid Book III, prop. 21/31).
+- **Diagrams**:
+  - ``0045.g1``: Red-ink regular octagon ``A, b, c, d, E, F, g, h`` with inscribed square ``bdFh``, vertical diameter ``AE`` labeled ``Rx Rx de 20000``, figure number ``42``, and interior label ``superficie 100`` (Case XLII).

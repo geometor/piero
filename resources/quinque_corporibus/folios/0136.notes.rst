@@ -1,0 +1,14 @@
+Folio 0136 (MS f. 65v) — Tractatus Quartus (Cases XV–XVI)
+==========================================================
+
+- **Foliation**: Unnumbered verso of f. 65. Faint small mark (``84`` or binding note) in bottom-left margin.
+- **Cases started**: ``XVI`` begins at line 25 with a two-line rubricated red initial ``E`` (``Est``) and marginal red Roman numeral ``·XVI·`` in the left margin (gauging the volume of a wine barrel / *veges*).
+- **Cossist notation**: Lines 1–2 display Piero's characteristic algebraic symbols: a tiny square above ``1`` for *census* (:math:`x^2`) and horizontal strokes over ``10``, ``5``, and ``1`` for *res* (:math:`x`).
+- **Authorial marginalia & revisions**:
+  - Left margin (lines 8–9): ``P[rim]o duplica facit .200 / detracta Rx 38400``, keyed by a caret before ``quod reducas``, clarifying that :math:`CD^2 = 50 - \sqrt{2400}` must be multiplied by 4 (to form the squared diameter :math:`200 - \sqrt{38400}`) before applying the :math:`\frac{11}{14}` circle-area rule.
+  - Left margin (lines 14–16): Bracketed addition ``d[e] 65850 50/147 q[uo]d cu[m] alia / portione .BAE. fit / 523 17/21 detracta Rx / de 105 53/147 & Rx`` (followed by a cancelled word), doubling the single cap ``CDF`` to include the opposite cap ``BAE``.
+  - Lines 15, 20–21: In-line revisions adjusting single-cap figures to two caps; a cancelled fraction (``1/7``) stands at the start of line 21; Piero writes the exact combined radical difference ``que simul iuncta faciunt .523 17/21 . detracta Rx 242750 34/49`` in smaller script extending into the right margin of line 21.
+  - Line 13: MS writes ``CDE`` for ``CDF``.
+  - Line 15 & line 21: MS writes ``263402 58/147`` and ``263401 58/147`` (exact :math:`4 \times 65850\frac{50}{147} = 263401\frac{53}{147}`), though the final simplified radical :math:`\sqrt{242750\frac{34}{49}}` is 100% exact (:math:`\frac{4}{3}\cdot\frac{22}{7}\cdot(5^3 - (\sqrt{24})^3)`).
+- **Diagrams**:
+  - ``0136.g1`` (bottom right): Red-ink axial cross-section of the bored sphere ``ABCDEF`` with center ``G``, horizontal axis ``AD``, bore chords ``BE`` and ``CF``, and intersections ``h`` (``H``) and ``k`` (``K``).

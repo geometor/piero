@@ -1,0 +1,36 @@
+{
+  "folio": "0048",
+  "ms_folio": "f. 21v",
+  "section": "tractatus_1",
+  "role": "content",
+  "cases_started": ["XLVIII", "XLVIIII"],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0048.g1",
+      "file": "0048.g1.png",
+      "svg_file": "",
+      "bbox": [620, 1640, 450, 450],
+      "bbox_xyxy": [620, 1640, 1070, 2090],
+      "type": "diagram",
+      "label": "Fig. 48 (Tr. I, Casus XLVIII)",
+      "caption": "Red-ink circle (labeled 48) with vertical diameter 10 divided into 5 - Rx 13 (top) and 5 + Rx 13 (bottom) by a chord divided into 4 and 3.",
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0048.g2",
+      "file": "0048.g2.png",
+      "svg_file": "",
+      "bbox": [1060, 1655, 420, 425],
+      "bbox_xyxy": [1060, 1655, 1480, 2080],
+      "type": "diagram",
+      "label": "Fig. 49 (Tr. I, Casus XLVIIII)",
+      "caption": "Red-ink circle (labeled 49) with vertical diameter divided into upper segment 4 and lower segment 8 by a perpendicular chord whose halves are each labeled Rx 32.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

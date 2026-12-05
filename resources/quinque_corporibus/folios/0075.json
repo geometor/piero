@@ -1,0 +1,23 @@
+{
+  "folio": "0075",
+  "ms_folio": "f. 35r",
+  "section": "tractatus_2",
+  "role": "content",
+  "cases_started": ["XXXII"],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0075.g1",
+      "file": "0075.g1.png",
+      "svg_file": "",
+      "bbox": [875, 1615, 580, 520],
+      "bbox_xyxy": [875, 1615, 1455, 2135],
+      "type": "diagram",
+      "label": "Icosahedron Inscribed in a Sphere of Diameter 12 (Case XXXI)",
+      "caption": "Red-ink diagram of regular icosahedron inscribed in a sphere of diameter 12 for Case XXXI on f. 35r, annotated with 31, diameter 12, and edge radix(72 - radix 1036 4/5).",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

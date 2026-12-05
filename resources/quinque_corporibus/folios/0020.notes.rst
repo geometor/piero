@@ -1,0 +1,15 @@
+Folio 7v — Cathetus Division for Area Fraction 2/5 & Parallel Cut of Length 8
+=============================================================================
+
+- **Manuscript**: Biblioteca Apostolica Vaticana, Cod. Urb. lat. 632, ``f. 7v`` (scan ``0020``, 1600 x 2375 px)
+- **Rubrication & Structure**:
+  - Line 1: two-line red initial ``C`` begins the similarity solution for the :math:`\frac{2}{5}` area cut proposed at the bottom of ``f. 7r`` (``0019``), yielding :math:`A.H. = \sqrt{57\frac{3}{5}}`.
+  - Line 15: medium red initial ``P`` gives an alternative rule-of-three derivation (*Potes alia efficere ratione...*).
+  - Line 22: two-line red initial ``D`` introduces the converse problem: a parallel line of length 8 cuts triangle ``A.B.C.`` (15, 14, 13; altitude 12; area 84); find where it cuts ``A.D.`` and what area it removes.
+  - Line 27: two-line red initial ``Q`` begins the solution, breaking mid-word (``propō-``) across the turn to ``f. 8r`` (``0021``).
+- **Diagrams**:
+  - Lower margin contains a red-ink triangle ``A b c`` (``0020.g1.png``) with sides ``15``, ``13``, ``14``, vertical cathetus ``A d``, and parallel dividing line ``F g``.
+- **Scribal Notes**:
+  - Line 6: manuscript reads ``ad latus sui trianguli A.F.`` (preserved diplomatically; mathematically ``A.B.`` is the side of the full triangle corresponding to ``A.F.`` of the sub-triangle).
+  - Line 19: ``qum`` expanded to ``quem``.
+  - Line 28: ends with abbreviated ``propō`` (check continuation on ``f. 8r``).

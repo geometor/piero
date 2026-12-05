@@ -1,0 +1,9 @@
+per :math:`3\frac{22915}{45695}` efficiet radicem radicis :math:`22973\frac{8765}{45695}`, tantum est A.C. Et B.C. posuimus 12 res, referens ad radicem radicis fient 20736, quod per :math:`3\frac{22915}{45695}` multiplicatum reddet :math:`72606\frac{5766}{9139}`. Et radix radicis eiusdem est B.C. Et A.B. positum sit 16, reduc ad radicem radicis, et erit 65536, qui multiplicatus per :math:`3\frac{22915}{45695}` facit radicem radicis :math:`229538\frac{4218}{9139}`. Itaque tantumdem est A.B.
+
+Dati trianguli cuius centro ad quenlibet angulorum est 8, superficiem et latera invenire.
+
+Sciendum est quod cuiuslibet trianguli equilateri a centro ad quenlibet suorum angulorum sunt due tertie diametri sive catheti. Itaque a centro ad quemvis angulorum est 8, que sunt due tertie catheti; totus est igitur catetus 12. Ideo multiplica 12 per se, habebis 144. Et cum omnis trianguli equilateri vis lateris sit sexquitertia ad productum catheti trianguli, ideo capias :math:`\frac{1}{3}` de 144, que est 48, eamque ponens super 144, reddit 192, et radix 192 est pro quolibet latus trianguli dati. Nunc ut superficies habeatur, sumatur medietas basis, que est radix 192; sicut radix erit radix 48. Multiplicetur quatragesies otties 144, habebis inde 6912, et radix 6912 erit superficies trianguli, ut intentio fuit.
+
+Si trianguli A.B.C., cuius A.B. est 15 et B.C. 14 et A.C. 13, recedant a quolibet angulo linee dividentes latera opposita per equalia se intersecando in puncto G, quantitatem a G ad quenlibet angulorum reperire.
+
+Ducende primo sint linee ab angulis latera per equas partes dividentes; itaque linea recedens ab angulo

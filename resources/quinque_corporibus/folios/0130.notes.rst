@@ -1,0 +1,12 @@
+Folio 0130 (MS f. 62v) — Tractatus Quartus (Cases XIII–XIIII)
+==============================================================
+
+- **Foliation**: Unnumbered verso of f. 62.
+- **Cases started**: ``XIIII`` begins at line 25 with a two-line rubricated red initial ``Q`` and marginal red Roman numeral ``·XIIII·`` in the left margin.
+- **Scribal observations**:
+  - Line 7: MS writes ``multicatum`` (for ``multiplicatum``) and ``231 581/625`` (scribal slip for :math:`235\frac{581}{625}`, which was computed accurately on f. 62r and yields the exact quotient :math:`188\frac{4}{49}` in line 8).
+  - Line 19: MS writes ``pyramis triangulares`` (and ``piramide`` in line 20).
+  - Line 21: MS writes ``qualibet`` without nasal macron over ``a`` (syntax expects ``quamlibet``).
+  - Line 24: Case XIII concludes with ``situm;`` (period/semicolon end-of-case flourish).
+  - Lines 25–28: Case XIIII opens with a square-based pyramid ``ABCDE`` (base side 6) cut obliquely by a plane.
+- **Diagrams**: None on this verso.

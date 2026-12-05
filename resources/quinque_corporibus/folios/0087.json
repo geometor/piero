@@ -1,0 +1,24 @@
+{
+  "folio": "0087",
+  "ms_folio": "f. 41r",
+  "section": "tractatus_3",
+  "role": "content",
+  "cases_started": [],
+  "verified_vision": true,
+  "transcription_blocked": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0087.g1",
+      "file": "0087.g1.png",
+      "svg_file": "",
+      "bbox": [275, 1245, 570, 580],
+      "bbox_xyxy": [275, 1245, 845, 1825],
+      "type": "diagram",
+      "label": "Case V — Cube Inscribed in Regular Octahedron",
+      "caption": "Red-ink diagram of a cube inscribed with its eight vertices on eight edges of regular octahedron ABCDEF.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "folio": "0043",
+  "ms_folio": "f. 19r",
+  "section": "tractatus_1",
+  "role": "content",
+  "cases_started": ["XL"],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0043.g1",
+      "file": "0043.g1.png",
+      "svg_file": "",
+      "bbox": [505, 1615, 515, 495],
+      "bbox_xyxy": [505, 1615, 1020, 2110],
+      "type": "diagram",
+      "label": "Fig. 40 (Tr. I, Casus XL)",
+      "caption": "Regular octagon Abcdefgh (labeled 40) with inscribed square bdfh, four diameters meeting at center k, and side hA labeled Rx(24 1/2 - Rx(300 1/8)).",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

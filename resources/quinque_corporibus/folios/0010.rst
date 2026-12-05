@@ -1,0 +1,7 @@
+aliquid preterea deo volente, de ratione spere ad hanc tertiam partem, pro mea virili addetur.
+
+Omnis superficiei triangularis equilatere vis lateris sexquitertia dimensioni sui catheti reperitur.
+
+Exempli gratia. Sit superficies triangularis equilatera A.B.C., cuius quodlibet latus sit 4, et posse 16. Dico quod vis catheti est 12, quod ita probatur. Qui datus est triangulus A.B.C. equis lateribus constat, ita quod si cadat perpendicularis ab angulo A, cadit super lineam B.C. ad angulum rectum, ac eam dividit cum anguli rectitudine in puncto D. Igitur per penultimam primi Euclidis A.B. tantum potest quantum A.D. et B.D. Nam A.B. angulo D opponitur, qui rectus est. Et quia B.C., quod est 4, divisum est per equa in D, erit B.D. 2, quod multiplicatum in se 4 reddit, quod est quarta pars potentie eiusdem A.B., quod est 16. Et quod potest A.B., illud idem potest A.D., quod est cathetus, identidem B.D., quod est 4, et est pars quarta 16. Vis igitur catheti A.D. sunt tres quarte eiusdem quod potest A.B., quod est 16, et tres quarte sunt 12, que ad id addite quod potest B.D., quod est 4, reddunt 16; itaque potest cathetus, quod potest 12, quod est sub sexquitertia proportione ei quod est latus trianguli, quod est 16. Illud nos tamen scire oportet, quod si anguli inequales sint, non tenet huiusmodi proportio, quia alia ratione cathetus reperitur, videlicet.
+
+Pone latera trianguli A.B.C. et quod A.B. sit 15, et B.C. 14, et A.C. 13, et B.C. sit basis, que est 14. Qui numerus

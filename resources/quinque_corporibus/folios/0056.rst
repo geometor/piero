@@ -1,0 +1,9 @@
+12. Quantum erit axis suus, inveniendum est.
+
+Fieri potest per viam proportionum veluti supra. Quia eadem est proportio a vi lateris ad vim axis, que est sexquialtera, sicut 3 ad 2. Igitur vis axis sunt due tertie de vi lateris. Et positum fuit vim lateris quadribasis esse radicem 12, que est vis 12, cuius sume :math:`\frac{2}{3}`, est 8. Tanta est vis axis.
+
+Alia via fieri potest. Habes latus quadribasis que est radix 12. Dico quod invenias cathetum unius basarum. Scis enim quod quodlibet latus est radix 12. Et per primam triangulorum habes quod vis catheti se habet subsexquitertia in proportione cum vi sui lateris, que est :math:`\frac{3}{4}` de vi lateris. Et :math:`\frac{3}{4}` de 12 est 9, et radix 9 est cathetus. Et tu vis axem AE, qui est in :math:`\frac{2}{3}` radicis 9. Et radix 9 est 3. Et :math:`\frac{2}{3}` de 3 est 2, qui in se multiplicatus reddit 4, qui eductus de 12, residuum estat 8, et radix 8 est axis. Nam cadit super E ad angulum rectum. Et per penultimam primi Euclidis latus AB potest quantum due linee AE et BE. AB est radix 12, et BE potest 4, qui demptus a 12 reliquum est 8 pro axe AE, quod proposuimus.
+
+**V.** Dati quadribasis triangularis et equilateri cuius axis sit 4. Quadraturam eius queramus.
+
+Primo invenias diametrum unius basium, id est cathetum. Scis enim quod pro quemlibet est radix 24. Dividas per equalia radicem 24. Erit radix 6. Et in se multiplicata fiet 6, educas de 24, relinquetur 18. Et radix 18 est cathetus BG basis BCD. Igitur multiplices sexies 18, fiet radix 108, que est superficies basis, et hec est multiplicanda cum axe que est radix 16. Et sexdecies 108 facit radicem 1728, qui partiendus per 3, reductus ad radicem que est 9. Partire 1728 per 9, eveniet 192. Et radix 192 erit quadrangulus quadribasis triangularis, cuius

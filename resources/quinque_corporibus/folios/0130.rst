@@ -1,0 +1,32 @@
+venientem cathetum cadentem super lineam .HO. quem repe-
+ries esse radix de :math:`5\frac{19}{25}`, quem duplica ut radicem, facit radix de :math:`23\frac{1}{25}`. Et
+fecisti unum triangulum qui est .HKE. Nunc invenias cathe-
+tum cadentem a puncto .K. super lineam .HE. in puncto .M. qui
+erit .KM. radix :math:`14\frac{466}{625}`. et HM. erit radix unius :math:`\frac{159}{625}`. sicut dictum
+fuit. igitur radix :math:`1\frac{159}{625}` dat radix de :math:`14\frac{466}{625}` de catheto. Quid dabit
+4. Multiplica in se, facit 16. et 16. multicatum [#f0130_1]_ cum :math:`14\frac{466}{625}`. fit :math:`231\frac{581}{625}` [#f0130_2]_.
+divide per :math:`1\frac{159}{625}`. remanet :math:`188\frac{4}{49}`. et radix :math:`188\frac{4}{49}` est cathetus .AE.
+Et nos volumus .AB. Ideo reducas ad primam figuram, et vide
+quantum est .EB. quod potest quantum BH. et HE. Ideo multiplica BH. quod est
+6. fit .36. et EH est .4. quod potest .16. simul iuncta fiunt .52. et radix
+52 est .BE. quod iunctum cum AE facit :math:`240\frac{4}{49}`. et radix de :math:`240\frac{4}{49}` est
+AB. Nunc pro latere .AC. Quia CE potest quantum CH et HE. CH.
+est .8. quod potest .64. et HE. potest .16. que simul iuncta faciunt .80., iun-
+gas cum catheto AE. fit radix de :math:`268\frac{4}{49}`. tanta est vis .AC. Pro linea
+AD. Tu scis quod DE potest quantum possunt due linee .DG. et EG. DG.
+est .7. quod potest .49. et EG. potest .16. simul iuncta faciunt .65. et 65
+est DE. iunctum cum AE. facit radix de :math:`253\frac{4}{49}`. Tantum erit .AD. Et
+ita habes, quod pyramis triangulares ABCD. cuius unum latus sue basis
+id est .DB. est .13. et BC .14. et CD .15. In qua piramide est spera
+cuius axis est .6. brachiorum, et tangit cum eius superficie qualibet
+faciem pyramidis in puncto. Dico quod latus .AB. est radix :math:`240\frac{4}{49}`. et
+AC. est radix de :math:`268\frac{4}{49}`. et AD. est radix de :math:`253\frac{4}{49}`. de quibus fuerat que-
+situm.
+
+**XIIII.** Quedam pyramis est, cuius basa est quadrata, et alie fa-
+cies sunt triangulares. Basa eius est .BCDE. et eius cacu-
+men est .A. et quodlibet latus basis est .6. Et una superficies plana
+ipsam intersecat per transversum scindendo AB et AE supra basem
+
+.. [#f0130_1] So MS (`multicatum`), for `multiplicatum`.
+.. [#f0130_2] Scribal slip in MS (`231 581/625`) for :math:`235\frac{581}{625}` (given correctly on f. 62r); the following quotient :math:`188\frac{4}{49}` uses the true value.

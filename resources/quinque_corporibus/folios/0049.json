@@ -1,0 +1,36 @@
+{
+  "folio": "0049",
+  "ms_folio": "f. 22r",
+  "section": "tractatus_1",
+  "role": "content",
+  "cases_started": ["L", "LI", "LII"],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0049.g1",
+      "file": "0049.g1.png",
+      "svg_file": "",
+      "bbox": [215, 1628, 440, 442],
+      "bbox_xyxy": [215, 1628, 655, 2070],
+      "type": "diagram",
+      "label": "Fig. 50 (Tr. I, Casus L)",
+      "caption": "Red-ink circle (labeled 50) with vertical diameter 10 divided into 3 and 7 by an oblique chord divided into 3 1/2 and 6.",
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0049.g2",
+      "file": "0049.g2.png",
+      "svg_file": "",
+      "bbox": [700, 1620, 470, 465],
+      "bbox_xyxy": [700, 1620, 1170, 2085],
+      "type": "diagram",
+      "label": "Fig. 51 (Tr. I, Casus LI)",
+      "caption": "Red-ink circle (labeled 51) with vertical diameter, interior label Superficies 48 (slip for 28), and outer-arc label Circunferentia Rx 352.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

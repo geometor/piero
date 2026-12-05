@@ -1,0 +1,7 @@
+Front Flyleaf I Verso (``cy_0001v``)
+====================================
+
+- **Manuscript**: Biblioteca Apostolica Vaticana, Cod. Urb. lat. 632
+- **Scan**: ``0004`` (front paper flyleaf ``I v``, manifest label ``1v`` / ``cy_0001v``, 1600 x 2391 px)
+- **Description**: Blank verso of front paper flyleaf ``I``, showing only brown marginal staining along the outer edges and very faint show-through of the pencil ``Urb.`` inscription on the recto.
+- **Editorial Status**: Blank flyleaf verso (``skip: true``).

@@ -1,0 +1,33 @@
+{
+  "folio": "0111",
+  "ms_folio": "f. 53r",
+  "section": "tractatus_4",
+  "role": "content",
+  "cases_started": [],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0111.g1",
+      "file": "0111.g1.png",
+      "svg_file": "",
+      "bbox": [
+        725,
+        1618,
+        595,
+        522
+      ],
+      "bbox_xyxy": [
+        725,
+        1618,
+        1320,
+        2140
+      ],
+      "type": "diagram",
+      "label": "Pentagonal Face Truncation to Regular Decagon (Points A, B, K, D, L, C)",
+      "caption": "Red-ink construction of the decagon edge KL inscribed along the side BC of a pentagonal face of the dodecahedron with center A, f. 53r.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

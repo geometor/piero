@@ -1,0 +1,35 @@
+{
+  "folio": "0110",
+  "ms_folio": "f. 52v",
+  "section": "tractatus_4",
+  "role": "content",
+  "cases_started": [
+    "III"
+  ],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0110.g1",
+      "file": "0110.g1.png",
+      "svg_file": "",
+      "bbox": [
+        480,
+        1618,
+        560,
+        527
+      ],
+      "bbox_xyxy": [
+        480,
+        1618,
+        1040,
+        2145
+      ],
+      "type": "diagram",
+      "label": "Decagonal Sector FGH in Circle of Diameter 8 (Truncated Dodecahedron)",
+      "caption": "Red-ink construction of the decagonal triangle FGH inside a circle of diameter 8, annotated with R 20 m 2 and 10 p R 20, for the truncated dodecahedron, f. 52v.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

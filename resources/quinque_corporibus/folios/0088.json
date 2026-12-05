@@ -1,0 +1,37 @@
+{
+  "folio": "0088",
+  "ms_folio": "f. 41v",
+  "section": "tractatus_3",
+  "role": "content",
+  "cases_started": ["VI", "VII", "VIII"],
+  "verified_vision": true,
+  "transcription_blocked": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0088.g1",
+      "file": "0088.g1.png",
+      "svg_file": "",
+      "bbox": [435, 1635, 430, 410],
+      "bbox_xyxy": [435, 1635, 865, 2045],
+      "type": "diagram",
+      "label": "Case VI — Tetrahedron Inscribed in Octahedron",
+      "caption": "Red-ink diagram for Case VI showing the inscribed figure inside the regular octahedron.",
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0088.g2",
+      "file": "0088.g2.png",
+      "svg_file": "",
+      "bbox": [910, 1635, 485, 470],
+      "bbox_xyxy": [910, 1635, 1395, 2105],
+      "type": "diagram",
+      "label": "Case VII — Cube Inscribed in Regular Dodecahedron",
+      "caption": "Red-ink perspective drawing of a regular dodecahedron (edge 4) with an inscribed cube, annotated with 'lato cubo 2 piu Rx 20'.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

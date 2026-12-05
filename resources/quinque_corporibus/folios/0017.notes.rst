@@ -1,0 +1,15 @@
+Folio 6r — Centroid Summary & Division of Triangles by Parallel Lines
+=====================================================================
+
+- **Manuscript**: Biblioteca Apostolica Vaticana, Cod. Urb. lat. 632, ``f. 6r`` (scan ``0017``, 1600 x 2358 px)
+- **Foliation & Layout**:
+  - Faint ink foliation numeral ``6`` in the upper-right margin; small numeral ``5`` in the lower-right corner.
+  - Lines 1–11 finish the 13–14–15 triangle centroid segment lengths from ``f. 5v`` (``0016``).
+  - Line 12: two-line red initial ``V`` introduces the section on dividing triangles (*Videtur preterea dicendum de divisione ipsorum triangulorum...*).
+  - Line 15: two-line red initial ``O`` states the square-ratio similarity theorem (*Omnis igitur trianguli eadem proportio...*).
+  - Line 19: two-line red initial ``S`` begins the worked example on the 13–14–15 triangle cut by midline ``F.G.`` parallel to base ``B.C.``, continuing onto ``f. 6v`` (``0018``).
+- **Diagrams**:
+  - Lower margin contains a red-ink triangle ``A b c`` (``0017.g1.png``) with sides ``15``, ``13``, ``14``, vertical altitude from ``A``, and parallel dividing line ``F h G``.
+- **Scribal Notes**:
+  - Line 2: ``est radix 18 25/36. Et habes quod C.F.`` is marked with sublinear cancellation/expunction dots (false start immediately corrected on line 3 with ``est radix 18 714025/1028196``).
+  - Arithmetic slips preserved diplomatically: line 1 ``74 827904/1028196`` and line 10 ``74 799908/1028196`` (exact value :math:`74\frac{799708}{1028196}`), line 6 ``14 1/16`` (correctly ``14 1/36`` on lines 7 and 11), line 10 ``714026`` (for ``714025``).

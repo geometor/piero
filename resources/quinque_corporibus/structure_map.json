@@ -3,7 +3,12 @@
   "title": "Libellus de Quinque Corporibus Regularibus",
   "author": "Piero della Francesca (c. 1415 – 1492)",
   "composition_date": "c. 1482–1492 (Urbino / Borgo Sansepolcro)",
-  "tracks": ["en", "la", "it_1509", "notes"],
+  "tracks": [
+    "en",
+    "la",
+    "it_1509",
+    "notes"
+  ],
   "primary_witnesses": {
     "urb_lat_632": {
       "siglum": "U",
@@ -37,47 +42,1730 @@
       "mancini_pages": "488–489",
       "pacioli_1509_scans": "0085",
       "cases_count": 0,
-      "summary": "Dedication placing the Libellus alongside De prospectiva pingendi in the Ducal Library of Urbino."
+      "summary": "Dedication placing the Libellus alongside De prospectiva pingendi in the Ducal Library of Urbino.",
+      "scan_range": "0007–0008",
+      "folios": [
+        "0007",
+        "0008"
+      ]
     },
     {
       "id": "tractatus_1",
       "title_la": "Tractatus Primus — De figuris planis",
       "title_en": "First Treatise — On Plane Figures and Pentagonal Chords",
-      "urb_lat_632_folios": "f. 2r – 21v",
+      "urb_lat_632_folios": "f. 2r – 23v",
       "mancini_pages": "490–516",
       "pacioli_1509_scans": "0085 – 0100",
-      "cases_count": 55,
-      "summary": "Exact radical mensuration of triangles, squares, regular pentagons over Q(phi), hexagons, octagons, and inscribed circle chords."
+      "cases_count": 56,
+      "summary": "Exact radical mensuration of triangles, squares, regular pentagons over Q(phi), hexagons, octagons, and inscribed circle chords.",
+      "scan_range": "0009–0052",
+      "folios": [
+        "0009",
+        "0010",
+        "0011",
+        "0012",
+        "0013",
+        "0014",
+        "0015",
+        "0016",
+        "0017",
+        "0018",
+        "0019",
+        "0020",
+        "0021",
+        "0022",
+        "0023",
+        "0024",
+        "0025",
+        "0026",
+        "0027",
+        "0028",
+        "0029",
+        "0030",
+        "0031",
+        "0032",
+        "0033",
+        "0034",
+        "0035",
+        "0036",
+        "0037",
+        "0038",
+        "0039",
+        "0040",
+        "0041",
+        "0042",
+        "0043",
+        "0044",
+        "0045",
+        "0046",
+        "0047",
+        "0048",
+        "0049",
+        "0050",
+        "0051",
+        "0052"
+      ]
     },
     {
       "id": "tractatus_2",
       "title_la": "Tractatus Secundus — De quinque corporibus regularibus in sphaera",
       "title_en": "Second Treatise — The Five Regular Bodies Inscribed in a Sphere",
-      "urb_lat_632_folios": "f. 22r – 36v",
+      "urb_lat_632_folios": "f. 24r – 37v",
       "mancini_pages": "517–537",
       "pacioli_1509_scans": "0101 – 0111",
       "cases_count": 37,
-      "summary": "Arithmetization of Euclid Book XIII: edges, altitudes, surface areas, circumspheres, and volumes of Tetrahedron, Cube, Octahedron, Icosahedron, and Dodecahedron in a sphere of diameter 12."
+      "summary": "Arithmetization of Euclid Book XIII: edges, altitudes, surface areas, circumspheres, and volumes of Tetrahedron, Cube, Octahedron, Icosahedron, and Dodecahedron in a sphere of diameter 12.",
+      "scan_range": "0053–0080",
+      "folios": [
+        "0053",
+        "0054",
+        "0055",
+        "0056",
+        "0057",
+        "0058",
+        "0059",
+        "0060",
+        "0061",
+        "0062",
+        "0063",
+        "0064",
+        "0065",
+        "0066",
+        "0067",
+        "0068",
+        "0069",
+        "0070",
+        "0071",
+        "0072",
+        "0073",
+        "0074",
+        "0075",
+        "0076",
+        "0077",
+        "0078",
+        "0079",
+        "0080"
+      ]
     },
     {
       "id": "tractatus_3",
       "title_la": "Tractatus Tertius — De mutua inscriptione corporum regularium",
       "title_en": "Third Treatise — Mutual Inscriptions of the Five Regular Solids",
-      "urb_lat_632_folios": "f. 37r – 50v",
+      "urb_lat_632_folios": "f. 38r – 49r",
       "mancini_pages": "538–557",
       "pacioli_1509_scans": "0111 – 0121",
       "cases_count": 29,
-      "summary": "Pairwise inscriptions among the Platonic solids, highlighted by Casus 4: Piero's original inscription of a Regular Icosahedron of edge sqrt(180) - 6 = 6/phi inside a Cube of edge 12."
+      "summary": "Pairwise inscriptions among the Platonic solids, highlighted by Casus 4: Piero's original inscription of a Regular Icosahedron of edge sqrt(180) - 6 = 6/phi inside a Cube of edge 12.",
+      "scan_range": "0081–0103",
+      "folios": [
+        "0081",
+        "0082",
+        "0083",
+        "0084",
+        "0085",
+        "0086",
+        "0087",
+        "0088",
+        "0089",
+        "0090",
+        "0091",
+        "0092",
+        "0093",
+        "0094",
+        "0095",
+        "0096",
+        "0097",
+        "0098",
+        "0099",
+        "0100",
+        "0101",
+        "0102",
+        "0103"
+      ]
     },
     {
       "id": "tractatus_4",
       "title_la": "Tractatus Quartus — De corporibus irregularibus et sphaericis",
       "title_en": "Fourth Treatise — Irregular, Truncated Archimedean & Vaulted Bodies",
-      "urb_lat_632_folios": "f. 51r – 68v",
+      "urb_lat_632_folios": "f. 49v – 68r",
       "mancini_pages": "558–580",
       "pacioli_1509_scans": "0121 – 0136",
-      "cases_count": 19,
-      "summary": "Five truncated Archimedean solids, 72-faced mazzocchio sphere, 6-edge general tetrahedron volume formula (anticipating Cayley-Menger), and exact bicylinder cross-vault volume (2/3)d^3."
+      "cases_count": 18,
+      "summary": "Five truncated Archimedean solids, 72-faced mazzocchio sphere, 6-edge general tetrahedron volume formula (anticipating Cayley-Menger), and exact bicylinder cross-vault volume (2/3)d^3.",
+      "scan_range": "0104–0141",
+      "folios": [
+        "0104",
+        "0105",
+        "0106",
+        "0107",
+        "0108",
+        "0109",
+        "0110",
+        "0111",
+        "0112",
+        "0113",
+        "0114",
+        "0115",
+        "0116",
+        "0117",
+        "0118",
+        "0119",
+        "0120",
+        "0121",
+        "0122",
+        "0123",
+        "0124",
+        "0125",
+        "0126",
+        "0127",
+        "0128",
+        "0129",
+        "0130",
+        "0131",
+        "0132",
+        "0133",
+        "0134",
+        "0135",
+        "0136",
+        "0137",
+        "0138",
+        "0139",
+        "0140",
+        "0141"
+      ]
     }
-  ]
+  ],
+  "witness": "Biblioteca Apostolica Vaticana: Cod. Urb. lat. 632 (IIIF)",
+  "total_scans": 154,
+  "folios": {
+    "0001": {
+      "kind": "blank",
+      "role": "cover",
+      "ms_folio": "piatto anteriore",
+      "section": "binding"
+    },
+    "0002": {
+      "kind": "blank",
+      "role": "flyleaf",
+      "ms_folio": "risguardia anteriore",
+      "section": "frontmatter"
+    },
+    "0003": {
+      "kind": "blank",
+      "role": "flyleaf",
+      "ms_folio": "f. I r (flyleaf)",
+      "section": "frontmatter"
+    },
+    "0004": {
+      "kind": "blank",
+      "role": "blank",
+      "ms_folio": "f. I v (flyleaf)",
+      "section": "frontmatter"
+    },
+    "0005": {
+      "kind": "blank",
+      "role": "blank",
+      "ms_folio": "f. II r (flyleaf)",
+      "section": "frontmatter"
+    },
+    "0006": {
+      "kind": "blank",
+      "role": "blank",
+      "ms_folio": "f. II v (flyleaf)",
+      "section": "frontmatter"
+    },
+    "0007": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 1r",
+      "section": "epistola",
+      "cases_started": [],
+      "graphics_count": 0,
+      "transcription_blocked": false
+    },
+    "0008": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 1v",
+      "section": "epistola",
+      "cases_started": [],
+      "graphics_count": 0,
+      "transcription_blocked": false
+    },
+    "0009": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 2r",
+      "section": "tractatus_1",
+      "cases_started": [],
+      "graphics_count": 1,
+      "transcription_blocked": true
+    },
+    "0010": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 2v",
+      "section": "tractatus_1",
+      "cases_started": [],
+      "graphics_count": 1,
+      "transcription_blocked": false
+    },
+    "0011": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 3r",
+      "section": "tractatus_1",
+      "cases_started": [],
+      "graphics_count": 1,
+      "transcription_blocked": true
+    },
+    "0012": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 3v",
+      "section": "tractatus_1",
+      "cases_started": [],
+      "graphics_count": 2,
+      "transcription_blocked": true
+    },
+    "0013": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 4r",
+      "section": "tractatus_1",
+      "cases_started": [],
+      "graphics_count": 1,
+      "transcription_blocked": true
+    },
+    "0014": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 4v",
+      "section": "tractatus_1",
+      "cases_started": [],
+      "graphics_count": 1,
+      "transcription_blocked": true
+    },
+    "0015": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 5r",
+      "section": "tractatus_1",
+      "cases_started": [],
+      "graphics_count": 1,
+      "transcription_blocked": false
+    },
+    "0016": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 5v",
+      "section": "tractatus_1",
+      "cases_started": [],
+      "graphics_count": 1,
+      "transcription_blocked": false
+    },
+    "0017": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 6r",
+      "section": "tractatus_1",
+      "cases_started": [],
+      "graphics_count": 1,
+      "transcription_blocked": false
+    },
+    "0018": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 6v",
+      "section": "tractatus_1",
+      "cases_started": [],
+      "graphics_count": 1,
+      "transcription_blocked": false
+    },
+    "0019": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 7r",
+      "section": "tractatus_1",
+      "cases_started": [],
+      "graphics_count": 1,
+      "transcription_blocked": false
+    },
+    "0020": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 7v",
+      "section": "tractatus_1",
+      "cases_started": [],
+      "graphics_count": 1,
+      "transcription_blocked": false
+    },
+    "0021": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 8r",
+      "section": "tractatus_1",
+      "cases_started": [],
+      "graphics_count": 2,
+      "transcription_blocked": false
+    },
+    "0022": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 8v",
+      "section": "tractatus_1",
+      "cases_started": [],
+      "graphics_count": 2,
+      "transcription_blocked": false
+    },
+    "0023": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 9r",
+      "section": "tractatus_1",
+      "cases_started": [],
+      "graphics_count": 2,
+      "transcription_blocked": true
+    },
+    "0024": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 9v",
+      "section": "tractatus_1",
+      "cases_started": [],
+      "graphics_count": 2,
+      "transcription_blocked": false
+    },
+    "0025": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 10r",
+      "section": "tractatus_1",
+      "cases_started": [],
+      "graphics_count": 1,
+      "transcription_blocked": true
+    },
+    "0026": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 10v",
+      "section": "tractatus_1",
+      "cases_started": [],
+      "graphics_count": 2,
+      "transcription_blocked": false
+    },
+    "0027": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 11r",
+      "section": "tractatus_1",
+      "cases_started": [],
+      "graphics_count": 2,
+      "transcription_blocked": true
+    },
+    "0028": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 11v",
+      "section": "tractatus_1",
+      "cases_started": [],
+      "graphics_count": 1,
+      "transcription_blocked": true
+    },
+    "0029": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 12r",
+      "section": "tractatus_1",
+      "cases_started": [
+        "XXIIII"
+      ],
+      "graphics_count": 1,
+      "transcription_blocked": false
+    },
+    "0030": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 12v",
+      "section": "tractatus_1",
+      "cases_started": [
+        "XXV"
+      ],
+      "graphics_count": 2,
+      "transcription_blocked": true
+    },
+    "0031": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 13r",
+      "section": "tractatus_1",
+      "cases_started": [
+        "XXVI"
+      ],
+      "graphics_count": 2,
+      "transcription_blocked": false
+    },
+    "0032": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 13v",
+      "section": "tractatus_1",
+      "cases_started": [
+        "XXVII",
+        "XXVIII"
+      ],
+      "graphics_count": 2,
+      "transcription_blocked": false
+    },
+    "0033": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 14r",
+      "section": "tractatus_1",
+      "cases_started": [
+        "XXVIIII"
+      ],
+      "graphics_count": 2,
+      "transcription_blocked": true
+    },
+    "0034": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 14v",
+      "section": "tractatus_1",
+      "cases_started": [
+        "XXX"
+      ],
+      "graphics_count": 2,
+      "transcription_blocked": true
+    },
+    "0035": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 15r",
+      "section": "tractatus_1",
+      "cases_started": [
+        "XXXI"
+      ],
+      "graphics_count": 1,
+      "transcription_blocked": false
+    },
+    "0036": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 15v",
+      "section": "tractatus_1",
+      "cases_started": [
+        "XXXII"
+      ],
+      "graphics_count": 1,
+      "transcription_blocked": false
+    },
+    "0037": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 16r",
+      "section": "tractatus_1",
+      "cases_started": [
+        "XXXIII",
+        "XXXIIII"
+      ],
+      "graphics_count": 1,
+      "transcription_blocked": false
+    },
+    "0038": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 16v",
+      "section": "tractatus_1",
+      "cases_started": [
+        "XXXV"
+      ],
+      "graphics_count": 1,
+      "transcription_blocked": false
+    },
+    "0039": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 17r",
+      "section": "tractatus_1",
+      "cases_started": [
+        "XXXVI",
+        "XXXVII"
+      ],
+      "graphics_count": 2,
+      "transcription_blocked": false
+    },
+    "0040": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 17v",
+      "section": "tractatus_1",
+      "cases_started": [],
+      "graphics_count": 1,
+      "transcription_blocked": false
+    },
+    "0041": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 18r",
+      "section": "tractatus_1",
+      "cases_started": [
+        "XXXVIII"
+      ],
+      "graphics_count": 1,
+      "transcription_blocked": false
+    },
+    "0042": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 18v",
+      "section": "tractatus_1",
+      "cases_started": [
+        "XXXIX"
+      ],
+      "graphics_count": 2,
+      "transcription_blocked": false
+    },
+    "0043": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 19r",
+      "section": "tractatus_1",
+      "cases_started": [
+        "XL"
+      ],
+      "graphics_count": 1,
+      "transcription_blocked": false
+    },
+    "0044": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 19v",
+      "section": "tractatus_1",
+      "cases_started": [
+        "XLI"
+      ],
+      "graphics_count": 1,
+      "transcription_blocked": false
+    },
+    "0045": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 20r",
+      "section": "tractatus_1",
+      "cases_started": [
+        "XLII",
+        "XLIII"
+      ],
+      "graphics_count": 1,
+      "transcription_blocked": false
+    },
+    "0046": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 20v",
+      "section": "tractatus_1",
+      "cases_started": [
+        "XLIIII"
+      ],
+      "graphics_count": 1,
+      "transcription_blocked": true
+    },
+    "0047": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 21r",
+      "section": "tractatus_1",
+      "cases_started": [
+        "XLV",
+        "XLVI",
+        "XLVII"
+      ],
+      "graphics_count": 3,
+      "transcription_blocked": false
+    },
+    "0048": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 21v",
+      "section": "tractatus_1",
+      "cases_started": [
+        "XLVIII",
+        "XLVIIII"
+      ],
+      "graphics_count": 2,
+      "transcription_blocked": false
+    },
+    "0049": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 22r",
+      "section": "tractatus_1",
+      "cases_started": [
+        "L",
+        "LI",
+        "LII"
+      ],
+      "graphics_count": 2,
+      "transcription_blocked": false
+    },
+    "0050": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 22v",
+      "section": "tractatus_1",
+      "cases_started": [
+        "LIII",
+        "LIIII"
+      ],
+      "graphics_count": 2,
+      "transcription_blocked": false
+    },
+    "0051": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 23r",
+      "section": "tractatus_1",
+      "cases_started": [
+        "LV",
+        "LVI"
+      ],
+      "graphics_count": 2,
+      "transcription_blocked": false
+    },
+    "0052": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 23v",
+      "section": "tractatus_1",
+      "cases_started": [],
+      "graphics_count": 1,
+      "transcription_blocked": false
+    },
+    "0053": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 24r",
+      "section": "tractatus_2",
+      "cases_started": [],
+      "graphics_count": 2,
+      "transcription_blocked": false
+    },
+    "0054": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 24v",
+      "section": "tractatus_2",
+      "cases_started": [
+        "I"
+      ],
+      "graphics_count": 1,
+      "transcription_blocked": false
+    },
+    "0055": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 25r",
+      "section": "tractatus_2",
+      "cases_started": [
+        "II",
+        "III",
+        "IIII"
+      ],
+      "graphics_count": 2,
+      "transcription_blocked": false
+    },
+    "0056": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 25v",
+      "section": "tractatus_2",
+      "cases_started": [
+        "V"
+      ],
+      "graphics_count": 2,
+      "transcription_blocked": false
+    },
+    "0057": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 26r",
+      "section": "tractatus_2",
+      "cases_started": [
+        "VI",
+        "VII"
+      ],
+      "graphics_count": 2,
+      "transcription_blocked": true
+    },
+    "0058": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 26v",
+      "section": "tractatus_2",
+      "cases_started": [
+        "VIII",
+        "VIIII"
+      ],
+      "graphics_count": 2,
+      "transcription_blocked": true
+    },
+    "0059": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 27r",
+      "section": "tractatus_2",
+      "cases_started": [
+        "X"
+      ],
+      "graphics_count": 2,
+      "transcription_blocked": false
+    },
+    "0060": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 27v",
+      "section": "tractatus_2",
+      "cases_started": [
+        "XI"
+      ],
+      "graphics_count": 1,
+      "transcription_blocked": false
+    },
+    "0061": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 28r",
+      "section": "tractatus_2",
+      "cases_started": [
+        "XII"
+      ],
+      "graphics_count": 1,
+      "transcription_blocked": false
+    },
+    "0062": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 28v",
+      "section": "tractatus_2",
+      "cases_started": [
+        "XIII"
+      ],
+      "graphics_count": 2,
+      "transcription_blocked": false
+    },
+    "0063": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 29r",
+      "section": "tractatus_2",
+      "cases_started": [
+        "XIIII",
+        "XV"
+      ],
+      "graphics_count": 2,
+      "transcription_blocked": false
+    },
+    "0064": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 29v",
+      "section": "tractatus_2",
+      "cases_started": [
+        "XVI",
+        "XVII"
+      ],
+      "graphics_count": 2,
+      "transcription_blocked": false
+    },
+    "0065": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 30r",
+      "section": "tractatus_2",
+      "cases_started": [
+        "XVIII",
+        "XVIIII",
+        "XX"
+      ],
+      "graphics_count": 3,
+      "transcription_blocked": true
+    },
+    "0066": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 30v",
+      "section": "tractatus_2",
+      "cases_started": [
+        "XXI",
+        "XXII"
+      ],
+      "graphics_count": 3,
+      "transcription_blocked": true
+    },
+    "0067": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 31r",
+      "section": "tractatus_2",
+      "cases_started": [
+        "XXIII",
+        "XXIIII"
+      ],
+      "graphics_count": 2,
+      "transcription_blocked": false
+    },
+    "0068": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 31v",
+      "section": "tractatus_2",
+      "cases_started": [
+        "XXV",
+        "XXVI"
+      ],
+      "graphics_count": 2,
+      "transcription_blocked": false
+    },
+    "0069": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 32r",
+      "section": "tractatus_2",
+      "cases_started": [
+        "XXVII"
+      ],
+      "graphics_count": 2,
+      "transcription_blocked": false
+    },
+    "0070": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 32v",
+      "section": "tractatus_2",
+      "cases_started": [
+        "XXVIII"
+      ],
+      "graphics_count": 1,
+      "transcription_blocked": true
+    },
+    "0071": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 33r",
+      "section": "tractatus_2",
+      "cases_started": [
+        "XXVIIII"
+      ],
+      "graphics_count": 1,
+      "transcription_blocked": false
+    },
+    "0072": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 33v",
+      "section": "tractatus_2",
+      "cases_started": [
+        "XXX"
+      ],
+      "graphics_count": 1,
+      "transcription_blocked": true
+    },
+    "0073": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 34r",
+      "section": "tractatus_2",
+      "cases_started": [],
+      "graphics_count": 1,
+      "transcription_blocked": true
+    },
+    "0074": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 34v",
+      "section": "tractatus_2",
+      "cases_started": [
+        "XXXI"
+      ],
+      "graphics_count": 2,
+      "transcription_blocked": true
+    },
+    "0075": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 35r",
+      "section": "tractatus_2",
+      "cases_started": [
+        "XXXII"
+      ],
+      "graphics_count": 1,
+      "transcription_blocked": false
+    },
+    "0076": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 35v",
+      "section": "tractatus_2",
+      "cases_started": [
+        "XXXIII"
+      ],
+      "graphics_count": 2,
+      "transcription_blocked": true
+    },
+    "0077": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 36r",
+      "section": "tractatus_2",
+      "cases_started": [
+        "XXXIIII",
+        "XXXV"
+      ],
+      "graphics_count": 2,
+      "transcription_blocked": true
+    },
+    "0078": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 36v",
+      "section": "tractatus_2",
+      "cases_started": [
+        "XXXVI"
+      ],
+      "graphics_count": 1,
+      "transcription_blocked": false
+    },
+    "0079": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 37r",
+      "section": "tractatus_2",
+      "cases_started": [
+        "XXXVII"
+      ],
+      "graphics_count": 1,
+      "transcription_blocked": false
+    },
+    "0080": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 37v",
+      "section": "tractatus_2",
+      "cases_started": [],
+      "graphics_count": 1,
+      "transcription_blocked": true
+    },
+    "0081": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 38r",
+      "section": "tractatus_3",
+      "cases_started": [
+        "I"
+      ],
+      "graphics_count": 3,
+      "transcription_blocked": false
+    },
+    "0082": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 38v",
+      "section": "tractatus_3",
+      "cases_started": [
+        "II",
+        "III"
+      ],
+      "graphics_count": 1,
+      "transcription_blocked": false
+    },
+    "0083": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 39r",
+      "section": "tractatus_3",
+      "cases_started": [
+        "IIII"
+      ],
+      "graphics_count": 1,
+      "transcription_blocked": true
+    },
+    "0084": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 39v",
+      "section": "tractatus_3",
+      "cases_started": [],
+      "graphics_count": 1,
+      "transcription_blocked": true
+    },
+    "0085": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 40r",
+      "section": "tractatus_3",
+      "cases_started": [],
+      "graphics_count": 0,
+      "transcription_blocked": true
+    },
+    "0086": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 40v",
+      "section": "tractatus_3",
+      "cases_started": [
+        "V"
+      ],
+      "graphics_count": 1,
+      "transcription_blocked": true
+    },
+    "0087": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 41r",
+      "section": "tractatus_3",
+      "cases_started": [],
+      "graphics_count": 1,
+      "transcription_blocked": true
+    },
+    "0088": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 41v",
+      "section": "tractatus_3",
+      "cases_started": [
+        "VI",
+        "VII",
+        "VIII"
+      ],
+      "graphics_count": 2,
+      "transcription_blocked": true
+    },
+    "0089": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 42r",
+      "section": "tractatus_3",
+      "cases_started": [
+        "VIIII"
+      ],
+      "graphics_count": 2,
+      "transcription_blocked": false
+    },
+    "0090": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 42v",
+      "section": "tractatus_3",
+      "cases_started": [
+        "X"
+      ],
+      "graphics_count": 1,
+      "transcription_blocked": false
+    },
+    "0091": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 43r",
+      "section": "tractatus_3",
+      "cases_started": [
+        "XI"
+      ],
+      "graphics_count": 1,
+      "transcription_blocked": false
+    },
+    "0092": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 43v",
+      "section": "tractatus_3",
+      "cases_started": [
+        "XII"
+      ],
+      "graphics_count": 2,
+      "transcription_blocked": false
+    },
+    "0093": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 44r",
+      "section": "tractatus_3",
+      "cases_started": [
+        "XIII"
+      ],
+      "graphics_count": 1,
+      "transcription_blocked": false
+    },
+    "0094": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 44v",
+      "section": "tractatus_3",
+      "cases_started": [
+        "XIIII",
+        "XV"
+      ],
+      "graphics_count": 2,
+      "transcription_blocked": false
+    },
+    "0095": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 45r",
+      "section": "tractatus_3",
+      "cases_started": [
+        "XVI",
+        "XVII",
+        "XVIII",
+        "XIX"
+      ],
+      "graphics_count": 5,
+      "transcription_blocked": true
+    },
+    "0096": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 45v",
+      "section": "tractatus_3",
+      "cases_started": [
+        "XX",
+        "XXI"
+      ],
+      "graphics_count": 6,
+      "transcription_blocked": false
+    },
+    "0097": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 46r",
+      "section": "tractatus_3",
+      "cases_started": [
+        "XXII",
+        "XXIII"
+      ],
+      "graphics_count": 2,
+      "transcription_blocked": false
+    },
+    "0098": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 46v",
+      "section": "tractatus_3",
+      "cases_started": [
+        "XXIIII",
+        "XXV"
+      ],
+      "graphics_count": 1,
+      "transcription_blocked": false
+    },
+    "0099": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 47r",
+      "section": "tractatus_3",
+      "cases_started": [
+        "XXVI"
+      ],
+      "graphics_count": 1,
+      "transcription_blocked": false
+    },
+    "0100": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 47v",
+      "section": "tractatus_3",
+      "cases_started": [
+        "XXVII"
+      ],
+      "graphics_count": 1,
+      "transcription_blocked": false
+    },
+    "0101": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 48r",
+      "section": "tractatus_3",
+      "cases_started": [
+        "XXVIII"
+      ],
+      "graphics_count": 1,
+      "transcription_blocked": false
+    },
+    "0102": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 48v",
+      "section": "tractatus_3",
+      "cases_started": [
+        "XXVIIII"
+      ],
+      "graphics_count": 1,
+      "transcription_blocked": false
+    },
+    "0103": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 49r",
+      "section": "tractatus_3",
+      "cases_started": [],
+      "graphics_count": 1,
+      "transcription_blocked": false
+    },
+    "0104": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 49v",
+      "section": "tractatus_4",
+      "cases_started": [
+        "case_unnumbered"
+      ],
+      "graphics_count": 2,
+      "transcription_blocked": false
+    },
+    "0105": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 50r",
+      "section": "tractatus_4",
+      "cases_started": [],
+      "graphics_count": 1,
+      "transcription_blocked": false
+    },
+    "0106": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 50v",
+      "section": "tractatus_4",
+      "cases_started": [],
+      "graphics_count": 0,
+      "transcription_blocked": true
+    },
+    "0107": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 51r",
+      "section": "tractatus_4",
+      "cases_started": [],
+      "graphics_count": 1,
+      "transcription_blocked": true
+    },
+    "0108": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 51v",
+      "section": "tractatus_4",
+      "cases_started": [
+        "II"
+      ],
+      "graphics_count": 0,
+      "transcription_blocked": false
+    },
+    "0109": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 52r",
+      "section": "tractatus_4",
+      "cases_started": [],
+      "graphics_count": 1,
+      "transcription_blocked": false
+    },
+    "0110": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 52v",
+      "section": "tractatus_4",
+      "cases_started": [
+        "III"
+      ],
+      "graphics_count": 1,
+      "transcription_blocked": false
+    },
+    "0111": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 53r",
+      "section": "tractatus_4",
+      "cases_started": [],
+      "graphics_count": 1,
+      "transcription_blocked": false
+    },
+    "0112": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 53v",
+      "section": "tractatus_4",
+      "cases_started": [
+        "IIII"
+      ],
+      "graphics_count": 1,
+      "transcription_blocked": false
+    },
+    "0113": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 54r",
+      "section": "tractatus_4",
+      "cases_started": [],
+      "graphics_count": 0,
+      "transcription_blocked": false
+    },
+    "0114": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 54v",
+      "section": "tractatus_4",
+      "cases_started": [
+        "V"
+      ],
+      "graphics_count": 0,
+      "transcription_blocked": false
+    },
+    "0115": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 55r",
+      "section": "tractatus_4",
+      "cases_started": [],
+      "graphics_count": 1,
+      "transcription_blocked": false
+    },
+    "0116": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 55v",
+      "section": "tractatus_4",
+      "cases_started": [
+        "VI"
+      ],
+      "graphics_count": 0,
+      "transcription_blocked": false
+    },
+    "0117": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 56r",
+      "section": "tractatus_4",
+      "cases_started": [],
+      "graphics_count": 1,
+      "transcription_blocked": false
+    },
+    "0118": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 56v",
+      "section": "tractatus_4",
+      "cases_started": [
+        "VII"
+      ],
+      "graphics_count": 1,
+      "transcription_blocked": true
+    },
+    "0119": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 57r",
+      "section": "tractatus_4",
+      "cases_started": [
+        "VIII"
+      ],
+      "graphics_count": 1,
+      "transcription_blocked": true
+    },
+    "0120": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 57v",
+      "section": "tractatus_4",
+      "cases_started": [],
+      "graphics_count": 1,
+      "transcription_blocked": false
+    },
+    "0121": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 58r",
+      "section": "tractatus_4",
+      "cases_started": [
+        "IX"
+      ],
+      "graphics_count": 1,
+      "transcription_blocked": false
+    },
+    "0122": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 58v",
+      "section": "tractatus_4",
+      "cases_started": [],
+      "graphics_count": 0,
+      "transcription_blocked": false
+    },
+    "0123": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 59r",
+      "section": "tractatus_4",
+      "cases_started": [],
+      "graphics_count": 1,
+      "transcription_blocked": false
+    },
+    "0124": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 59v",
+      "section": "tractatus_4",
+      "cases_started": [
+        "X"
+      ],
+      "graphics_count": 0,
+      "transcription_blocked": false
+    },
+    "0125": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 60r",
+      "section": "tractatus_4",
+      "cases_started": [],
+      "graphics_count": 1,
+      "transcription_blocked": false
+    },
+    "0126": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 60v",
+      "section": "tractatus_4",
+      "cases_started": [],
+      "graphics_count": 1,
+      "transcription_blocked": true
+    },
+    "0127": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 61r",
+      "section": "tractatus_4",
+      "cases_started": [
+        "XI"
+      ],
+      "graphics_count": 1,
+      "transcription_blocked": false
+    },
+    "0128": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 61v",
+      "section": "tractatus_4",
+      "cases_started": [
+        "XII"
+      ],
+      "graphics_count": 0,
+      "transcription_blocked": false
+    },
+    "0129": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 62r",
+      "section": "tractatus_4",
+      "cases_started": [],
+      "graphics_count": 2,
+      "transcription_blocked": false
+    },
+    "0130": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 62v",
+      "section": "tractatus_4",
+      "cases_started": [
+        "XIIII"
+      ],
+      "graphics_count": 0,
+      "transcription_blocked": false
+    },
+    "0131": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 63r",
+      "section": "tractatus_4",
+      "cases_started": [],
+      "graphics_count": 2,
+      "transcription_blocked": false
+    },
+    "0132": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 63v",
+      "section": "tractatus_4",
+      "cases_started": [],
+      "graphics_count": 1,
+      "transcription_blocked": false
+    },
+    "0133": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 64r",
+      "section": "tractatus_4",
+      "cases_started": [
+        "XIIII"
+      ],
+      "graphics_count": 0,
+      "transcription_blocked": false
+    },
+    "0134": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 64v",
+      "section": "tractatus_4",
+      "cases_started": [],
+      "graphics_count": 2,
+      "transcription_blocked": false
+    },
+    "0135": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 65r",
+      "section": "tractatus_4",
+      "cases_started": [
+        "XV"
+      ],
+      "graphics_count": 1,
+      "transcription_blocked": false
+    },
+    "0136": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 65v",
+      "section": "tractatus_4",
+      "cases_started": [
+        "XVI"
+      ],
+      "graphics_count": 1,
+      "transcription_blocked": false
+    },
+    "0137": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 66r",
+      "section": "tractatus_4",
+      "cases_started": [],
+      "graphics_count": 1,
+      "transcription_blocked": false
+    },
+    "0138": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 66v",
+      "section": "tractatus_4",
+      "cases_started": [
+        "XVII",
+        "XVIII (unnumbered)"
+      ],
+      "graphics_count": 0,
+      "transcription_blocked": false
+    },
+    "0139": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 67r",
+      "section": "tractatus_4",
+      "cases_started": [],
+      "graphics_count": 0,
+      "transcription_blocked": false
+    },
+    "0140": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 67v",
+      "section": "tractatus_4",
+      "cases_started": [],
+      "graphics_count": 0,
+      "transcription_blocked": false
+    },
+    "0141": {
+      "kind": "body",
+      "role": "content",
+      "ms_folio": "f. 68r",
+      "section": "tractatus_4",
+      "cases_started": [],
+      "graphics_count": 1,
+      "transcription_blocked": false
+    },
+    "0142": {
+      "kind": "blank",
+      "role": "blank",
+      "ms_folio": "f. 68v",
+      "section": "back_matter"
+    },
+    "0143": {
+      "kind": "blank",
+      "role": "flyleaf",
+      "ms_folio": "rear flyleaf 1r",
+      "section": "back_matter"
+    },
+    "0144": {
+      "kind": "blank",
+      "role": "flyleaf",
+      "ms_folio": "rear flyleaf 1v",
+      "section": "back_matter"
+    },
+    "0145": {
+      "kind": "blank",
+      "role": "flyleaf",
+      "ms_folio": "rear flyleaf 2r",
+      "section": "back_matter"
+    },
+    "0146": {
+      "kind": "blank",
+      "role": "flyleaf",
+      "ms_folio": "rear flyleaf 2v",
+      "section": "back_matter"
+    },
+    "0147": {
+      "kind": "blank",
+      "role": "cover",
+      "ms_folio": "risguardia.posteriore",
+      "section": "back_matter"
+    },
+    "0148": {
+      "kind": "blank",
+      "role": "cover",
+      "ms_folio": "dorso",
+      "section": "back_matter"
+    },
+    "0149": {
+      "kind": "blank",
+      "role": "cover",
+      "ms_folio": "taglio.centrale",
+      "section": "back_matter"
+    },
+    "0150": {
+      "kind": "blank",
+      "role": "cover",
+      "ms_folio": "taglio.inferiore",
+      "section": "back_matter"
+    },
+    "0151": {
+      "kind": "blank",
+      "role": "cover",
+      "ms_folio": "taglio.superiore",
+      "section": "back_matter"
+    },
+    "0152": {
+      "kind": "blank",
+      "role": "cover",
+      "ms_folio": "piatto.posteriore",
+      "section": "back_matter"
+    },
+    "0153": {
+      "kind": "archive_boilerplate",
+      "role": "archive_boilerplate",
+      "ms_folio": "colorchecker",
+      "section": "archive_boilerplate"
+    },
+    "0154": {
+      "kind": "archive_boilerplate",
+      "role": "archive_boilerplate",
+      "ms_folio": "scala.millimetrica",
+      "section": "archive_boilerplate"
+    }
+  }
 }

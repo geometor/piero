@@ -1,0 +1,13 @@
+Folio 0114 (f. 54v) — Editorial & Paleographic Notes
+====================================================
+
+- **Manuscript**: Biblioteca Apostolica Vaticana, Cod. Urb. lat. 632, f. 54v (scan ``0114``, 1600 x 2375 px).
+- **Section**: Concluding two lines of Tractatus Quartus, Case **IIII** (truncated octahedron), followed by Case **V** (14-faced **truncated cube**: 6 regular octagons and 8 equilateral triangles inscribed in a sphere of diameter 10).
+- **Rubrics & Initials**:
+  - Red marginal numeral ``.V.`` at l. 3 beside two-line red initial ``D`` (``Dato corpore``).
+  - Two-line red initial ``F`` at l. 6 (``Formatur``).
+- **Textual & Orthographic Notes**:
+  - ``De latere superficiei`` (l. 5): manuscript clearly reads ``supficiei`` (for ``superficie``).
+  - Piero writes both ``ottangulorum`` / ``ottoangulorum`` and ``ottogonum`` / ``ottogoni`` on this leaf, all preserved verbatim.
+  - Exact radical scaling from sphere diameter squared :math:`6 + \sqrt{2}` to :math:`100`: edge squared :math:`s^2 = 41\frac{3}{17} - \sqrt{1107\frac{308}{1156}}` (reduced to :math:`1107\frac{77}{289}` on f. 55r) and parent cube edge squared :math:`c^2 = 29\frac{7}{17} + \sqrt{276\frac{236}{289}}`.
+- **Graphics**: None (text-only folio; the paired figures ``KMNO`` / ``ABCDEFGH`` and ``1, 2, 3, 4`` appear on f. 55r, ``0115.g1.png``).

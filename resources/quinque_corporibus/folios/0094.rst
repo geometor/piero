@@ -1,0 +1,9 @@
+Postquam de corporibus regularibus que dicenda visa sunt diximus, reliquum est, ut de Spera ea transigamus, que dicere polliciti sumus. Sed quo rectius id fiat, a spere definitione incipiemus. Est igitur spera, auctore Euclide, transitus circumferentie dimidii circuli quotiens fixa dyametro quousque ad locum suum redeat circumducitur. A Theodosio autem sic diffinitur. Spera est solidum corpus una superficie contentum in cuius medio punctus est a quo omnes linee ducte ad circumferentiam sunt equales. Punctus ille dicitur centrum spere. Linea autem transiens recte per centrum spere applicans extremitates suas ad circumferentiam ex utraque parte dicitur axis spere. Itaque ut dictum est corpus rotundum, et per eius assem habetur maior circulus et per assem et per circumferentiam superficies habetur. Et per utrumque quadratura dignoscitur. Exemplum.
+
+**XIIII.** Datum dyametrum sive assem spere esse 7, maiorem eius circulum invenire.
+
+Sic presupponitur circumferentia esse dyametros tres et settimam eiusdem diametri partem. Itaque multiplicatio 7 cum :math:`3\frac{1}{7}` fiet 22. Dicas igitur quod maior circulus spere ipsius sit 22. Et totius spere tractus intellige quod asses :math:`3\frac{1}{7}` sit maior circulus spere de qua agimus.
+
+**XV.** Eius spere cuius assis est 7, superficiem investigare.
+
+Age sic. Multiplica assem in circumferentiam maioris circuli spere quem habes per precedentem esse 22, et assem 7. Et setties 22 fiet 154, dic esse superficiem suam. Alio modo. Habes per XXXII\ :sup:`am` I\ :sup:`i` Archimedis quod superficies spere quadrupla est ad superficiem sui maioris circuli. Et dyameter maioris circuli est 7, qui in se multiplicatus reddit 49, qui multiplicatus per 11 et divisus per 14 evenient :math:`38\frac{1}{2}`. Tanta est maioris circuli superficies, quam si per 4 multiplices reddit 154 ut supra. Igitur eiusmodi spere superficies est 154.

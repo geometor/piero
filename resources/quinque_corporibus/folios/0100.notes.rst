@@ -1,0 +1,8 @@
+- **Manuscript folio**: ``f. 47v``.
+- **Marginalia, cossic notation & scribal notes**:
+  - Rubricated initial ``S`` opens the solution to Case XXVI (sphere of diameter 14 with cap surface area 100; cites Archimedes *De sphaera et cylindro* I.40).
+  - In lines 2–5, Piero uses Renaissance cossic abacus notation: a horizontal bar over ``1`` and ``2`` for *res* and a tiny square superscript over ``4`` and ``44`` for *census* (``4 census``, ``44 census``).
+  - Note on numerators: Piero's cursive digit ``9`` in ``31 9/11`` and ``227 9/11`` resembles a looped ``2``, but every arithmetic step confirms ``9`` (``1400 / 44 = 31 9/11``, ``196 - 31 9/11 = 164 2/11``, ``227 9/11 - 164 2/11 = 63 7/11``, ``31 9/11 - 5 20/121 = 26 79/121``).
+  - Line 18 contains scribal dittography ``sicut sicut``; line 24 uses decorative fill marks ``=||=||=`` on the left before ``100. reciditur de asse 2 3/11.`` where the line shares vertical space above the rubricated initial ``S`` of Case XXVII.
+  - Red Roman numeral ``· XXVII ·`` (with small Arabic ``7`` at the far-left edge) beside rubricated initial ``S`` opens Case XXVII (continues onto ``f. 48r``). Partial red numeral ``XXV...`` beyond the right gutter belongs to facing ``f. 48r`` (folio ``0101``).
+- **Diagram**: Red-ink circle diagram for Case XXVI in the lower margin (``0100.g1.png``), showing sphere ``A b c d`` with cap height ``2 3/11`` and case number ``26``.

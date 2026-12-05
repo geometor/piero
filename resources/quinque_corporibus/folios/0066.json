@@ -1,0 +1,50 @@
+{
+  "folio": "0066",
+  "ms_folio": "f. 30v",
+  "section": "tractatus_2",
+  "role": "content",
+  "cases_started": ["XXI", "XXII"],
+  "verified_vision": true,
+  "transcription_blocked": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0066.g1",
+      "file": "0066.g1.png",
+      "svg_file": "",
+      "bbox": [445, 412, 185, 158],
+      "bbox_xyxy": [445, 412, 630, 570],
+      "type": "plate",
+      "label": "Illuminated Initial O (De Corpore Ottobasium)",
+      "caption": "Gold-and-white-vine illuminated initial O opening the section De corpore ottobasium on f. 30v.",
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0066.g2",
+      "file": "0066.g2.png",
+      "svg_file": "",
+      "bbox": [300, 1615, 525, 525],
+      "bbox_xyxy": [300, 1615, 825, 2140],
+      "type": "diagram",
+      "label": "Octahedron of Edge 4 in a Sphere (Case XXI)",
+      "caption": "Red-ink diagram of regular octahedron ABCDEF inscribed in a sphere for Case XXI, annotated with edge 4 and diameter radix 32.",
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g3",
+      "graphic_id": "0066.g3",
+      "file": "0066.g3.png",
+      "svg_file": "",
+      "bbox": [790, 1615, 530, 525],
+      "bbox_xyxy": [790, 1615, 1320, 2140],
+      "type": "diagram",
+      "label": "Octahedron Inscribed in Sphere of Diameter 7 (Case XXII)",
+      "caption": "Red-ink diagram of regular octahedron inscribed in a sphere of diameter 7 for Case XXII, annotated with edge radix 24 1/2.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "folio": "0134",
+  "ms_folio": "f. 64v",
+  "section": "tractatus_4",
+  "role": "content",
+  "cases_started": [],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0134.g1",
+      "file": "0134.g1.png",
+      "svg_file": "",
+      "bbox": [175, 1125, 820, 770],
+      "bbox_xyxy": [175, 1125, 995, 1895],
+      "type": "diagram",
+      "label": "Triangular Base BCD with Inscribed Circle (Tr. IV, dup. Case XIIII, f. 64v)",
+      "caption": "Red-ink plan diagram of triangular base BCD (sides 13, 14, 15) with inscribed circle tangent at E, G, H, incenter F beneath apex A, and vertex-to-incenter segments.",
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0134.g2",
+      "file": "0134.g2.png",
+      "svg_file": "",
+      "bbox": [565, 1180, 900, 935],
+      "bbox_xyxy": [565, 1180, 1465, 2115],
+      "type": "diagram",
+      "label": "Cross-Section MKL with Inscribed Circle and Normal PQR (Tr. IV, dup. Case XIIII, f. 64v)",
+      "caption": "Red-ink elevation of isosceles triangle MKL (base KL = 8, height MN = 16) with inscribed circle (center Q, tangent points N, O, P) and perpendicular PR meeting KL extended at R.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

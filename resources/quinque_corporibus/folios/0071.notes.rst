@@ -1,0 +1,10 @@
+Folio 33r (Cod. Urb. lat. 632, scan 0071). Conclusion of Case XXVIII; opening and first part of Case XXVIIII (surface area of a regular dodecahedron of edge 4).
+
+- **Foliation**: Ink numeral ``33`` in the upper right margin.
+- **Rubrics and initials**:
+  - Red marginal numeral ``XXVIIII`` at line 6 with two-line red initial ``D`` (*Dato corpore duodecim basium*), followed by two-line red initial ``H`` (*Habes quod in duodecim*) at line 8.
+- **Scribal notes**:
+  - Line 7 writes ``Cuanta`` (for ``Quanta``) and omits ``est`` after ``investigandum``, preserved verbatim.
+  - Line 11 inserts superscript ``am`` above ``.VIIII.`` (``VIIIIam XIIII Euclidis``).
+  - Line 27 writes ``hunc 80 est numerus partiens`` (accusative ``hunc`` for ``hic``), preserved verbatim.
+- **Diagram**: Red-ink sphere enclosing a regular dodecahedron in projection at bottom right (``0071.g1.png``, Case XXVIIII), annotated with ``29``, top edges ``4``, and vernacular surface-area formula ``supficies Rx de la soma ch fa Rx de 2654208000 posta sopra .57600`` (:math:`\sqrt{57600 + \sqrt{2654208000}}`).

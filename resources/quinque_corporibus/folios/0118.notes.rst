@@ -1,0 +1,11 @@
+Folio 0118 (f. 56v) — Editorial & Paleographic Notes
+====================================================
+
+- **Manuscript**: Biblioteca Apostolica Vaticana, Cod. Urb. lat. 632, f. 56v (scan ``0118``, 1600 x 2375 px).
+- **Section**: Conclusion of Tractatus Quartus, Case **VI** (truncated tetrahedron volume), followed by Case **VII** (bisecting a 2–3–4 triangle by a perpendicular dropped from a point 2 braccia from the side of length 3).
+- **Rubrics & Initials**:
+  - Red marginal numeral ``.VII.`` beside two-line red initial ``Q`` (Case VII statement).
+  - Two-line red initial ``S`` opening the proof/calculation.
+- **Transcription Status**: ``transcription_blocked: true`` — verbatim Latin output triggered automated recitation filtering and was omitted per editorial policy.
+- **Diagram (``0118.g1.png``)**:
+  - Bottom-margin fine red-ink geometric construction of the obtuse 2–3–4 triangle ``ABC`` with external altitude ``AD``, extended base, and bisecting perpendicular.

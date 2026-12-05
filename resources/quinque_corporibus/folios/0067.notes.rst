@@ -1,0 +1,15 @@
+Folio 31r (Cod. Urb. lat. 632, scan 0067). Complete Case XXIII and opening of Case XXIIII.
+
+- **Foliation**: Ink numeral ``31`` in the upper right margin.
+- **Rubrics and initials**:
+  - Red marginal numeral ``XXIII`` at line 1 with two-line red initial ``H`` (*Habes ottobasium*), followed by two-line red initial ``P`` (*Per secundam*) at line 3.
+  - Red marginal numeral ``XXIIII`` at line 13 with two-line red initial ``O`` (*Ottobasii*), followed by two-line red initial ``D`` (*Dictum fuit*) at line 15.
+- **Scribal notes**:
+  - Line 5: small ink blot/correction immediately before ``trian-``.
+  - Line 8: manuscript writes ``4 medie bases`` (where 16 equals 8 half-bases or 4 full bases of edge 4); preserved verbatim.
+  - Line 15: interlinear Arabic numeral ``.22.`` inserted directly above ``duodecima`` to correct the cross-reference to Case XXII.
+  - Line 19–20: Euclid citation written ``in .VIIII^a. .XII^i.`` (Campanus XII.9 = Heiberg XII.10); uses Campanus terminology ``rotunde columne``.
+  - Line 27: manuscript writes ``ABCD LN NO`` (scribal slip for ``ABCD LMNO``, corrected on f. 31v line 1).
+- **Diagrams**: Two red-ink octahedral projections in the lower margin:
+  - Left (``0067.g1.png``, Case XXIII): octahedron ``AbcdEF`` annotated with ``23``, four edges ``4``, and ``superficies radix 3072``.
+  - Right (``0067.g2.png``, Case XXIIII): octahedron ``AbcdEF`` annotated with ``24`` and ``quadrato 57 1/6``.

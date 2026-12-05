@@ -1,0 +1,11 @@
+Folio 28r (Cod. Urb. lat. 632, scan 0061). Completion of Case XI and opening of Case XII.
+
+- **Foliation**: Ink numeral ``28`` in the upper right margin; earlier trimmed ink numeral ``27`` at the bottom right corner.
+- **Rubrics and initials**:
+  - Red marginal numeral ``.XII.`` at line 23 with two-line red initial ``S`` (*Si quadribasis*), followed by two-line red initial ``H`` (*Habes*) at line 25.
+- **Marginalia and scribal notes**:
+  - Line 1 carries forward the numerator slip from f. 27v (``240 272215/1382976``); in the demonstration on lines 19–21 Piero self-corrects both the squared projection (``15 406161/1382976``) and the resulting axis squared (``240 271215/1382976``), while dropping the digit ``2`` in the denominator ``138976`` on line 19.
+  - Line 16: right-margin insertion ``| diuides`` keyed by a vertical bar between ``quem`` and ``in 24``.
+  - Line 21: small marginal cross ``+`` at the end of the line.
+  - Line 25: Piero cites ``per sextam`` (Case VII treats the volume-100 tetrahedron).
+- **Diagram**: Red-ink scalene triangular pyramid ``Abcd`` in the lower margin (``0061.g1.png``, Case XI), annotated with edges ``20, 18, 16, 15, 14, 13``, base altitude ``12``, face altitude ``radix de 305 31/49``, and axis ``radix de 240 271215/1382976``.

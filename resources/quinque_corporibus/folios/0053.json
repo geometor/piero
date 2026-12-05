@@ -1,0 +1,36 @@
+{
+  "folio": "0053",
+  "ms_folio": "f. 24r",
+  "section": "tractatus_2",
+  "role": "content",
+  "cases_started": [],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0053.g1",
+      "file": "0053.g1.png",
+      "svg_file": "",
+      "bbox": [290, 285, 240, 210],
+      "bbox_xyxy": [290, 285, 530, 495],
+      "type": "plate",
+      "label": "Illuminated Initial C (Tractatus II)",
+      "caption": "Gold-and-white-vine (bianchi girari) illuminated initial C opening Tractatus Secundus on f. 24r.",
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0053.g2",
+      "file": "0053.g2.png",
+      "svg_file": "",
+      "bbox": [535, 1608, 470, 492],
+      "bbox_xyxy": [535, 1608, 1005, 2100],
+      "type": "diagram",
+      "label": "Intersecting Plane Lines in a Sphere (ABCD)",
+      "caption": "Red-ink diagram of sphere ABCD with axis AD, center F, parallel chords BC and GH meeting AD at E and I, and diameter bFh.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+- **Manuscript folio**: ``f. 48r`` (modern ink foliation ``48`` in top-right margin; small Arabic ``28`` in right margin beside Case XXVIII).
+- **Marginalia & scribal notes**:
+  - Completes Case XXVII (volume of spherical cap of height 5 cut from sphere of axis 14 = ``419 1/21``; rubricated initial ``V``).
+  - Red Roman numeral ``· XXVIII ·`` in left margin beside rubricated initial ``S`` opens Case XXVIII (surface area of spherical zone between parallel planes at heights 3 and 6 on axis 14; solution continues onto ``f. 48v``).
+- **Diagram**: Red-ink circle diagram for Case XXVII in the lower margin (``0101.g1.png``), showing sphere ``A b c d`` cut at ``e`` (cap height ``5``), labeled ``27`` and ``quadratura 419 1/21``.

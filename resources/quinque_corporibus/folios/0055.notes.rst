@@ -1,0 +1,13 @@
+Folio 25r (Cod. Urb. lat. 632, scan 0055). Completion of Case I; complete Cases II and III; opening line of Case IIII.
+
+- **Foliation**: Ink numeral ``25`` in the upper right margin.
+- **Rubrics and initials**:
+  - Red marginal numeral ``.II.`` at line 5 with two-line red initial ``P`` (*Preterea*).
+  - Red marginal numeral ``.III.`` at line 16 with two-line red initial ``Q`` (*Quadribasis*), followed by a two-line red initial ``P`` (*Per eam*) at line 18 for the proof.
+  - Red marginal numeral ``.IIII.`` at line 27 with two-line red initial ``L`` (*Latus*).
+- **Scribal notes**:
+  - Line 20: Piero initially wrote ``sex-quialterum`` and added a caret and marginal ``sub`` (``sᵦ``) in the right margin to correct the ratio of :math:`h^2 : a^2 = 2 : 3` to ``subsexquialterum``.
+  - Line 27: the closing words ``meter est .7.`` of Case III are run onto the right side of line 27 inside a curved bracket ``((`` beside the opening line of Case IIII.
+- **Diagrams**: Two red-ink spheres with inscribed regular tetrahedra in the lower margin:
+  - Left (``0055.g1.png``, Case II): tetrahedron labeled ``superficies radix 1728`` and base altitude ``radix 18``.
+  - Right (``0055.g2.png``, Case III): tetrahedron labeled ``radix 32 2/3`` along edge ``Ab`` and sphere diameter ``7``.

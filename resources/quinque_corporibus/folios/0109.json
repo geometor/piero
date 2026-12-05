@@ -1,0 +1,33 @@
+{
+  "folio": "0109",
+  "ms_folio": "f. 52r",
+  "section": "tractatus_4",
+  "role": "content",
+  "cases_started": [],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0109.g1",
+      "file": "0109.g1.png",
+      "svg_file": "",
+      "bbox": [
+        595,
+        1610,
+        635,
+        515
+      ],
+      "bbox_xyxy": [
+        595,
+        1610,
+        1230,
+        2125
+      ],
+      "type": "diagram",
+      "label": "Truncated Icosahedron (32-Faced Archimedean Solid) with Autograph Italian Inscriptions",
+      "caption": "Piero della Francesca's autograph red-ink drawing of the truncated icosahedron (20 hexagons, 12 pentagons) with vernacular Italian area annotations inscribed inside the faces, f. 52r.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+Folio 2v — Equilateral & Scalene Triangle Cathetus (Tractatus Primus)
+=====================================================================
+
+- **Manuscript**: Biblioteca Apostolica Vaticana, Cod. Urb. lat. 632, ``f. 2v`` (scan ``0010``, 1600 x 2375 px)
+- **Rubrication & Structure**:
+  - Lines 1–2 conclude the introductory paragraph from ``f. 2r`` (*aliquid preterea deo volente... pro mea virili addetur*).
+  - Line 3: enlarged two-line red initial ``O`` introduces the first theorem on the equilateral triangle (*Omnis superficiei triangularis equilatere...*).
+  - Line 6: enlarged two-line red initial ``E`` introduces the worked numerical demonstration (*Exempli gratia...*) for an equilateral triangle of side 4 (square 16, cathetus squared 12).
+  - Line 26: rubricated pilcrow ``¶`` (with red lead-in mark at end of line 25) introduces the scalene 13–14–15 triangle problem (*Pone latera trianguli A.B.C....*). No marginal Roman case numeral appears on this folio.
+- **Diagrams**:
+  - Bottom margin contains two faint pale-ink/silverpoint preparatory triangle figures (cropped together as ``0010.g1.png``) with vertex letters ``A``, ``b``, ``d``, ``c`` (and a second apex ``A`` to the right) illustrating the equilateral triangle and scalene triangle with perpendicular cathetus.
+- **Scribal Notes**:
+  - Line 4 & 23: ``sexquitertia`` (with ``x``), preserved diplomatically.
+  - Line 18: ``idetidem`` (for *identidem*).
+  - Line 22: ``itaq; pōt cathetus q̄ pōt .12.`` transcribed verbatim (*itaque potest cathetus, quod potest 12*).
+  - Line 28: ends mid-clause with ``Qui numerus`` (abbreviated ``Qui nūs``), continuing on ``f. 3r`` (``0011``) with ``in se multiplicatus reddit 196``.

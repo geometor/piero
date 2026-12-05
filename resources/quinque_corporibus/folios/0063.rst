@@ -1,0 +1,11 @@
+**XIIII.** Sit quadribasis triangularis ABCD, cuius as AG est 10, et eius quadratura est 280. Et linea plana equidistans cum basi tollat de quadratura 40. Quo in loco secet assem AG, reperiendum.
+
+Scis quod ea proportio est a quadratum quadribasis ad assem suum, que est a quadratura alterius quadribasis ad suum assem. Et habes quadribasim ABCD, que in quadrum redacta est 280, cuius as est 10, qui reductus ad radicem cubam efficit 1000. Et alium quadribasim cuius quadratura est 40. Quantus erit suus as? Ideo dic. Si 280 de quadratura dat de asse 1000, quot dabit 40? Multiplica quadragesies 1000, erit 40000, partire per 280, que est quadratura quadribasis ABCD, evenient :math:`142\frac{6}{7}`, cuius radix cuba recidit de asse AG, tollendo 40 de quadratura.
+
+.. rubric:: De corpore cubo.
+
+Secundum corpus eorum, que regularia sunt, est cubus, sex facierum et otto angulorum, et duodecim laterum equalium, cuius facies omnes quadrangule sunt, equalibus lateribus angulisque consistunt, quod corpus in spera circunscriptum cum suis omnibus angulis circumferentiam tangit. Per cuius latera et superficies et quadratura habetur. Proportio que est a vi sui lateris ad vim diametri spere eum continentis, qualis 1 ad 3, que est tripla. Et superficies cubi est dupla ad vim diametri spere que eum continet, sicut 2 ad 1.
+
+**XV.** Sit latus cubi quadrilateri 4, quot erit diameter spere que eum circunscribit? Investigandum est.
+
+Dico quod proportio possibilitatis diametri spere, ad eam que est lateris cubi in illa descripti, est tripla, hoc est sicut 3 ad 1. Ideo multiplica latus cubi in se quod est 4, fiet 16. Dic preterea. Si 1 esset 16, quot esset 3. Multiplica ter 16, fiet 48,

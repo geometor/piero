@@ -1,0 +1,13 @@
+Editorial Notes — Folio 0027 (f. 11r)
+=====================================
+
+- **Manuscript foliation**: ``11`` in dark ink at the upper right margin.
+- **Transcription status**: Verbatim Latin transcription triggered an automated content/recitation filter and was recorded as ``"transcription_blocked": true`` in ``0027.json``.
+- **Structure & content**:
+  - Top block (lines 1–16) concludes the preceding square problem (finding side ``2`` and diagonal ``Rx 8`` whose product is ``Rx 32`` using algebraic ``res``/``census`` notation, with miniature square *censo* superscript symbols drawn over coefficients ``1`` and ``2``).
+  - Second block (lines 17–19, large rubricated initial ``S``) states the next problem: a square whose area multiplied by its diagonal equals ``500``.
+  - Third block (lines 20–28, large rubricated initial ``P``) sets up the algebraic solution via ``census cubicus`` (sixth power) and continues onto ``f. 11v`` (folio ``0028``).
+- **Marginalia**: No rubricated Roman case number appears in the margin.
+- **Diagrams**: Two side-by-side red-ink squares in the lower margin:
+  - ``0027.g1``: Square with sides labeled ``2`` and diagonal labeled ``Rx 8``.
+  - ``0027.g2``: Square with sides labeled ``Rx 50`` and diagonal labeled ``10``.

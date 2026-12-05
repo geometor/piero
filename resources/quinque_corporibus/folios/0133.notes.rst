@@ -1,0 +1,14 @@
+Folio 0133 (MS f. 64r) — Tractatus Quartus (Case XIIII & duplicate Case XIIII)
+===============================================================================
+
+- **Foliation**: Arabic numeral ``64`` in the upper-right margin; faint earlier numeral ``63`` at the bottom-right corner.
+- **Cases started**: Duplicate ``XIIII`` begins at line 13 with a two-line rubricated red initial ``E`` (``Est``) and marginal red Roman numeral ``·XIIII·`` in the left margin. (Case XIIII had already begun on f. 62v; Piero inadvertently repeated ``·XIIII·`` here before numbering the following problem ``·XV·`` on f. 65r.)
+- **Structure**:
+  - Lines 1–12 conclude Case XIIII (confirming volume 80 for the upper pyramid ``AGHCD`` and extending the method to a right circular cone: upper :math:`62\frac{6}{7}`, lower :math:`50\frac{2}{7}`, total :math:`113\frac{1}{7}`, citing Euclid I.37 and XI.19).
+  - Lines 13–16 state the new problem (inscribed maximal sphere in a triangular pyramid of base 13, 14, 15 and altitude 16).
+  - Lines 17–28 begin its solution with a two-line rubricated red initial ``T`` (``Tu habes...``).
+- **Scribal observations**:
+  - Line 11: ``paralelleas`` (Piero's orthography).
+  - Line 12: ``in XIXa. XIi.`` (superscript ``a`` and ``i`` on Roman numerals).
+  - Line 26: ``lineas lineas`` (verb *lineas* "draw" followed by noun *lineas* "lines").
+- **Diagrams**: None on this recto (diagrams for this problem appear on verso f. 64v, folio 0134).

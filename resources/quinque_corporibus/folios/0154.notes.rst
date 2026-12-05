@@ -1,0 +1,6 @@
+Folio 0154 (Metric Scale & Color Targets / Scala Millimetrica)
+==============================================================
+
+- **Classification**: Vatican Library digitization millimeter scale and color/grayscale calibration image (``zz_scala.millimetrica``).
+- **Details**: Full open spread of ``Cod. Urb. lat. 632`` at ``f. 39v–40r`` framed by digitization targets: ``TIFFEN Color Control Patches`` (left, with inch/centimeter scale), vertical 22 cm millimeter ruler and ``TIFFEN Gray Scale`` (right), and horizontal 38 cm millimeter ruler (bottom). From the metric rulers, the codex leaves measure approximately 21.0 cm tall by 14.1 cm wide (open spread ~28.2 cm wide).
+- **Transcription**: Skipped (archive digitization boilerplate).

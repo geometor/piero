@@ -1,0 +1,16 @@
+Folio 0108 (f. 51v) — Editorial & Paleographic Notes
+====================================================
+
+- **Manuscript**: Biblioteca Apostolica Vaticana, Cod. Urb. lat. 632, f. 51v (scan ``0108``, 1600 x 2375 px).
+- **Section**: Conclusion of Tractatus Quartus, Case 1 (72-faced polyhedron), followed by Case **II** (32-faced truncated icosahedron of 20 hexagons and 12 pentagons of edge 2, constructed by trisecting the edges of an icosahedron of edge 6).
+- **Rubrics & Initials**:
+  - Red marginal numeral ``.II.`` at l. 5 beside two-line red initial ``R`` (``Reperitur``).
+  - Two-line red initial ``H`` at l. 10 (``Hoc corpus``).
+- **Marginalia**:
+  - Right margin at l. 1: small cross mark ``+``.
+  - Far left margin beside ``.II.``: faint brown-ink fraction/mark ``2/5`` (possibly an earlier foliation or reckoning mark).
+- **Textual & Orthographic Notes**:
+  - ``tripliciter .7. similiter`` (l. 1): Tironian ``et`` (``.7.``), normalized to ``et``.
+  - ``trigintiduas`` (l. 5): Piero's Renaissance Latin spelling preserved verbatim.
+  - ``per XXXIIam II`` (l. 18): written ``p .xxxii.`` with superscript ``am`` followed by ``.ii.`` (referring to Tractatus II, Case 32).
+- **Graphics**: None (text-only folio; the truncated icosahedron diagram appears on f. 52r, ``0109.g1.png``).

@@ -1,0 +1,23 @@
+{
+  "folio": "0082",
+  "ms_folio": "f. 38v",
+  "section": "tractatus_3",
+  "role": "content",
+  "cases_started": ["II", "III"],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0082.g1",
+      "file": "0082.g1.png",
+      "svg_file": "",
+      "bbox": [448, 1638, 504, 467],
+      "bbox_xyxy": [448, 1638, 952, 2105],
+      "type": "diagram",
+      "label": "Case II — Regular Tetrahedron Inscribed in Cube",
+      "caption": "Red-ink perspective drawing of cube ABCD FGHI with inscribed regular tetrahedron ACGI and brown-ink edge annotations (radix 288).",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

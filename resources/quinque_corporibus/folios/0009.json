@@ -1,0 +1,24 @@
+{
+  "folio": "0009",
+  "ms_folio": "f. 2r",
+  "section": "tractatus_1",
+  "role": "content",
+  "cases_started": [],
+  "verified_vision": true,
+  "transcription_blocked": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0009.g1",
+      "file": "0009.g1.png",
+      "svg_file": "",
+      "bbox": [171, 257, 437, 838],
+      "bbox_xyxy": [171, 257, 608, 1095],
+      "type": "plate",
+      "label": "Illuminated Initial M (Tractatus Primus)",
+      "caption": "Gold-leaf initial M with crimson, blue, and green white-vine (bianchi girari) marginal illumination opening Tractatus Primus on f. 2r.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

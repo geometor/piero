@@ -1,0 +1,11 @@
+Folio 0131 (MS f. 63r) — Tractatus Quartus (Case XIIII continued)
+==================================================================
+
+- **Foliation**: Arabic numeral ``63`` in the upper-right margin; an earlier/erroneous numeral ``62`` is written in dark ink in the lower-right corner below the elevation diagram.
+- **Structure**: Lines 1–3 complete the problem statement of Case XIIII (begun on f. 62v). Line 4 begins the solution (``Facias sic.``) with a two-line rubricated red initial ``F``.
+- **Scribal observations**:
+  - Line 18: MS writes ``EB. GP. GL. GN.``, where ``EB`` is a slip for ``GB`` (parallel to ``HE. HO. HM. HR.`` for the second corner pyramid on line 19).
+  - Lines 26–27: Hyphenated abbreviation ``Mut-ca`` expanded to ``Multi-plica``.
+- **Diagrams**:
+  - ``0131.g1`` (bottom left): Red-ink orthographic plan of the square base ``BCDE`` (labeled ``b``, ``c``, ``s``/``d``, ``e``) subdivided by orthogonal lines through ``L`` and ``M`` (``n``, ``o``, ``p``, ``q``, ``r``, ``s``) with center ``A``/``F`` and projections ``l``/``g``, ``h``.
+  - ``0131.g2`` (right): Tall red-ink vertical elevation of the pyramid (apex ``A``, axis ``AF = 12``, horizontal section ``GK = 4``, oblique cutting plane ``GC`` intersecting axis at ``T``, perpendicular ``GL = 4``, base ``B``–``L``–``F``–``C``).

@@ -1,0 +1,12 @@
+Folio 29r (Cod. Urb. lat. 632, scan 0063). Complete Case XIIII; introduction to the cube (*De corpore cubo*); opening of Case XV.
+
+- **Foliation**: Ink numeral ``29`` in the upper right margin; earlier trimmed ink numeral ``28`` at the bottom right corner.
+- **Illumination**: Three-line gold-and-white-vine illuminated initial ``S`` on a red and green ground opening *De corpore cubo* (*Secundum corpus eorum...*, ``0063.g1.png``).
+- **Rubrics and initials**:
+  - Red marginal numeral ``XIIII.`` at line 1 with two-line red initial ``S`` (*Sit quadribasis*), followed by two-line red initial ``S`` (*Scis quod*) at line 4.
+  - Red section heading *De Corpore cubo.* at line 13.
+  - Red marginal numeral ``.XV.`` at line 23 with two-line red initial ``S`` (*Sit latus cubi*), followed by two-line red initial ``D`` (*Dico quod*) at line 25.
+- **Scribal notes**:
+  - Lines 1, 3, 4, 7, 8, 9, 12: Italianate forms ``as`` / ``assem`` / ``asse`` for ``axis``; line 15 spells ``otto`` (for ``octo``).
+  - Lines 17 and 24 spell ``circunscriptum`` / ``circunscribit`` (cf. ``circumferentiam`` on line 18).
+- **Diagram**: Red-ink sliced triangular pyramid ``Abcd`` in the lower margin (``0063.g2.png``, Case XIIII), annotated with ``14``, ``280``, ``10``, ``g``, and along the axis ``radix cuba de 142 6/7``.

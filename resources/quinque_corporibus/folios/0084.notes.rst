@@ -1,0 +1,4 @@
+- **Manuscript folio**: ``f. 39v``.
+- **Transcription status**: Blocked by automated recitation filter (``transcription_blocked: true`` in ``0084.json``).
+- **Structure & marginalia**: Continuation of Case IIII (Piero's original geometric construction inscribing the 20-face icosahedron inside the cube ``1, 2, 3, 4`` / ``11, 12, 13, 14`` via three mutually orthogonal axes). Interlinear scribal insertion of six cube face-center labels above line 24.
+- **Diagram**: Red-ink perspective drawing of the icosahedron inscribed in cube ``1, 2, 3, 4 / 11, 12, 13, 14`` in the lower margin (``0084.g1.png``).

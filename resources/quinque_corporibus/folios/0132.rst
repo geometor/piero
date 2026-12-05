@@ -1,0 +1,30 @@
+Et similiter est alia pyramis .HM. HO. ND. NS. [#f0132_1]_ :math:`6\frac{2}{3}`, que
+iuncta cum :math:`6\frac{2}{3}` fit :math:`13\frac{1}{3}`. iungas cum :math:`10\frac{2}{3}` fit 24. Nunc qua-
+dra GHLMQS. Tu scis quod LM. est .4. et LQ. 5. Quater quin-
+que facit .20. quod multiplica cum .GL quod est .4. fit .80. capias
+medietatem, que est .40. adiungas .24. fit .64. Tanta est
+portio basis. et portio superior, versus verticem .A est 80.
+et Tota pyramis est 144. et est divisa a superficie plana .G.
+HCD. et BCDEGH est 64. AGHCD. 80. Nunc aliter, ut
+possimus dividere pyramides rotundas, quod hoc modo fieri non
+potest. Ideo faciemus hoc alio modo. Scire debes, quod linea GC.
+est radix 41. et GL est .4. et LC. 5. Invenias cathetum cadentem
+super lineam CG. a puncto .L. trianguli .GLC. quem invenies esse radix
+de :math:`9\frac{31}{41}`. et sit LV. Facias modo unam pyramidem super .GC. cuius axis sit
+TX. et sit in proportione cum cateto .LV. pro ut LG. quod est .4. cum
+AT. quod est :math:`9\frac{3}{5}`. quod reducas ad radicem, fit :math:`92\frac{4}{25}`. Et GL. quod est .4.
+redactum ad radicem fit .16. Ideo invenias quantitatem de .TX. et ita multiplica
+:math:`9\frac{31}{41}` cum :math:`92\frac{4}{25}` fit 921600. quem divide per 16. redactum ad 1025\ :sup:`um`. id est
+ad millenos vigesimos quintos. et erit 16400. dividas 921600 per
+16400, provenit :math:`56\frac{8}{41}` Tanta est vis axis.
+TX. Nunc invenienda est superficies basis
+GHCD. et GH. est .4. et CD. 6. simul
+iuncta faciunt .10. Capias medieta-
+tem que est .5. reducas ad radicem
+fit .25. et 25. multiplicatum cum
+41. fit .1025. que est
+superficies basis
+GHCD. quam
+multiplica
+
+.. [#f0132_1] So MS (`ND. NS.`), a scribal slip for `HD. HS.` (the edges from apex `H` to corners `D` and `S` of base `MODS`).

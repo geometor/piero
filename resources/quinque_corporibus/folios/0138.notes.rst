@@ -1,0 +1,11 @@
+Folio 0138 (MS f. 66v) — Tractatus Quartus (Cases XVI–XVIII)
+=============================================================
+
+- **Foliation**: Unnumbered verso of f. 66.
+- **Cases started**:
+  - ``XVII`` begins at line 4 with a two-line rubricated red initial ``C`` (``Cum``) and marginal red Roman numeral ``·XVII·`` in the left margin — Piero's hydrostatic water-displacement method for finding the volume of irregular solid bodies (specifically a 3-braccia marble/bronze/wooden nude human statue, *statua hominis nudi*, yielding :math:`3\frac{1}{4} \times 1\frac{1}{2} \times \frac{1}{4} = 1\frac{7}{32}` cubic braccia). A second two-line red initial ``P`` (``Ponatur``) opens the worked example at line 9.
+  - An unnumbered new case (``XVIII`` in sequence; no marginal Roman numeral appears in the manuscript) begins at line 27 with a two-line rubricated red initial ``E`` (``Est``), introducing a triangle ``ABC`` with base ``BC = 14`` and a circle of diameter 8 resting on ``BC``.
+- **Scribal observations**:
+  - Line 16: MS writes ``diste`` (for ``distet``); line 21 writes ``dista`` (for ``distat``).
+  - Line 25: Dittography ``est est`` in ``Tanta est est quadrata dicta statua.``
+- **Diagrams**: None on this verso.

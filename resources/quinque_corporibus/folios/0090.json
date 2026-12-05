@@ -1,0 +1,23 @@
+{
+  "folio": "0090",
+  "ms_folio": "f. 42v",
+  "section": "tractatus_3",
+  "role": "content",
+  "cases_started": ["X"],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0090.g1",
+      "file": "0090.g1.png",
+      "svg_file": "",
+      "bbox": [325, 1612, 570, 538],
+      "bbox_xyxy": [325, 1612, 895, 2150],
+      "type": "diagram",
+      "label": "Case VIIII/X — Circular Projection of Inscribed Solid in Dodecahedron",
+      "caption": "Red-ink circular geometric projection in the lower margin of f. 42v with edge label 4 and Italian annotation 'Rx de la soma che fa Rx 720 posta sopra 28'.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

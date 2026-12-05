@@ -1,0 +1,5 @@
+- **Manuscript folio**: ``f. 38v``.
+- **Marginalia**: Red Roman case numerals ``· II ·`` and ``· III ·`` in the left margin beside rubricated red initials ``S`` (*Si in cubo...*) and ``C`` (*Corporis 8 basium...*); rubricated red initial ``H`` (*Habes cubum...*) opens the solution to Case II. (The red numeral ``· IIII ·`` visible beyond the right gutter belongs to facing ``f. 39r`` / folio ``0083``.)
+- **Layout note**: The final four words of Case II (``probatum, quod propositum fuit.``) are tucked onto the right half of the opening line of Case III, separated from ``Corporis 8 basium`` by a scribal curved turn-down bracket.
+- **Notation & shifts**: Piero refers to the base altitude as ``BK`` here (having named it ``BN`` on ``f. 38r``); Euclid citations use superscript ordinal endings ``V.am XV.i`` and ``I.am XV.i``.
+- **Diagram**: Red-ink perspective cube ``A b c d F g h i`` with inscribed regular tetrahedron ``A c g i`` in the lower margin (``0082.g1.png``), annotated in brown ink with ``Rdz. 288`` along two diagonals and ``12``.

@@ -1,0 +1,11 @@
+Folio 0126 (f. 60v) — Editorial & Paleographic Notes
+====================================================
+
+- **Manuscript**: Biblioteca Apostolica Vaticana, Cod. Urb. lat. 632, f. 60v (scan ``0126``, 1600 x 2375 px).
+- **Section**: Continuation of Tractatus Quartus, Case **X** (three-dimensional completion of the bicylinder / cross-vault proof: comparing the cone ``KEM`` inscribed in sphere ``EKMF`` with the square-based pyramid ``TR-YR-XR-VR`` inscribed in the bicylinder ``TRXS``/``VRYS``, invoking Archimedes' *On the Sphere and Cylinder* Book I Prop. 34 to establish that the bicylinder equals four times its inscribed square pyramid of base :math:`4 \times 4 = 16` and altitude :math:`2`, yielding :math:`4 \times 10\frac{2}{3} = 42\frac{2}{3}` cubic braccia).
+- **Rubrics & Paleographic Notes**:
+  - Red paragraph pilcrow (``¶``) in l. 4 introducing the transition from planar sections to three-dimensional solids.
+  - Scribal orthography noted during vision inspection: ``ORPQ`` for ``OPQR`` (l. 4), ``prortione`` for ``proportione`` (l. 13), and explicit citation of Archimedes (l. 22).
+- **Transcription Status**: ``transcription_blocked: true`` — verbatim Latin output triggered automated recitation filtering and was omitted per editorial policy.
+- **Diagram (``0126.g1.png``)**:
+  - Lower-margin paired red-ink 3D comparison diagram showing (left) sphere ``E K M F`` with equatorial circle ``K L M I`` and inscribed cone ``K E M``, side-by-side at equal diameter with (right) the bicylinder / groin-vault solid ``T R X S / V R Y S`` containing its inscribed square-base pyramid.

@@ -1,0 +1,12 @@
+Editorial Notes — Folio 0036 (f. 15v)
+=====================================
+
+- **Manuscript foliation**: Verso of leaf 15 (unnumbered; ``15`` on recto ``0035``).
+- **Marginalia**:
+  - Rubricated Roman case numeral ``XXXII`` in the left margin beside the rubricated initial ``M`` (line 1).
+  - Left marginal addition beside line 16 (keyed by an insertion mark before ``hebis .168.``): ``Mtca decies 16 4/5`` (``Multiplica decies`` :math:`16\frac{4}{5}`).
+- **Scribal notes**:
+  - Line 20: MS writes ``20 1/20`` as a slip of the pen for ``22 1/20`` (correctly written ``22 1/20`` in lines 19, 22, 24, 25, 26, and 27).
+  - Line 28: ``Vn`` with macron expanded to ``Unde``.
+- **Diagrams**:
+  - ``0036.g1``: Red-ink regular pentagon ``A, E, b, c, d`` inscribed in a circle (labeled ``32``), with side ``AE`` labeled ``Rx R 10 1/2 m Rx 22 1/20`` and chord ``Eb`` inscribed in Italian: ``Rx de la soma che fa Rx 22 1/20 posta sopra .10 1/2`` (Case XXXII).

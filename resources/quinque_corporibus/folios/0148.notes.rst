@@ -1,0 +1,9 @@
+Folio 0148 (Spine / Dorso)
+==========================
+
+- **Classification**: Exterior binding spine of ``Cod. Urb. lat. 632`` (``yh_dorso``).
+- **Binding & spine details**: Seventeenth-century crimson-red morocco leather binding with four raised bands dividing the spine into five gold-tooled compartments (showing surface wear and loss of red leather across the bands and head/tail caps):
+  - **Compartment 1 (top)**: Gilt-tooled former Urbinate inventory number ``489`` above ``VR·B`` (with faint dark ink trace over ``489``).
+  - **Compartment 2**: Printed white paper Vatican Library shelfmark label reading ``Urb. lat.`` / ``632`` (with ornamental top/bottom borders and vertical ``VATICANA`` edge lettering).
+  - **Compartments 3–5 (lower three)**: Gilt-tooled heraldic emblems of Pope Alexander VII Chigi (r. 1655–1667, under whom the Urbino library entered the Vatican in 1657): six-peaked Chigi mountain surmounted by a star and flanked by oak-and-acorn branches (Chigi / Della Rovere). In compartment 5, an older dark-ink number ``632`` appears just above the star.
+- **Transcription**: Skipped.

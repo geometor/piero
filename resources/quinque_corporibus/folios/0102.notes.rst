@@ -1,0 +1,10 @@
+Folio 0102 (f. 48v) — Editorial & Paleographic Notes
+====================================================
+
+- **Manuscript**: Biblioteca Apostolica Vaticana, Cod. Urb. lat. 632, f. 48v (scan ``0102``, 1600 x 2375 px).
+- **Section**: Tractatus Tertius — completes Case **XXVIII** (surface area of spherical zone between parallel planes at heights 3 and 6 on axis 14 = ``132``; rubricated initial ``S``) and opens Case **XXVIIII** (volume of the same spherical segment; red marginal numeral ``· XXVIIII ·``, trimmed Arabic ``[2]9`` at far-left edge, rubricated initial ``S`` for the enunciation and rubricated initial ``I`` for the solution, which continues onto ``f. 49r``).
+- **Textual & Mathematical Notes**:
+  - Line 2–3: scribal dittography ``Et / &`` across the line break.
+  - Line 9: ``AH posse 6`` (elliptical for ``AH esse 6``, immediately followed by ``qui in se multiplicatus reddit 36``).
+  - Exact Archimedean zone surface area: cap ``AFG`` (:math:`h=6`, :math:`AF^2 = 84`, area :math:`\frac{11}{14} \cdot 336 = 264`) minus cap ``ABC`` (:math:`h=3`, :math:`AB^2 = 42`, area :math:`\frac{11}{14} \cdot 168 = 132`) yields :math:`132` square ulnas.
+- **Diagram**: Red-ink circle diagram for Case XXVIII in the lower margin (``0102.g1.png``), showing sphere ``A b c d F g`` with vertical axis ``A d = 14``, center ``k``, parallel chords ``b c`` (at ``e``, ``AE = 3``) and ``F g`` (at ``h``, ``EH = 3``), interior label ``superficies 132``, and case number ``28``.

@@ -1,0 +1,36 @@
+{
+  "folio": "0067",
+  "ms_folio": "f. 31r",
+  "section": "tractatus_2",
+  "role": "content",
+  "cases_started": ["XXIII", "XXIIII"],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0067.g1",
+      "file": "0067.g1.png",
+      "svg_file": "",
+      "bbox": [195, 1615, 535, 520],
+      "bbox_xyxy": [195, 1615, 730, 2135],
+      "type": "diagram",
+      "label": "Octahedron Surface Area (Case XXIII)",
+      "caption": "Red-ink diagram of regular octahedron ABCDEF for Case XXIII, annotated with edge 4 and superficies radix 3072.",
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0067.g2",
+      "file": "0067.g2.png",
+      "svg_file": "",
+      "bbox": [720, 1615, 515, 520],
+      "bbox_xyxy": [720, 1615, 1235, 2135],
+      "type": "diagram",
+      "label": "Octahedron Volume in Sphere of Diameter 7 (Case XXIIII)",
+      "caption": "Red-ink diagram of regular octahedron ABCDEF for Case XXIIII, annotated with volume quadrato 57 1/6.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

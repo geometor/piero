@@ -1,0 +1,36 @@
+{
+  "folio": "0042",
+  "ms_folio": "f. 18v",
+  "section": "tractatus_1",
+  "role": "content",
+  "cases_started": ["XXXIX"],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0042.g1",
+      "file": "0042.g1.png",
+      "svg_file": "",
+      "bbox": [450, 1625, 475, 490],
+      "bbox_xyxy": [450, 1625, 925, 2115],
+      "type": "diagram",
+      "label": "Fig. 38b (Tr. I, Casus XXXVIII/XXXIX)",
+      "caption": "Regular hexagon inscribed in a circle with inscribed hexagram of two equilateral triangles and diameter.",
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0042.g2",
+      "file": "0042.g2.png",
+      "svg_file": "",
+      "bbox": [915, 1620, 470, 495],
+      "bbox_xyxy": [915, 1620, 1385, 2115],
+      "type": "diagram",
+      "label": "Fig. 39 (Tr. I, Casus XXXIX)",
+      "caption": "Regular hexagon Abcde divided into six equilateral triangles (labeled 39), with area label superficie 100 and side label Rx Rx(1481 13/27).",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

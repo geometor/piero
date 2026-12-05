@@ -1,0 +1,6 @@
+Folio 34r (Cod. Urb. lat. 632, scan 0073). Continuation of Case XXX (volume of a regular dodecahedron of edge 4).
+
+- **Transcription status**: Blocked by automated recitation/copyright filter during transcription; marked ``"transcription_blocked": true`` in ``0073.json`` for manual entry.
+- **Foliation**: Ink numeral ``34`` in the upper right margin; faint trimmed numeral at the extreme bottom right edge.
+- **Mathematical summary**: Computes the circumsphere diameter squared (:math:`72 + \sqrt{2880}`), the pentagonal face circumcircle diameter squared (:math:`32 + \sqrt{204\frac{4}{5}}`), their difference (:math:`40 + \sqrt{1548\frac{4}{5}}`), the squared distance from the sphere center to a face (:math:`10 + \sqrt{96\frac{4}{5}}`), and begins multiplying that apothem squared by one-third of the total surface area squared (:math:`6400 + \sqrt{32768000}`).
+- **Diagram**: Red-ink sphere enclosing a regular dodecahedron in projection at bottom right (``0073.g1.png``, Case XXX), annotated with edges ``4`` and vernacular volume formula (:math:`\sqrt{64000 + \sqrt{3276800000} + \sqrt{3964928000} + \sqrt{3171942400}}`).

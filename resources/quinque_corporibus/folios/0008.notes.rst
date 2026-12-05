@@ -1,0 +1,14 @@
+Folio 1v — Epistola Dedicatoria (Conclusion)
+============================================
+
+- **Manuscript**: Biblioteca Apostolica Vaticana, Cod. Urb. lat. 632, ``f. 1v`` (scan ``0008``, 1600 x 2375 px)
+- **Layout & Script**:
+  - 17 lines of humanist minuscule continuing directly from ``f. 1r`` (``0007``), ending with a decorative semicolon/period flourish after ``servitutis;``.
+  - Dry-point vertical bounding lines and horizontal ruling clearly visible across the parchment.
+  - Along the extreme right gutter edge, the illuminated white-vine (*bianchi girari*) margin of the facing folio ``f. 2r`` (``0009``) is partially visible.
+- **Scribal Notes & Orthography**:
+  - Line 4: ``suscipē`` expanded to ``suscipere``.
+  - Line 7: ``de Prospectiva opusculum`` refers to Piero's earlier *De prospectiva pingendi*, already housed in the ducal library of Urbino; ``qud`` expanded to ``quod``.
+  - Line 14: manuscript reads ``arithmetricos`` (with epenthetic ``r``), preserved diplomatically.
+  - Line 16: manuscript reads ``prosapiem`` (5th-declension accusative of *prosapia*), preserved diplomatically.
+  - Note: Piero's programmatic claim (*licet res apud Euclidem et alios geometras nota sit, per ipsum tamen nuper ad arithmetricos translata est*) states the core methodology of the treatise—translating Euclidean solid geometry into arithmetic calculation.

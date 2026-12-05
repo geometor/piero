@@ -1,0 +1,33 @@
+{
+  "folio": "0123",
+  "ms_folio": "f. 59r",
+  "section": "tractatus_4",
+  "role": "content",
+  "cases_started": [],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0123.g1",
+      "file": "0123.g1.png",
+      "svg_file": "",
+      "bbox": [
+        265,
+        1630,
+        870,
+        455
+      ],
+      "bbox_xyxy": [
+        265,
+        1630,
+        1135,
+        2085
+      ],
+      "type": "diagram",
+      "label": "Scaled 2:3:4 Triangle ABC with Altitudes and Centroid G (Case IX)",
+      "caption": "Red-ink construction of scaled triangle Abc (inscribed in unit-diameter circle) showing interior altitude cK, external altitude Ah, midpoints F, d, e, and medians intersecting at centroid g, f. 59r.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

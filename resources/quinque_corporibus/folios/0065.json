@@ -1,0 +1,50 @@
+{
+  "folio": "0065",
+  "ms_folio": "f. 30r",
+  "section": "tractatus_2",
+  "role": "content",
+  "cases_started": ["XVIII", "XVIIII", "XX"],
+  "verified_vision": true,
+  "transcription_blocked": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0065.g1",
+      "file": "0065.g1.png",
+      "svg_file": "",
+      "bbox": [160, 1605, 465, 500],
+      "bbox_xyxy": [160, 1605, 625, 2105],
+      "type": "diagram",
+      "label": "Cube Surface Area in Sphere of Diameter 7 (Case XVII)",
+      "caption": "Red-ink isometric diagram of cube inscribed in sphere of diameter 7 for Case XVII, annotated with superficies 98.",
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0065.g2",
+      "file": "0065.g2.png",
+      "svg_file": "",
+      "bbox": [600, 1630, 420, 440],
+      "bbox_xyxy": [600, 1630, 1020, 2070],
+      "type": "diagram",
+      "label": "Cube of Edge 4 and Volume 64 (Case XVIII)",
+      "caption": "Red-ink oblique projection of cube ABCDEFGH for Case XVIII, annotated with edge 4 and volume 64.",
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g3",
+      "graphic_id": "0065.g3",
+      "file": "0065.g3.png",
+      "svg_file": "",
+      "bbox": [990, 1630, 420, 440],
+      "bbox_xyxy": [990, 1630, 1410, 2070],
+      "type": "diagram",
+      "label": "Cube of Volume 100 (Case XX)",
+      "caption": "Red-ink oblique projection of cube ABCDEFGH for Case XX, annotated with edge radix cuba de 100 and volume 100.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

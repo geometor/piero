@@ -1,0 +1,9 @@
+- **Manuscript folio**: ``f. 44v``.
+- **Structure & marginalia**:
+  - Rubricated initial ``P`` (*Postquam de corporibus regularibus...*) opens the sphere section of *Tractatus Tertius*, citing Euclid and Theodosius on the definition of the sphere.
+  - Red Roman numerals ``· XIIII ·`` and ``· XV ·`` in the left margin open Cases XIIII (great circle of sphere of diameter 7) and XV (surface area of sphere, citing Archimedes *De sphaera et cylindro* I.32); rubricated initials ``D``, ``S``, ``E``, ``A``.
+  - Partial red numerals ``XV...``, ``XVI...``, ``XVII...``, ``XI...`` visible beyond the right gutter belong to facing ``f. 45r`` (folio ``0095``).
+- **Orthography**: Piero writes Italianized double-``t`` forms ``settimam`` and ``setties`` (for *septimam*, *septies*) and abbreviates ``assis`` as ``as.`` in Case XV enunciation.
+- **Diagrams**: Two delicate pale-red circular diagrams in the lower margin:
+  - Left (``0094.g1.png``): Great circle of the sphere for Case XIIII (labeled ``14``, diameter ``7``, circumference ``22``).
+  - Right (``0094.g2.png``): Sphere surface diagram for Case XV (labeled ``15``, diameter ``7``, ``Superficies 154``).

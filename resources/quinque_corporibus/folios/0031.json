@@ -1,0 +1,36 @@
+{
+  "folio": "0031",
+  "ms_folio": "f. 13r",
+  "section": "tractatus_1",
+  "role": "content",
+  "cases_started": ["XXVI"],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0031.g1",
+      "file": "0031.g1.png",
+      "svg_file": "",
+      "bbox": [315, 1630, 470, 485],
+      "bbox_xyxy": [315, 1630, 785, 2115],
+      "type": "diagram",
+      "label": "Fig. 26a (Tr. I, Casus XXVI)",
+      "caption": "Square ABCD (side 6) with diagonal BC and dividing line EF intersecting at K, showing sub-segments EK = Rx(15 5/8), BK = Rx(28 1/8), CK = Rx(10 1/8), FK = Rx(5 5/8).",
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0031.g2",
+      "file": "0031.g2.png",
+      "svg_file": "",
+      "bbox": [780, 1630, 480, 485],
+      "bbox_xyxy": [780, 1630, 1260, 2115],
+      "type": "diagram",
+      "label": "Fig. 26b (Tr. I, Casus XXVI)",
+      "caption": "Second redrawn square ABCD for Case XXVI with bold labels for segments EK, BK, CK, FK and orthogonal coordinates 2 1/4 and 3 3/4.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

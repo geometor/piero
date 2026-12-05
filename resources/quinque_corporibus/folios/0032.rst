@@ -1,0 +1,13 @@
+**XXVII.** Linea que recedit a puncto E lateris AB quadranguli ABCD, cuius latus est 6, iuxta A per ulnam, et linea est 6, et terminum habet in puncto F in linea BD: quid aufert de superficie ABCD, et qua in parte secat BD?
+
+Quoniam linea diuidens est 6, in se multiplicata reddit 36. Et habes quod EB est 5, qui in se multiplicatus fiet 25, quem subtrahe de 36, relinquetur 11, et radix 11 est BF. Quia EF potest quantum EB et BF, qui continent angulum B rectum. Et superficiem trianguli EBF habemus in multiplicatione catheti cum medietate base EF. Igitur reperias cathetum demittentem se super EF, qui est radix :math:`7\frac{23}{36}`. Cape mediam partem EF, que est 3, qui redactus ad radicem fiet 9. Multiplica nouies :math:`7\frac{23}{36}`, reddet :math:`68\frac{3}{4}`, cuius radix est superficies EBF, et EB est 5, et BF est radix 11.
+
+.. rubric:: De Pentagono.
+
+Pentagonus equilaterus constat quinque lateribus et quinque angulis equalibus, cuius figure latera haberi possunt a diametro circuli ubi descriptus est; et per latus haberi potest diameter circuli ubi est descriptus; et a latere haberi potest corda que subtenditur angulo pentagono; et per cordam latus; et per hec superficies reperitur.
+
+Cuiusque pentagoni equilateri uis diametri circuli ubi descriptus est ad uim sui lateris ita se habet tanquam 16 ad 10 minus radice 20. Exemplum.
+
+**XXVIII.** Si latus pentagoni equilateri est quatuor brachiorum, quot erit diameter circuli ubi descriptus est?
+
+Habes ut supradictum est quod proportio diametri circuli qui eum continet est ueluti 4 ad radicem eius quod superest de 10 deducta radice 20. Vel dicere uis posse dia-

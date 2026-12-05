@@ -1,0 +1,24 @@
+{
+  "folio": "0001",
+  "ms_folio": "piatto anteriore",
+  "section": "binding",
+  "role": "cover",
+  "skip": true,
+  "cases_started": [],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0001.g1",
+      "file": "0001.g1.png",
+      "svg_file": "",
+      "bbox": [117, 119, 1378, 1975],
+      "bbox_xyxy": [117, 119, 1495, 2094],
+      "type": "plate",
+      "label": "Front Binding Cover (Cod. Urb. lat. 632)",
+      "caption": "Red morocco leather front binding of Biblioteca Apostolica Vaticana Cod. Urb. lat. 632 with gilt triple-fillet frame and Vatican spine label.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

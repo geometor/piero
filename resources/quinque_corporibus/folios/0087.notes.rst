@@ -1,0 +1,4 @@
+- **Manuscript folio**: ``f. 41r`` (modern ink foliation ``41`` in top-right margin).
+- **Transcription status**: Blocked by automated recitation filter (``transcription_blocked: true`` in ``0087.json``).
+- **Structure & marginalia**: Completes Case V (cube inscribed in regular octahedron ``ABCDEF`` of edge 12 via cossic algebra, yielding edge ``24 minus radix 288``), plus a right-side scholium beside the diagram noting Campanus's alternative vertex-on-face-center inscription (giving cube edge ``Radix 48``).
+- **Diagram**: Red-ink geometric projection of the cube inscribed in the regular octahedron ``A, g, E, h, l, k, d, b, m, o, F, n, c`` in the lower-left area (``0087.g1.png``).

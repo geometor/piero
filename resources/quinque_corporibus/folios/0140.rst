@@ -1,0 +1,30 @@
+de :math:`30\frac{114}{169}` est cathetus .FI. Nunc inveniendus est cathetus
+cadens a .G. super basem .BC. Tu lineasti .DC. qui fuerunt .2.
+trianguli .CDE. et CDG. similes et equales. Linea .GE. que
+dividit .DC. in puncto .K. ad angulum rectum, erit GK. cathetus
+trianguli .CDG. et EK. cathetus trianguli CDE. Tu habes
+CE. quod est .8. et eius vis est .64. Vis de .DE. est .16. simul iunc-
+te fiunt .80. que est vis DC. Facias sicut paulo ante. Iun-
+gas vim de .DG. que est .16. cum vi de .DC. que est .80. fit
+96. Deme vim de CG. que est .64. restat .32. Reducas
+ad radicem. fit .1024, divide per duplum de .CD. quod est 320. pro-
+venit :math:`3\frac{1}{5}`. id est DK. quod deme de .16. que est vis de DG.
+restat :math:`12\frac{4}{5}` et radix :math:`12\frac{4}{5}` est .GK. quod duplica ut radicem, fit
+:math:`51\frac{1}{5}`. Tantum est .EG. Tu habes triangulum .CEG. Cuius
+cathetum cadentem a .G. super .EC. qui est .8. et CG. 8. de-
+trahe .8. ex .8. remanet nihil. Tu habes EG. quod est :math:`51\frac{1}{5}` di-
+vidas per duplum de .EC. quod est .16. provenit :math:`3\frac{1}{5}`, multiplica
+in se conficit :math:`10\frac{6}{25}`. deme ex :math:`51\frac{1}{5}` remanet :math:`40\frac{24}{25}`. et radix
+de :math:`40\frac{24}{25}` est cathetus .GL. trianguli .EGC. Et radix de :math:`30\frac{114}{169}`
+que est :math:`5\frac{7}{13}`. Igitur si FI. quod est :math:`5\frac{7}{13}`. dat BI. quod est
+:math:`2\frac{4}{13}`. quid dabit .GL. quod est :math:`6\frac{2}{5}`? Multiplica :math:`2\frac{4}{13}` cum
+:math:`6\frac{2}{5}`. fit :math:`\frac{960}{65}`. divide per .FI. quod est :math:`\frac{360}{65}`. provenit :math:`2\frac{2}{3}`
+iungas cum .CL. quod est :math:`4\frac{4}{5}`. fit :math:`7\frac{7}{15}`. Nunc dicas si :math:`7\frac{7}{15}` dat
+:math:`6\frac{2}{5}`. quid dabit .BC. quod est .14. multiplica .14. cum :math:`6\frac{2}{5}`
+fit :math:`89\frac{3}{5}` Dividas per :math:`7\frac{7}{15}`. provenit .12. qui est cathetus tri-
+anguli. Dicas modo. Si GL. quod est :math:`6\frac{2}{3}` [#f0140_1]_ dat CG. quod
+est .8. quid dabit .12.? Dabit .AC. quod est .15. Et si
+FI. quod est :math:`5\frac{7}{13}`. dat .6. quod est BF. quid dabit .12.?
+Dabit .AB. quod est .13. Dicas itaque quod latus .AB. est .13. Et la
+
+.. [#f0140_1] Scribal slip in MS (`6 2/3`) for `GL` = :math:`6\frac{2}{5}` (computed correctly on lines 20–24 and used to obtain :math:`AC = 8 \times 12 / 6\frac{2}{5} = 15`).

@@ -1,0 +1,49 @@
+{
+  "folio": "0047",
+  "ms_folio": "f. 21r",
+  "section": "tractatus_1",
+  "role": "content",
+  "cases_started": ["XLV", "XLVI", "XLVII"],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0047.g1",
+      "file": "0047.g1.png",
+      "svg_file": "",
+      "bbox": [135, 1605, 435, 430],
+      "bbox_xyxy": [135, 1605, 570, 2035],
+      "type": "diagram",
+      "label": "Fig. 44 (Tr. I, Casus XLIIII)",
+      "caption": "Red-ink circle (labeled 44) with vertical diameter 7 and upper-left arc labeled 22.",
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0047.g2",
+      "file": "0047.g2.png",
+      "svg_file": "",
+      "bbox": [560, 1610, 445, 460],
+      "bbox_xyxy": [560, 1610, 1005, 2070],
+      "type": "diagram",
+      "label": "Fig. 45 (Tr. I, Casus XLV/XLVI)",
+      "caption": "Red-ink circle (labeled 45) with vertical diameter 7 and upper interior label Superficies 38 1/2.",
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g3",
+      "graphic_id": "0047.g3",
+      "file": "0047.g3.png",
+      "svg_file": "",
+      "bbox": [1000, 1635, 400, 440],
+      "bbox_xyxy": [1000, 1635, 1400, 2075],
+      "type": "diagram",
+      "label": "Fig. 46 (Tr. I, Casus XLVII)",
+      "caption": "Red-ink circle (labeled 46) with vertical diameter 10 divided into segments 2 and 8 by a perpendicular chord whose halves are labeled 4 and 4.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

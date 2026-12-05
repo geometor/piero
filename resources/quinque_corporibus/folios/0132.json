@@ -1,0 +1,23 @@
+{
+  "folio": "0132",
+  "ms_folio": "f. 63v",
+  "section": "tractatus_4",
+  "role": "content",
+  "cases_started": [],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0132.g1",
+      "file": "0132.g1.png",
+      "svg_file": "",
+      "bbox": [200, 1110, 525, 975],
+      "bbox_xyxy": [200, 1110, 725, 2085],
+      "type": "diagram",
+      "label": "Elevation of Oblique Section Method for Cones and Pyramids (Tr. IV, Case XIIII, f. 63v)",
+      "caption": "Tall red-ink vertical elevation of triangle ABC showing point G on AB, perpendicular GL, oblique cutting plane GC intersecting axis AF at T, and perpendicular LV to GC.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

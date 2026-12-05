@@ -1,0 +1,36 @@
+{
+  "folio": "0089",
+  "ms_folio": "f. 42r",
+  "section": "tractatus_3",
+  "role": "content",
+  "cases_started": ["VIIII"],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0089.g1",
+      "file": "0089.g1.png",
+      "svg_file": "",
+      "bbox": [275, 1595, 550, 515],
+      "bbox_xyxy": [275, 1595, 825, 2110],
+      "type": "diagram",
+      "label": "Case VIII — Tetrahedron Inscribed in Dodecahedron",
+      "caption": "Red-ink circular projection of a regular dodecahedron (edge 4) containing an inscribed tetrahedron, annotated with 'Rx de la soma che fa Rx 1280 posta sopra 48'.",
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0089.g2",
+      "file": "0089.g2.png",
+      "svg_file": "",
+      "bbox": [835, 1595, 575, 540],
+      "bbox_xyxy": [835, 1595, 1410, 2135],
+      "type": "diagram",
+      "label": "Case VIIII — Octahedron Inscribed in Dodecahedron",
+      "caption": "Red-ink circular projection of a regular dodecahedron (edge 4) containing an inscribed octahedron, annotated with 'Rx de la soma che fa Rx 720 posta sopra 28'.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

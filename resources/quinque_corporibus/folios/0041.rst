@@ -1,0 +1,9 @@
+Nunc reducas ad radicem :math:`56\frac{1}{2}`, erit :math:`3164\frac{1}{16}`, qui multiplicatus per 1620 dat :math:`5125681\frac{1}{4}`, et radix sume que facit radix ipsius :math:`5125681\frac{1}{4}` posita super :math:`5042\frac{1}{2}` est superficies penthagoni quem preposuimus.
+
+.. rubric:: De Figura Sexanguli vel Hexigoni.
+
+Sexangulus est superficies quedam sex equis lateribus contenta, quorum quodlibet equat semidiametrum circuli ubi descriptus est; ac diuiditur in sex triangulos equilateros, per quos habet superficies interuenientibus cathetis.
+
+**XXXVIII.** Est sexangulus equis lateribus ABCDEF, cuius quodlibet latus est 6. Huius igitur quanta sit superficies reperiendum est.
+
+Etsi talis figura in corporibus regularibus non inueniatur, tamen aliquid de ea dicemus, nam dissoluitur in triangulos equilateros. Itaque tenes quod sexangulus ABCDEF diuidatur in sex triangulos equilateros. Cape igitur ex his sex unum, cuius quodlibet latus sex ulnis constet, ac reperi cathetum per primam triangulorum, que dicit quod uis lateris est sexquitertia ad uim catheti; et uis lateris est 36, erit uis cateti 27. Diuide 36 sicut radicem per equas partes, erit 9. Multiplices nouies 27, erit 243, que est superficies unius triangulorum, id est radix 243. Et tu uis sex triangulos: multiplices in se 6, erit 36, et trigesies sexies 243 reddit 8748, cuius radix est superficies sexanguli ABCDEF cuius latus est 6. Potest et alia ratione haberi eiusmodi superficies. Scis quod in sexangulum cadit triangulus equalium laterum ueniens cum angulis suis in tres angulos sexanguli, id est ACE. Et positum in diametro circuli 12, igitur cathetus eiusdem trianguli est 9, qui sunt :math:`\frac{3}{4}` ipsius 12, et sua basis CE est radix 108, quia tantum facit cathetus totius diametri quantum in se latus trianguli. Ergo ipsum latus est radix

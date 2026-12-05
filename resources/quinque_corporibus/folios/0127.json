@@ -1,0 +1,35 @@
+{
+  "folio": "0127",
+  "ms_folio": "f. 61r",
+  "section": "tractatus_4",
+  "role": "content",
+  "cases_started": [
+    "XI"
+  ],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0127.g1",
+      "file": "0127.g1.png",
+      "svg_file": "",
+      "bbox": [
+        290,
+        1606,
+        820,
+        429
+      ],
+      "bbox_xyxy": [
+        290,
+        1606,
+        1110,
+        2035
+      ],
+      "type": "diagram",
+      "label": "Case XI — Perspective Groin Cross-Vault (Testudo per Modum Crucis)",
+      "caption": "Red-ink architectural perspective drawing for Case XI showing the groin cross-vault over square base ABCD (8 x 8 braccia, height 4) with center F, four semicircular arches, and crossing ribs meeting at crown E, f. 61r.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

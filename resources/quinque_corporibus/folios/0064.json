@@ -1,0 +1,36 @@
+{
+  "folio": "0064",
+  "ms_folio": "f. 29v",
+  "section": "tractatus_2",
+  "role": "content",
+  "cases_started": ["XVI", "XVII"],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0064.g1",
+      "file": "0064.g1.png",
+      "svg_file": "",
+      "bbox": [395, 1612, 480, 508],
+      "bbox_xyxy": [395, 1612, 875, 2120],
+      "type": "diagram",
+      "label": "Cube of Edge 4 Inscribed in a Sphere (Case XV)",
+      "caption": "Red-ink isometric diagram of cube ABCDEFGH in a sphere for Case XV, annotated with edge 4, face diagonal radix 32, and diameter radix 48.",
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0064.g2",
+      "file": "0064.g2.png",
+      "svg_file": "",
+      "bbox": [875, 1615, 490, 505],
+      "bbox_xyxy": [875, 1615, 1365, 2120],
+      "type": "diagram",
+      "label": "Cube Inscribed in a Sphere of Diameter 7 (Case XVI)",
+      "caption": "Red-ink isometric diagram of a cube in a sphere of diameter 7 for Case XVI, annotated with edge radix 16 1/3.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

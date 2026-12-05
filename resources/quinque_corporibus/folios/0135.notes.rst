@@ -1,0 +1,14 @@
+Folio 0135 (MS f. 65r) — Tractatus Quartus (Dup. Case XIIII & Case XV)
+=======================================================================
+
+- **Foliation**: Arabic numeral ``65`` in the upper-right margin.
+- **Cases started**: ``XV`` begins at line 12 with a two-line rubricated red initial ``Q`` (``Quoddam``) and marginal red Roman numeral ``·XV·`` in the left margin.
+- **Structure**:
+  - Lines 1–11 conclude duplicate Case XIIII (slant edges :math:`AB = \sqrt{308}`, :math:`AC = \sqrt{336}`, :math:`AD = \sqrt{321}`).
+  - Lines 12–16 state Case XV (spherical body of diameter 10 bored through its center by a cylindrical drill of diameter 2 — the classic napkin-ring / bored-sphere volume problem).
+  - Lines 17–28 open the algebraic solution with a two-line rubricated red initial ``P`` (``Ponas``), setting up the chord-intersection quadratic :math:`10x - x^2 = 1` using Cossist *res* and *census* notation.
+- **Marginalia & corrections**:
+  - Line 7 left margin: ``& Rx`` (preceded by a double-stroke insertion mark) inserted to supply the omitted ``radix`` before ``336``.
+  - Faint red show-through on the right margin from ``·XVI·`` on verso f. 65v.
+- **Diagrams**:
+  - ``0135.g1`` (bottom right): Faint red-ink axial cross-section of the bored sphere (circle of diameter ``10`` with horizontal cylindrical bore chords, labeled ``b``, ``A``, ``e``, ``10``, ``F``; drawn more heavily on verso f. 65v as ``0136.g1``).

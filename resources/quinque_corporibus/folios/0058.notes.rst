@@ -1,0 +1,11 @@
+Folio 26v (Cod. Urb. lat. 632, scan 0058). Completion of Case VII; complete Case VIII; opening of Case VIIII.
+
+- **Transcription status**: Blocked by automated recitation/copyright filter during transcription batch; marked ``"transcription_blocked": true`` in ``0058.json`` for manual entry.
+- **Rubrics and initials**:
+  - Red marginal numeral ``.VIII.`` at line 17 with two-line red initial ``Q`` (scalene triangular pyramid of base sides 15, 14, 13 and volume 252; axis = 9), followed by two-line red initial ``V`` at line 20.
+  - Red marginal numeral ``.VIIII.`` at line 27 with two-line red initial ``Q`` (scalene triangular pyramid of base sides 15, 14, 13).
+- **Scribal notes**:
+  - Line 14 spells ``setties`` (for ``septies``); line 16 includes an interlinear insertion ``huius`` above ``latus quadribasis``; line 25 uses ``piramis`` and ``cylindri``.
+- **Diagrams**: Two red-ink diagrams in the lower margin:
+  - Left (``0058.g1.png``, Case VII): regular tetrahedron in sphere with edge labeled ``radix de radix cuba de 720000`` and axis ``radix de radix cuba 213333 1/3``.
+  - Right (``0058.g2.png``, Case VIII): scalene triangular pyramid with base sides ``15``, ``14``, ``13``, axis ``9``, and volume annotation ``quadrato 252``.

@@ -1,0 +1,7 @@
+Front Flyleaf I Recto (``cy_0001r``)
+====================================
+
+- **Manuscript**: Biblioteca Apostolica Vaticana, Cod. Urb. lat. 632
+- **Scan**: ``0003`` (front paper flyleaf ``I r``, manifest label ``1r`` / ``cy_0001r``, 1600 x 2407 px)
+- **Description**: Modern paper front flyleaf with brown marginal staining along top, fore-edge, and bottom edges. A cursive pencil note reading ``Urb.`` (denoting the *Codices Urbinates Latini* fonds) appears in the upper-center of the leaf.
+- **Editorial Status**: Front flyleaf with shelfmark/collection pencil note only; no treatise text (``skip: true``).

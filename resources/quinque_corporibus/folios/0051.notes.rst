@@ -1,0 +1,19 @@
+Editorial Notes — Folio 0051 (f. 23r)
+=====================================
+
+- **Manuscript foliation**: ``23`` in dark ink at the upper right margin.
+- **Marginalia & rubricator numeral shift (LV / LVI / LVII)**:
+  - Because Case LIIII opened on the very last line (line 28) of f. 22v (``0050``), the rubricator mistook the proof initial ``P`` at line 2 of f. 23r for a new proposition and entered ``.LV.`` in the left margin, shifting all three marginal numerals on this recto forward by one paragraph onto the proofs rather than the enunciations:
+
+    - Left margin ``.LV.`` stands beside ``P`` (line 2, proof of Case LIIII, corresponding to Piero's diagram ``54`` below).
+    - Left margin ``.LVI.`` stands beside ``P`` (line 17, proof of Case LV begun at line 14, corresponding to Piero's diagram ``55`` below).
+    - Left margin ``.LVII.`` stands beside ``S`` (line 25, proof of Case LVI begun at line 23, corresponding to the final diagram on f. 23v).
+
+  - Left margin beside line 9 carries a small ink cross ``+`` (line 9 extends slightly into the right margin with ``.113 1/7. Cape 1/5 q̄``).
+- **Scribal & mathematical notes**:
+  - Lines 3–7: Piero's exact nested radical for one-fifth of the area of a regular pentagon inscribed in a circle of diameter 12 is :math:`\sqrt{202\frac{1}{2} + \sqrt{8201\frac{1}{4}}}` (derived from :math:`\sqrt{5062\frac{1}{2} + \sqrt{5125781\frac{1}{4}}} \div 5`).
+  - Lines 10 & 12: Piero divides the circle area :math:`113\frac{1}{7}` by 5 and writes ``22 22/25`` (line 10 and Fig. 54) and ``22 23/25`` (line 12); the exact quotient is :math:`22\frac{22}{35}`.
+  - Line 21: MS reads ``Et 3 1/2 demas`` (for ``demat`` / ``demet``, preserved verbatim).
+- **Diagrams**:
+  - ``0051.g1``: Left faint red-ink circle labeled ``54`` with upper chord ``A ... b`` cutting off one-fifth of the circumference, annotated in vernacular Italian-Latin shorthand ``A 22 22/25 m Rx de la soma che fa Rx 8201 1/4 posta sopra 202 1/2 b`` (Case LIIII).
+  - ``0051.g2``: Right red-ink circle labeled ``55`` with upper horizontal chord ``A ... b`` cutting off one-quarter of the circumference, segment labeled ``3 1/2`` (Case LV).

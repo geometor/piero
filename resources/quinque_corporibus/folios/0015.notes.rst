@@ -1,0 +1,18 @@
+Folio 5r — Centroid of Equilateral and Scalene Triangles (Tractatus Primus)
+===========================================================================
+
+- **Manuscript**: Biblioteca Apostolica Vaticana, Cod. Urb. lat. 632, ``f. 5r`` (scan ``0015``, 1600 x 2358 px)
+- **Foliation & Marginalia**:
+  - Faint ink foliation numeral ``5`` in the upper-right margin; small numeral ``4`` in the lower-right corner.
+  - Line 18 (right margin): small ``+`` editorial insertion mark corresponding to the interlinear ``48`` added above ``radix`` (``erit radix 48.``).
+- **Rubrication & Structure**:
+  - Lines 1–7 conclude the algebraic fourth-root solution from ``f. 4v`` (``0014``); bars above ``12`` and ``16`` denote *res*.
+  - Line 8: two-line red initial ``D`` opens the equilateral triangle circumradius/centroid problem (*Dati trianguli cuius centro ad quenlibet angulorum est 8...*).
+  - Line 10: two-line red initial ``S`` opens the worked solution (*Sciendum est...*), finding cathetus 12, side :math:`\sqrt{192}`, and area :math:`\sqrt{6912}`.
+  - Line 22: two-line red initial ``S`` opens the centroid-to-vertex problem for the 13–14–15 triangle (*Si trianguli A.B.C....*).
+  - Line 26: two-line red initial ``D`` opens the construction of the medians (*Ducende primo sint linee...*), continuing onto ``f. 5v`` (``0016``).
+- **Diagrams**:
+  - Lower margin contains a red-ink equilateral triangle ``A b c`` with all three medians intersecting at the center (cropped as ``0015.g1.png``).
+- **Scribal Notes**:
+  - Line 6: denominator under ``22915`` is written ``45696`` (slip for ``45695``, verified from lines 1 and 4); normalized to ``45695`` in text.
+  - Authentic Renaissance spellings preserved: ``quenlibet``, ``catetus`` (line 13), ``sexquitertia``, ``quatragesies otties`` (line 19).

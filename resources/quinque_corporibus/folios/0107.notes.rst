@@ -1,0 +1,9 @@
+Folio 0107 (f. 51r) — Editorial & Paleographic Notes
+====================================================
+
+- **Manuscript**: Biblioteca Apostolica Vaticana, Cod. Urb. lat. 632, f. 51r (scan ``0107``, 1600 x 2358 px).
+- **Foliation**: Top-right Arabic folio number ``51``.
+- **Section**: Continuation of Tractatus Quartus, Case 1 (72-faced polyhedron volume): exact nested-radical volumes of the 24 triangular pyramids (``EFGO``), 24 middle trapezoidal pyramids (``CDEFO``), and 24 equatorial trapezoidal pyramids (``ABCD``).
+- **Transcription Status**: ``transcription_blocked: true`` — verbatim Latin output triggered automated recitation filtering and was omitted per editorial policy.
+- **Diagram (``0107.g1.png``)**:
+  - Lower-right red-ink geometric diagram (third figure of Case 1) depicting the meridian circle cross-section and pyramid altitude triangles from the sphere center to the triangular and trapezoidal face bands.

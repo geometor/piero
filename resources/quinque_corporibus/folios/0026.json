@@ -1,0 +1,36 @@
+{
+  "folio": "0026",
+  "ms_folio": "f. 10v",
+  "section": "tractatus_1",
+  "role": "content",
+  "cases_started": [],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0026.g1",
+      "file": "0026.g1.png",
+      "svg_file": "",
+      "bbox": [295, 1620, 569, 524],
+      "bbox_xyxy": [295, 1620, 864, 2144],
+      "type": "diagram",
+      "label": "Square (side 18, area 324)",
+      "caption": "Red-ink square with sides labeled 18 and interior area 324 in the lower-left margin of f. 10v.",
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0026.g2",
+      "file": "0026.g2.png",
+      "svg_file": "",
+      "bbox": [781, 1615, 638, 529],
+      "bbox_xyxy": [781, 1615, 1419, 2144],
+      "type": "diagram",
+      "label": "Square with Diagonal (side 6 + sqrt(72), diagonal 12 + sqrt(72))",
+      "caption": "Red-ink square with diagonal drawn, sides labeled 6 p Rx 72 and diagonal labeled 12 p Rx 72 in the lower-right margin of f. 10v.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

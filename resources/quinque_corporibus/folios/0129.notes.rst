@@ -1,0 +1,12 @@
+Folio 0129 (MS f. 62r) — Tractatus Quartus (Case XIII continued)
+=================================================================
+
+- **Foliation**: Arabic numeral ``62`` in dark ink in the upper-right margin.
+- **Show-through**: Faint red ink show-through in the right margin (lines 23–25) from the rubricated marginal numeral ``·XIIII·`` and large red initial ``Q`` on verso f. 62v (folio 0130).
+- **Scribal observations**:
+  - Line 18: MS writes ``14 406/625`` (for :math:`14\frac{466}{625}`), corrected immediately in lines 19–20 (``14 466/625``) and on f. 62v.
+  - Line 22: MS writes ``elevatom`` (for ``elevatum``).
+  - Lines 23–28: Piero restates the right-triangle derivation for ``HEO`` with explicit reference to the second red-ink diagram (``hac secunda figura``), carrying over via hyphenated ``in-`` to f. 62v (``venientem``).
+- **Diagrams**:
+  - ``0129.g1`` (bottom left): Red-ink triangular base ``BCD`` (sides 13, 14, 15) with inscribed circle tangent at ``F``, ``g`` (``G``), ``h`` (``H``), center ``E``, and projected apex ``A`` above ``E``.
+  - ``0129.g2`` (bottom right): Red-ink vertical cross-section showing semicircle ``EKI`` of the inscribed sphere (center ``O``, radius ``EO = 3``), base ``HE = 4`` with tangent ``HK``, altitude ``KM`` to ``HE``, and segment ``HO = 5``.

@@ -1,0 +1,23 @@
+{
+  "folio": "0054",
+  "ms_folio": "f. 24v",
+  "section": "tractatus_2",
+  "role": "content",
+  "cases_started": ["I"],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0054.g1",
+      "file": "0054.g1.png",
+      "svg_file": "",
+      "bbox": [585, 1632, 460, 473],
+      "bbox_xyxy": [585, 1632, 1045, 2105],
+      "type": "diagram",
+      "label": "Tetrahedron Inscribed in a Sphere (ABCD, Case I)",
+      "caption": "Red-ink diagram of regular tetrahedron ABCD inscribed in a sphere with axis AE, center F, and edge/radius annotations.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "folio": "0023",
+  "ms_folio": "f. 9r",
+  "section": "tractatus_1",
+  "role": "content",
+  "cases_started": [],
+  "verified_vision": true,
+  "transcription_blocked": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0023.g1",
+      "file": "0023.g1.png",
+      "svg_file": "",
+      "bbox": [300, 690, 150, 181],
+      "bbox_xyxy": [300, 690, 450, 871],
+      "type": "plate",
+      "label": "Illuminated Initial S (De Superficiebus Quadrilateris)",
+      "caption": "Gold-leaf initial S on a blue-and-crimson panel with white filigree penwork opening De Superficiebus quadrilateris on f. 9r.",
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0023.g2",
+      "file": "0023.g2.png",
+      "svg_file": "",
+      "bbox": [240, 1595, 574, 524],
+      "bbox_xyxy": [240, 1595, 814, 2119],
+      "type": "diagram",
+      "label": "Square A-b-c-d (side 6) with Diagonal A-c",
+      "caption": "Red-ink square A b c d of side 6 with diagonal A c in the lower-left margin of f. 9r.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+Folio 27r (Cod. Urb. lat. 632, scan 0059). Completion of Case VIIII and opening of Case X.
+
+- **Foliation**: Ink numeral ``27`` in the upper right margin.
+- **Rubrics and initials**:
+  - Two-line red initial ``S`` (*Si quadribasis*) at line 2 opening the demonstration of Case VIIII.
+  - Red marginal numeral ``.X.`` at line 16 with two-line red initial ``Q`` (*Quadribasis*), followed by two-line red initial ``P`` (*Primo reperienda*) at line 20.
+- **Marginalia and scribal notes**:
+  - Line 7: left-margin insertion ``a puncto. G.`` keyed by double-slash marks ``//`` into ``Inveni cathetum cadentem a puncto G super BC``.
+  - Line 11: double-t spelling ``cathettum`` preserved verbatim.
+  - Line 26: spelling ``silicet`` (for ``scilicet``) preserved verbatim.
+- **Diagrams**: Two red-ink diagrams in the lower margin:
+  - Left (``0059.g1.png``, Case VIIII): sphere with inscribed scalene pyramid ``Abcd`` and diagonal annotation extending upward to the right giving ``DG`` (:math:`\sqrt{186\frac{616}{784} - \sqrt{23638\frac{608}{784}}}`).
+  - Right (``0059.g2.png``, Case X): scalene pyramid ``Abcd`` annotated with axis ``8``, base sides ``15, 14, 13``, ``BG = 10``, lateral edges ``radix 164`` (``AB``), ``radix 145`` (``AC``), and ``AD`` along the right edge.

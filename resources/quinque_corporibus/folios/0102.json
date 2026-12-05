@@ -1,0 +1,35 @@
+{
+  "folio": "0102",
+  "ms_folio": "f. 48v",
+  "section": "tractatus_3",
+  "role": "content",
+  "cases_started": [
+    "XXVIIII"
+  ],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0102.g1",
+      "file": "0102.g1.png",
+      "svg_file": "",
+      "bbox": [
+        385,
+        1606,
+        510,
+        520
+      ],
+      "bbox_xyxy": [
+        385,
+        1606,
+        895,
+        2126
+      ],
+      "type": "diagram",
+      "label": "Case XXVIII — Surface Area of Spherical Zone (Diameter 14, Heights 3 and 6)",
+      "caption": "Red-ink circle diagram for Case XXVIII showing sphere AbcdFg cut by parallel chords bc and Fg at heights 3 and 6 along axis Ad = 14, with interior labels 'superficies 132' and '28', f. 48v.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

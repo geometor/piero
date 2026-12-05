@@ -1,0 +1,33 @@
+{
+  "folio": "0120",
+  "ms_folio": "f. 57v",
+  "section": "tractatus_4",
+  "role": "content",
+  "cases_started": [],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0120.g1",
+      "file": "0120.g1.png",
+      "svg_file": "",
+      "bbox": [
+        195,
+        1598,
+        715,
+        527
+      ],
+      "bbox_xyxy": [
+        195,
+        1598,
+        910,
+        2125
+      ],
+      "type": "diagram",
+      "label": "13-14-15 Triangle ABC with Bisecting Line HK Through Point D",
+      "caption": "Red-ink construction of the 13-14-15 triangle ABC (annotated 13, 14, 15, altitude 12) showing interior point d and area-bisecting chord HK, f. 57v.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

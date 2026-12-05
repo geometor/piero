@@ -1,0 +1,10 @@
+Folio 0140 (MS f. 67v) — Tractatus Quartus (Unnumbered Case XVIII continued)
+=============================================================================
+
+- **Foliation**: Unnumbered verso of f. 67.
+- **Content**: Completes the altitudes ``GL`` (:math:`6\frac{2}{5}`) and ``FI`` (:math:`5\frac{7}{13}`), determines the triangle's overall altitude (:math:`12`), and recovers the two unknown sides ``AB = 13`` and ``AC = 15`` (carrying over mid-word ``Et la`` / ``tus .AC. est .15.`` to final folio f. 68r).
+- **Scribal observations**:
+  - Line 25: MS writes ``.6. 2/3`` as a slip for ``GL = 6 2/5`` (the exact value :math:`6\frac{2}{5}` is used to derive ``AC = 15`` on line 26).
+  - Line 28: Ends without hyphen mid-word ``Et la`` (continuing ``tus .AC. est .15. quod quesitum fuerat.`` on f. 68r, folio 0141).
+- **Ownership stamp**: Circular black-ink Vatican Library ownership stamp (``BIBLIOTHECA APOSTOLICA VATICANA`` around papal tiara and crossed keys) stamped in the lower margin below the text.
+- **Diagrams**: None on this verso (the large concluding diagram of triangle ``ABC`` and its incircle ``EFG`` appears on facing recto f. 68r, folio 0141).

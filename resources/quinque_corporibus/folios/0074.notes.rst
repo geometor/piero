@@ -1,0 +1,11 @@
+Folio 34v (Cod. Urb. lat. 632, scan 0074). Conclusion of Case XXX (volume of a regular dodecahedron of edge 4); introduction to the regular icosahedron (*De Corpore XX basium triangularium*); opening of Case XXXI (edge of an icosahedron inscribed in a sphere of diameter 12).
+
+- **Transcription status**: Blocked by automated recitation/copyright filter during transcription; marked ``"transcription_blocked": true`` in ``0074.json`` for manual entry.
+- **Illumination**: Three-line gold-and-white-vine illuminated initial ``Q`` on a blue and red ground opening the section *De Corpore XX basium triangularium* (``0074.g1.png``).
+- **Rubrics and initials**:
+  - Red section heading *De Corpore XX basium triangularium* at line 8.
+  - Red marginal numeral ``XXXI`` at line 14 with two-line red initial ``S`` (opening Case XXXI, finding the edge of an icosahedron inscribed in a sphere of diameter 12), followed by two-line red initial ``P`` at line 16 (invoking Euclid XIII.18).
+- **Scribal notes**:
+  - Line 2 writes ``fie`` (for ``fiet``); line 3–4 splits ``3964928000`` across the line break as ``3964`` / ``92000`` (omitting digits ``928`` vs line 7 where ``3964928000`` is written in full); line 7 writes ``6400`` (omitting a final zero for ``64000``, whereas ``0073.g1`` and ``0073`` line 25 correctly have ``64000``).
+  - Line 25 writes ``equare`` (for ``equat``).
+- **Diagram**: Red-ink geometric construction of Euclid XIII.18 at bottom left (``0074.g2.png``, Case XXXI): diameter :math:`AB = 12` bisected at :math:`D`, semicircle :math:`AEB`, perpendicular :math:`FA = AB = 12`, secant :math:`FD` meeting the semicircle at :math:`E`, and altitude :math:`EC` dropped to :math:`AB`, annotated with ``31``, vertex letters ``F, E, A, C, d, b``, and radical lengths (:math:`12`, :math:`\sqrt{1036\frac{4}{5}}`, :math:`\sqrt{7\frac{1}{5}}`, etc.).

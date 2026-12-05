@@ -1,0 +1,24 @@
+{
+  "folio": "0072",
+  "ms_folio": "f. 33v",
+  "section": "tractatus_2",
+  "role": "content",
+  "cases_started": ["XXX"],
+  "verified_vision": true,
+  "transcription_blocked": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0072.g1",
+      "file": "0072.g1.png",
+      "svg_file": "",
+      "bbox": [245, 1635, 515, 490],
+      "bbox_xyxy": [245, 1635, 760, 2125],
+      "type": "diagram",
+      "label": "Dodecahedron of Edge 4 — Surface Area for Volume (Case XXX)",
+      "caption": "Red-ink diagram of regular dodecahedron of edge 4 in a sphere at bottom left of f. 33v, annotated with edge 4 and surface area radix(57600 + radix 2654208000).",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "folio": "0112",
+  "ms_folio": "f. 53v",
+  "section": "tractatus_4",
+  "role": "content",
+  "cases_started": [
+    "IIII"
+  ],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0112.g1",
+      "file": "0112.g1.png",
+      "svg_file": "",
+      "bbox": [
+        350,
+        1635,
+        555,
+        495
+      ],
+      "bbox_xyxy": [
+        350,
+        1635,
+        905,
+        2130
+      ],
+      "type": "diagram",
+      "label": "Truncated Dodecahedron (32-Faced Archimedean Solid)",
+      "caption": "Piero della Francesca's autograph red-ink orthographic drawing of the truncated dodecahedron (12 decagons, 20 triangles) inscribed in a circle, f. 53v.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

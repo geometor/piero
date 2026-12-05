@@ -1,0 +1,13 @@
+Folio 30v (Cod. Urb. lat. 632, scan 0066). Completion of Case XX; introduction to the octahedron (*De Corpore ottobasium*); complete Cases XXI and XXII.
+
+- **Transcription status**: Blocked by automated recitation/copyright filter during transcription; marked ``"transcription_blocked": true`` in ``0066.json`` for manual entry.
+- **Illumination**: Four-line gold-and-white-vine illuminated initial ``O`` on a blue and red ground opening *De Corpore ottobasium* (``0066.g1.png``).
+- **Rubrics and initials**:
+  - Red section heading *De Corpore ottobasium.* at line 3.
+  - Red marginal numeral ``XXI`` at line 12 with two-line red initial ``C`` (diameter of sphere circumscribing an octahedron of edge 4 = :math:`\sqrt{32}`), followed by one-line red initial ``H`` at line 14.
+  - Red marginal numeral ``.XXII.`` at line 21 with two-line red initial ``E`` (edge of octahedron inscribed in a sphere of diameter 7 = :math:`\sqrt{24\frac{1}{2}}`), followed by two-line red initial ``C`` at line 23.
+- **Scribal notes**:
+  - Line 20 writes ``pro singulum latus``; line 28 cites ``.XV^am. .XIII^i. Euclidis``.
+- **Diagrams**: Two red-ink spheres enclosing regular octahedra in the lower margin:
+  - Left (``0066.g2.png``, Case XXI): octahedron ``AbcdEF`` in a sphere labeled ``21``, edges ``4``, and ``radix de 32 il diametro``.
+  - Right (``0066.g3.png``, Case XXII): octahedron ``AbcdEF`` in a sphere of diameter ``7``, labeled ``22`` and edge ``radix de 24 1/2``.

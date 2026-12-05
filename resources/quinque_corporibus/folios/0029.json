@@ -1,0 +1,23 @@
+{
+  "folio": "0029",
+  "ms_folio": "f. 12r",
+  "section": "tractatus_1",
+  "role": "content",
+  "cases_started": ["XXIIII"],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0029.g1",
+      "file": "0029.g1.png",
+      "svg_file": "",
+      "bbox": [310, 1635, 515, 480],
+      "bbox_xyxy": [310, 1635, 825, 2115],
+      "type": "diagram",
+      "label": "Fig. 24 (Tr. I, Casus XXIIII)",
+      "caption": "Square ABCD (side 6) divided by line EF (length Rx 40) cutting off one-third of the area, with auxiliary line LM intersecting EF at K.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

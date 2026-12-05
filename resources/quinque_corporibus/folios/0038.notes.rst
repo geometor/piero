@@ -1,0 +1,11 @@
+Editorial Notes — Folio 0038 (f. 16v)
+=====================================
+
+- **Manuscript foliation**: Verso of leaf 16 (unnumbered; ``16`` on recto ``0037``).
+- **Marginalia**: Rubricated Roman case numeral ``XXXV`` in the left margin beside the rubricated initial ``S`` (line 21).
+- **Scribal notes**:
+  - Line 5: ``estant`` (= ``exstant``), matching Piero's ``estat`` on ``f. 11v``.
+  - Line 25: MS reads ``.iiii.am`` (expanded to ``quartam``), referring to the fourth pentagon proposition (Case XXXI).
+  - Lines 12–19: Piero writes the unreduced fraction :math:`24\frac{14336}{20736}` in the text and reduces it to :math:`24\frac{56}{81}` in the accompanying diagram ``0038.g1``.
+- **Diagrams**:
+  - ``0038.g1``: Red-ink regular pentagon ``A, E, b, c, d`` inscribed in a circle (labeled ``34``), with side ``AE`` labeled ``Rx R 11 1/9 m Rx 24 56/81`` and chord ``Eb`` inscribed in Italian: ``Rx de la soma che fa Rx 24 56/81 posta su 11 1/9`` (Case XXXIIII).

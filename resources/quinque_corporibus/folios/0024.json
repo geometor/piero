@@ -1,0 +1,36 @@
+{
+  "folio": "0024",
+  "ms_folio": "f. 9v",
+  "section": "tractatus_1",
+  "role": "content",
+  "cases_started": [],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0024.g1",
+      "file": "0024.g1.png",
+      "svg_file": "",
+      "bbox": [371, 1605, 505, 534],
+      "bbox_xyxy": [371, 1605, 876, 2139],
+      "type": "diagram",
+      "label": "Square A-b-c-d (side 8, area 64)",
+      "caption": "Red-ink square A b c d with sides labeled 8 and interior area 64 in the lower-left margin of f. 9v.",
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0024.g2",
+      "file": "0024.g2.png",
+      "svg_file": "",
+      "bbox": [815, 1605, 524, 500],
+      "bbox_xyxy": [815, 1605, 1339, 2105],
+      "type": "diagram",
+      "label": "Square A-b-c-d (side 10, area 100)",
+      "caption": "Red-ink square A b c d with sides labeled 10 and interior area 100 in the lower-right margin of f. 9v.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

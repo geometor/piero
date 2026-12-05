@@ -1,0 +1,23 @@
+{
+  "folio": "0100",
+  "ms_folio": "f. 47v",
+  "section": "tractatus_3",
+  "role": "content",
+  "cases_started": ["XXVII"],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0100.g1",
+      "file": "0100.g1.png",
+      "svg_file": "",
+      "bbox": [645, 1615, 520, 485],
+      "bbox_xyxy": [645, 1615, 1165, 2100],
+      "type": "diagram",
+      "label": "Case XXVI — Spherical Cap of Surface Area 100",
+      "caption": "Red-ink circle diagram for Case XXVI showing sphere Abcd with cap height 2 3/11 and label 26.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

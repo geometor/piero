@@ -1,0 +1,33 @@
+{
+  "folio": "0103",
+  "ms_folio": "f. 49r",
+  "section": "tractatus_3",
+  "role": "content",
+  "cases_started": [],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0103.g1",
+      "file": "0103.g1.png",
+      "svg_file": "",
+      "bbox": [
+        470,
+        1235,
+        655,
+        665
+      ],
+      "bbox_xyxy": [
+        470,
+        1235,
+        1125,
+        1900
+      ],
+      "type": "diagram",
+      "label": "Case XXVIIII — Volume of Spherical Segment (Diameter 14, Heights 3 and 6)",
+      "caption": "Red-ink circle diagram for Case XXVIIII showing sphere Abcdfg with vertical axis Ad = 14, center k, parallel chords bc and fg at heights 3 and 6, and interior label 'quadratura . 396', f. 49r.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

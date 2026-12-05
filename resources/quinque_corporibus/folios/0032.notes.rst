@@ -1,0 +1,15 @@
+Editorial Notes — Folio 0032 (f. 13v)
+=====================================
+
+- **Manuscript foliation**: Verso of leaf 13 (unnumbered; ``13`` on recto ``0031``).
+- **Marginalia**:
+  - Rubricated Roman case numeral ``XXVII`` in the left margin beside the rubricated initial ``L`` (line 1).
+  - Rubricated Roman case numeral ``XXVIII`` in the left margin beside the rubricated initial ``S`` (line 24).
+- **Rubrics & initials**:
+  - Inline rubric ``De Pentagono.`` at the end of line 14, introducing the section on the regular pentagon, followed by an illuminated blue-and-gold initial ``P`` (lines 15–16).
+  - Rubricated initials ``L`` (line 1), ``Q`` (line 5), ``C`` (line 21), ``S`` (line 24), and ``H`` (line 26).
+- **Scribal notes**:
+  - Line 28 ends mid-word ``dia-`` (continuing ``metri`` on ``f. 14r``, folio ``0033``).
+- **Diagrams**: Two side-by-side red-ink diagrams in the lower margin:
+  - ``0032.g1``: Square ``ABCD`` labeled ``27`` (sides ``6``, ``EB = 5``, dividing line ``EF = 6``, ``BF = Rx 11``) illustrating Case XXVII.
+  - ``0032.g2``: Regular pentagon inscribed in a circle labeled ``28`` with all five sides labeled ``4``, a vertical diameter, and an Italian note inside the figure reading ``Rx suma q̃ traes Rx 204 4/5 posta sopra 32`` (expressing the circumscribed circle diameter :math:`\sqrt{32 + \sqrt{204\frac{4}{5}}}`) illustrating Case XXVIII.

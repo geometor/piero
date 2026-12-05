@@ -1,0 +1,13 @@
+Scias quod ad huc reperta non est scientia uere declarata de circumferentia ipsius circuli. Sed secundum quod proxime accesserunt ii qui in geometria excelluerunt, de eo uerba faciemus. Ipsi enim ponunt circumferentiam esse minus tribus diametris et unius parte settima, et plus tribus et ottaua unius. Itaque si capiantur diametri :math:`3\frac{1}{7}`, erunt ulne 22, que erit circumferentia.
+
+**XLV.** Si diameter circuli est 7, quanta eius erit superficies?
+
+Cuiusque circuli superficies est :math:`\frac{11}{14}` de ui diametri sui. Ideo multiplices in se 7, euenient 49, qui per 11 multiplicatus reddit 539, quem numerum per 14 si diuides, :math:`38\frac{1}{2}` pro rata habebis, ac tanta est circuli superficies. Alia uia fieri potest. Cape mediam diametri partem, que est :math:`3\frac{1}{2}`, et circumferentie quoque partem mediam, que est 11, ac multiplica :math:`3\frac{1}{2}` undecies, fient :math:`38\frac{1}{2}` ut supra. Aliis etiam rationibus inueniri potest.
+
+**XLVI.** Circuli cuius superficies est :math:`38\frac{1}{2}`, diametrum reperiri.
+
+Si cuiuscunque circuli superficies est :math:`\frac{11}{14}` de ui diametri, uis igitur diametri est :math:`\frac{3}{14}` plus circuli superficie. Itaque multiplica :math:`38\frac{1}{2}` per 14, fient 539, partire per 11, euenient 49, et radix 49, que est 7, est diameter circuli cuius superficies :math:`38\frac{1}{2}`.
+
+**XLVII.** Si diametro circuli qui est 10 dematur 2 per lineam in circumferentia terminum habentem, et linee diuidentis quantitas reperienda est.
+
+Habes per XXX III Euclidis quod linearum que in circulo se intersecant, id quod fit ex una parte linee in alia parte sua illud equat quod fit ex una parte alterius linee in alia sua parte. Igitur si multiplicetur pars una diametri que est 2 in aliam partem que est 8, fiet 16. Et

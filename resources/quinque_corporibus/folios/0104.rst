@@ -1,0 +1,7 @@
+.. rubric:: De Corporibus irregularibus.
+
+Cum de corporibus regularibus que in sperico corpore locari possunt, et de eorum lateribus, superficiebus et quadraturis et de his que in aliis corporibus locantur dixerimus. Convenire videtur, ut de aliquibus corporibus irregularibus que in corpore sperico locata cum omnibus eorum angulis superficiem spere concavam attingunt dicamus, et de quibusdam aliis corporibus, et de superficiebus triangularibus et eorum dimensiones demonstremus.
+
+Quoddam est corpus 72 basium, 24 ipsarum triangularium et 48 quatuor laterum, non habens angulos nec latera equalia, quia ipsius maius latus unum, duo latera cuiuslibet basis est duorum brachiorum. Et queritur diameter spere et superficiei ipsum corpus continentis.
+
+Hoc corpus docet conficere Campanus in XIIII parte XII Euclidis, qui per lineas tantum suorum laterum quantitatem demonstrat. Nec que sit eius superficies ostendit de qua queritur. Ut igitur propositi corporis superficiem et spere ipsum corpus continentis assem intelligamus. Faciamus circulum ABC, et centrum eius sit G, et suus dyameter AD sit 8, dividas eius circumferentiam in XII partes equales AEFBHIDKLCMN. Dico quod quelibet erit radix eius quod restat de 32 detracta radice 768, eiusdem dimensionis est latus circuli cuius dyameter est 8, quem vis esse 2. Ideo dicas si radix eius quod remanet de 32 detracta radice 768 habet vim dyametri 64, reducas 2 ad radicem conficiet 4, multiplica quater 64 fit 256. Invenias dimensorem de 32 detracta

@@ -1,0 +1,9 @@
+Folio 0103 (f. 49r) — Editorial & Paleographic Notes
+====================================================
+
+- **Manuscript**: Biblioteca Apostolica Vaticana, Cod. Urb. lat. 632, f. 49r (scan ``0103``, 1600 x 2358 px; modern ink foliation ``49`` in top-right margin).
+- **Section**: Final folio of Tractatus Tertius — completes Case **XXVIIII** (volume of the spherical segment between parallel planes at heights 3 and 6 on axis 14 = ``396`` cubic ulnas). Tractatus Quartus opens on the verso (``f. 49v``, scan ``0104``).
+- **Textual & Mathematical Notes**:
+  - Lines 8–9: ``quadrata por- / tione`` (with a scribal correction stroke over ``ra``) for ``quadratura portionis``.
+  - Exact Archimedean spherical-segment volume with :math:`\pi = \frac{22}{7}`: cap ``AFG`` (:math:`616 - 50\frac{2}{7} = 565\frac{5}{7}`) minus cap ``BAC`` (:math:`308 - 138\frac{2}{7} = 169\frac{5}{7}`) yields the exact integer :math:`396`.
+- **Diagram**: Red-ink circle diagram for Case XXVIIII below the text block (``0103.g1.png``), showing sphere ``A b c d f g`` with vertical axis ``A d = 14``, center ``k``, parallel chords ``b c`` (at ``e``, ``Ae = 3``) and ``f g`` (at ``h``, ``eh = 3``), and interior label ``quadratura . 396``.

@@ -1,0 +1,23 @@
+{
+  "folio": "0037",
+  "ms_folio": "f. 16r",
+  "section": "tractatus_1",
+  "role": "content",
+  "cases_started": ["XXXIII", "XXXIIII"],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0037.g1",
+      "file": "0037.g1.png",
+      "svg_file": "",
+      "bbox": [600, 1625, 500, 485],
+      "bbox_xyxy": [600, 1625, 1100, 2110],
+      "type": "diagram",
+      "label": "Fig. 33 (Tr. I, Casus XXXIII)",
+      "caption": "Regular pentagon AbcdE inscribed in a circle (labeled 33) with side AE = Rx(50 - Rx 500) and chord Eb = Rx(50 + Rx 500).",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

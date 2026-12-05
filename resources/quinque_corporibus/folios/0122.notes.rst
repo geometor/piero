@@ -1,0 +1,10 @@
+Folio 0122 (f. 58v) — Editorial & Paleographic Notes
+====================================================
+
+- **Manuscript**: Biblioteca Apostolica Vaticana, Cod. Urb. lat. 632, f. 58v (scan ``0122``, 1600 x 2375 px).
+- **Section**: Continuation of Tractatus Quartus, Case **IX** (external altitudes ``LS``, ``MT`` and medians ``NO``, ``LQ``, ``MP`` of the reference 4–6–8 triangle ``LMN`` concurring at its center of gravity ``x``, and similarity scaling to the unit-diameter circumcircle).
+- **Textual & Orthographic Notes**:
+  - ``centrum vite`` (l. 10): verbatim scribal slip/abbreviation for ``centrum gravitatis`` (cf. ll. 7–8 ``centrum gravitatis``).
+  - ``quo cadet cadet cathetus`` (l. 16): verbatim scribal dittography of ``cadet``.
+  - All altitude and median squares are exact (:math:`LS^2 = 15`, :math:`MT^2 = 33\frac{3}{4}`, :math:`NO^2 = 10`, :math:`LQ^2 = 31`, :math:`MP^2 = 46`).
+- **Graphics**: None (text-only folio; the reference diagram ``LMN`` appears on f. 58r and the scaled diagram ``ABC`` on f. 59r).

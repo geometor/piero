@@ -1,0 +1,10 @@
+Front Pastedown (*Risguardia Anteriore*)
+========================================
+
+- **Manuscript**: Biblioteca Apostolica Vaticana, Cod. Urb. lat. 632
+- **Scan**: ``0002`` (``risguardia.anteriore``, 1600 x 2342 px)
+- **Provenance & Shelfmarks**:
+  - Upper-left corner: printed Vatican Library bookplate reading ``BIBLIOT. AP. VATICANA. / Urb. lat. 632`` (with ``632`` stamped/written in ink inside the ruled frame).
+  - Immediately below and to the right of the bookplate: handwritten dark-ink shelfmark ``632.``.
+  - Faint show-through of an earlier ruled or inscribed backing sheet is visible beneath the aged paper pastedown along the center, with brown adhesive staining along the left and bottom turn-ins of the red leather binding.
+- **Editorial Status**: Front pastedown with library shelfmarks only; no treatise text (``skip: true``).

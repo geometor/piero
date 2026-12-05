@@ -1,0 +1,37 @@
+{
+  "folio": "0051",
+  "ms_folio": "f. 23r",
+  "section": "tractatus_1",
+  "role": "content",
+  "cases_started": ["LV", "LVI"],
+  "ms_marginal_numerals": ["LV", "LVI", "LVII"],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0051.g1",
+      "file": "0051.g1.png",
+      "svg_file": "",
+      "bbox": [280, 1625, 615, 440],
+      "bbox_xyxy": [280, 1625, 895, 2065],
+      "type": "diagram",
+      "label": "Fig. 54 (Tr. I, Casus LIIII)",
+      "caption": "Faint red-ink circle (labeled 54) with chord A-b cutting off 1/5 of the circumference, annotated A 22 22/25 m Rx de la soma che fa Rx 8201 1/4 posta sopra 202 1/2 b.",
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0051.g2",
+      "file": "0051.g2.png",
+      "svg_file": "",
+      "bbox": [750, 1635, 460, 445],
+      "bbox_xyxy": [750, 1635, 1210, 2080],
+      "type": "diagram",
+      "label": "Fig. 55 (Tr. I, Casus LV / MS marg. LVI)",
+      "caption": "Red-ink circle (labeled 55) with horizontal chord A-b cutting off 1/4 of the circumference and segment area labeled 3 1/2.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

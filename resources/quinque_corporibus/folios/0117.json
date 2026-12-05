@@ -1,0 +1,33 @@
+{
+  "folio": "0117",
+  "ms_folio": "f. 56r",
+  "section": "tractatus_4",
+  "role": "content",
+  "cases_started": [],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0117.g1",
+      "file": "0117.g1.png",
+      "svg_file": "",
+      "bbox": [
+        415,
+        1628,
+        560,
+        487
+      ],
+      "bbox_xyxy": [
+        415,
+        1628,
+        975,
+        2115
+      ],
+      "type": "diagram",
+      "label": "Truncated Tetrahedron in Parent Tetrahedron ABCD",
+      "caption": "Red-ink perspective construction of the 8-faced truncated tetrahedron inside tetrahedron ABCD, annotated along edge ab with R 26 2/11, f. 56r.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

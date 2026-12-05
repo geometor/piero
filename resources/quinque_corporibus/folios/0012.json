@@ -1,0 +1,37 @@
+{
+  "folio": "0012",
+  "ms_folio": "f. 3v",
+  "section": "tractatus_1",
+  "role": "content",
+  "cases_started": [],
+  "verified_vision": true,
+  "transcription_blocked": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0012.g1",
+      "file": "0012.g1.png",
+      "svg_file": "",
+      "bbox": [255, 1605, 565, 480],
+      "bbox_xyxy": [255, 1605, 820, 2085],
+      "type": "diagram",
+      "label": "Equilateral Triangle A-b-c (side 4) with Cathetus A-d",
+      "caption": "Red-ink diagram of equilateral triangle A b c of side 4 with perpendicular cathetus A d in the lower-left margin of f. 3v.",
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0012.g2",
+      "file": "0012.g2.png",
+      "svg_file": "",
+      "bbox": [815, 1620, 515, 475],
+      "bbox_xyxy": [815, 1620, 1330, 2095],
+      "type": "diagram",
+      "label": "Triangle A-b-c (base 14, cathetus 12, sides sqrt(208) and sqrt(180))",
+      "caption": "Red-ink diagram of triangle A b c with base 14, perpendicular cathetus A d = 12, and lateral sides labeled Rx 208 and Rx 180 in the lower-right margin of f. 3v.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+Folio 24r (Cod. Urb. lat. 632, scan 0053). Opening folio of Tractatus Secundus.
+
+- **Foliation**: Modern/later ink numeral ``24`` in the upper right margin; faint remnant ink numeral ``22`` (or trimmed quire mark) at the bottom right corner.
+- **Illumination**: Four-line gold-and-white-vine (``bianchi girari``) illuminated initial ``C`` on a blue, red, and green ground opening *Corpora tres habent dimensiones* (``0053.g1.png``).
+- **Rubrics**: Top heading in red ink: *De quinque corporibus regularibus in spera tractandis.* Mid-page section rubric tucked into the right margin of lines 15–16 with a red curved bracket: *De Lineis intersecantibus corpora.* Enlarged two-line red initial ``L`` opens *Linea plana*.
+- **Scribal notes**:
+  - Line 5: manuscript writes ``nucupantur`` (omitted nasal macron under the illuminated initial border), expanded here to ``nuncupantur``.
+  - Line 10: final ``e`` of ``quadrature`` shows a minor pen correction.
+  - Line 19: manuscript reads ``pro natura corpori illius`` (dative/ablative slip for ``corporis``) and ``Et dividit speram`` (elliptical for ``Et [cum] dividit speram``); both preserved verbatim.
+  - Line 28: manuscript writes ``Duc lineam D.F.`` (scribal slip for ``B.F.``), immediately followed by ``Dico quod vis BF``; the diagram draws the diameter ``bFh``.
+- **Diagram**: Red-ink circle ``Abcd`` in the lower margin (``0053.g2.png``) showing vertical axis ``A–e–F–i–d``, horizontal chords ``bc`` and ``gh``, side chords ``bg`` and ``ch``, and diagonal/diameter ``bFh`` through center ``F``.

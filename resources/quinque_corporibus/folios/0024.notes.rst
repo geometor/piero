@@ -1,0 +1,18 @@
+Folio 9v — Square Diagonal & Algebraic Quadratic Problems (Tractatus Primus)
+============================================================================
+
+- **Manuscript**: Biblioteca Apostolica Vaticana, Cod. Urb. lat. 632, ``f. 9v`` (scan ``0024``, 1600 x 2375 px)
+- **Rubrication & Structure**:
+  - Lines 1–8 finish the square-diagonal demonstration from ``f. 9r`` (``0023``): side 6 gives diagonal :math:`\sqrt{72}`, and converse diagonal 8 gives side :math:`\sqrt{32}`.
+  - Line 9: two-line red initial ``E`` introduces the algebraic problem of a square whose area is twice its perimeter (:math:`x^2 = 8x`).
+  - Line 11: two-line red initial ``H`` opens the *Algebra* solution (:math:`x = 8`, area 64, perimeter 32).
+  - Line 21: two-line red initial ``Q`` introduces the quadratic problem :math:`x^2 = 4x + 60`.
+  - Line 23: two-line red initial ``V`` states the standard completing-the-square rule (*Quando census equat res et numerum...*), continuing onto ``f. 10r`` (``0025``).
+- **Diagrams**:
+  - Lower margin contains two side-by-side red-ink squares:
+
+    1. ``0024.g1.png`` (left): Square ``A b c d`` of side ``8`` with interior area ``64``.
+    2. ``0024.g2.png`` (right): Square ``A b c d`` of side ``10`` with interior area ``100``.
+- **Scribal Notes**:
+  - Line 7: manuscript writes ``erut`` (for ``erit``).
+  - Algebraic notation: Piero places horizontal overbars above ``4`` and ``8`` (denoting *res*) and a small square mark ``□`` above ``1`` on line 16 (denoting *census*).

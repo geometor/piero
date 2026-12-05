@@ -1,0 +1,9 @@
+Folio 35r (Cod. Urb. lat. 632, scan 0075). Conclusion of Case XXXI (edge of an icosahedron inscribed in a sphere of diameter 12 = :math:`\sqrt{72 - \sqrt{1036\frac{4}{5}}}`); opening of Case XXXII (diameter of the sphere circumscribing an icosahedron of edge 4).
+
+- **Foliation**: Ink numeral ``35`` in the upper right margin.
+- **Rubrics and initials**:
+  - Red marginal numeral ``XXXII`` at line 19 with two-line red initial ``D`` (*Dato corpore 20 basium*), followed by two-line red initial ``F`` (*Fiat linea AB*) at line 22.
+- **Scribal notes**:
+  - Line 19 writes ``triangularum`` (omitting ``i`` for ``triangularium``), preserved verbatim.
+  - Line 27 writes ``lineas EB`` (plural for singular ``lineam EB``), preserved verbatim.
+- **Diagram**: Red-ink sphere enclosing a regular icosahedron in projection at bottom right (``0075.g1.png``, Case XXXI), annotated with ``31`` inside the upper triangle and slanted edge/diameter inscription along the upper-right rim: ``Rx de rimane de 72 tracto Rx 1036 4/5`` and ``12``.

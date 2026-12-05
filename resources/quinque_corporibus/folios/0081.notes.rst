@@ -1,0 +1,5 @@
+- **Manuscript folio**: ``f. 38r`` (modern ink foliation ``38`` in top-right margin).
+- **Rubrication & illumination**: Three-line red rubric opening *Tractatus Tertius*; illuminated gold-leaf initial ``N`` on blue, green, and crimson white-vine (*bianchi girari*) rectangular ground spanning four lines (``N[VNC]`` -> ``Nunc``), cropped as ``0081.g1.png``.
+- **Marginalia**: Red Roman case numeral ``· I ·`` in left margin beside rubricated red initial ``C`` (*Corporis ottobasium...*); rubricated red initial ``A`` (*Age sic.*) begins the solution.
+- **Orthography**: Piero writes ``axis`` in the rubric and ``assis`` / ``assem`` in the prose; ``hēntiuz`` / ``assez`` exhibit Piero's characteristic cursive tailed final ``-m``.
+- **Diagrams**: Two red-ink geometric diagrams in the lower margin for Case I (octahedron inscribed in regular tetrahedron ``ABCD``): left elevation (``0081.g2.png``, labeled ``a, b, c, d, F, G, h, i, k, l, m, n, o``) and right orthographic plan with faint circumscribing circle (``0081.g3.png``, labeled ``A, b, c, d, F, g, h, i, K, L, n, p``).

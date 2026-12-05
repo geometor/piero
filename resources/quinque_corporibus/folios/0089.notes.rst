@@ -1,0 +1,8 @@
+- **Manuscript folio**: ``f. 42r`` (modern ink foliation ``42`` in top-right margin; small number ``41`` in bottom-right corner).
+- **Marginalia & corrections**:
+  - At line 8, Piero struck through ``penthagonicarum`` and inserted a caret with the right-margin replacement ``triangularium descripti in 12 basium corpore penthagonicarum`` (incorporated into the normalized text above).
+  - Line 2 opening ``Eius`` is written ``Euis`` by scribal metathesis (normalized to ``Eius``).
+  - Red marginal Roman numeral ``· VIIII ·`` opens Case VIIII (octahedron inscribed in dodecahedron of edge 4); rubricated initials ``P`` (Case VIII solution), ``C`` (Case VIIII enunciation), and ``H`` (Case VIIII solution).
+- **Diagrams**: Two red-ink geometric diagrams in the lower margin:
+  - Left (``0089.g1.png``): Dodecahedron with inscribed tetrahedron (Case VIII), labeled ``4``, ``8``, and Italian note ``Rx de la soma che fa Rx 1280 posta sopra 48``.
+  - Right (``0089.g2.png``): Dodecahedron with inscribed octahedron (Case VIIII), labeled ``4`` and Italian note ``Rx de la soma che fa Rx 720 posta sopra 28``.

@@ -1,0 +1,8 @@
+- **Manuscript folio**: ``f. 43v``.
+- **Marginalia & scribal notes**:
+  - Red Roman numeral ``· XII ·`` in left margin opens Case XII (tetrahedron inscribed in icosahedron); rubricated initials ``D`` and ``P``.
+  - Line 4 shows an in-line correction in ``1036 4/5`` (numerator overwritten from ``2`` to ``4``); line 5 spells ``sirculi`` for *circuli*; line 25 has scribal dittography ``quod latus quod latus``.
+  - The partial red numeral ``· XI`` visible beyond the right gutter belongs to facing ``f. 44r`` (Case XIII, folio ``0093``).
+- **Diagrams**: Two red-ink circular projections in the lower margin:
+  - Left (``0092.g1.png``): Icosahedron containing an inscribed cube (Case XI, labeled ``11`` at center), annotated in Italian with ``Rx del remanente 72 tracto ne Rx 1036 4/5`` and ``Rx de la soma che fa Rx 204 4/5 posta sopra 16``.
+  - Right (``0092.g2.png``): Icosahedron containing an inscribed tetrahedron (Case XII, labeled ``12`` at center), annotated with ``Rx del remanente 72 tracto ne Rx 1036 4/5`` and ``Rx de la soma che fa Rx 819 1/5 posta sopra 32`` (plus an abandoned false start ``Rx de la soma`` above left).

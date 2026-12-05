@@ -1,0 +1,13 @@
+Editorial Notes — Folio 0037 (f. 16r)
+=====================================
+
+- **Manuscript foliation**: ``16`` in dark ink at the upper right margin; a small ``15`` also appears in the lower right corner.
+- **Marginalia**:
+  - Rubricated Roman case numeral ``XXXIII`` in the left margin beside the rubricated initial ``E`` (line 1).
+  - Rubricated Roman case numeral ``XXXIIII`` in the left margin beside the rubricated initial ``P`` (line 25).
+- **Scribal notes**:
+  - Line 20: MS writes ``penthagnici`` (normalized to ``penthagonici``) and omits ``radice`` before ``ipsius 500`` (``addita ipsius 500``).
+  - Line 23: MS writes ``adita`` (single ``d``).
+  - Line 24: ``Vn`` with macron expanded to ``Unde``.
+- **Diagrams**:
+  - ``0037.g1``: Red-ink regular pentagon ``A, b, c, d, E`` inscribed in a circle (labeled ``33``), with side ``AE`` labeled ``Rx 50 m Rx 500`` and horizontal chord ``Eb`` inscribed in Italian: ``Rx de la soma che fa Rx 500 posta su .50`` (Case XXXIII).

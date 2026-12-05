@@ -1,0 +1,14 @@
+Folio 0116 (f. 55v) — Editorial & Paleographic Notes
+====================================================
+
+- **Manuscript**: Biblioteca Apostolica Vaticana, Cod. Urb. lat. 632, f. 55v (scan ``0116``, 1600 x 2375 px).
+- **Section**: Conclusion of Tractatus Quartus, Case **V** (volume of the 14-faced truncated cube in a sphere of diameter 10), followed by the opening of Case **VI** (8-faced **truncated tetrahedron**: 4 equilateral triangles and 4 regular hexagons inscribed in a sphere of diameter 12).
+- **Rubrics & Initials**:
+  - Red marginal numeral ``.VI.`` at l. 26 beside two-line red initial ``Q`` (``Quedam``).
+- **Arithmetic & Scribal Notes**:
+  - In the octagonal pyramid volumes (ll. 3–6, 20–22), Piero computed :math:`81 \times 83521` as ``6764201`` (exact ``6765201``) and multiplied by 289 to get the denominator ``1954854089`` (exact :math:`81 \times 17^6 = 1955143089`).
+  - In the triangular pyramid volumes (ll. 13–15), every digit matches exact arithmetic over ``751689``, ``24137569``, and ``1955143089``.
+  - Line 9: ``33633`` omits :math:`\frac{63}{289}` and ``1081566362`` has ``5`` for ``3`` (cf. f. 55r).
+  - Lines 23–25 (recapitulation): ``22598336/217238121`` (vs. :math:`9 \times 2497604 = 22478436`), ``867727846/1954854089``, and ``1247221755/1955145089`` differ slightly in their fractional parts from ll. 14–15 and are transcribed verbatim.
+  - Line 28: ``4or`` (numeral ``4`` with superscript ``or``) expanded to ``quatuor``.
+- **Graphics**: None (text-only folio; the truncated tetrahedron diagram appears on f. 56r, ``0117.g1.png``).

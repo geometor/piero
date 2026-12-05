@@ -1,0 +1,13 @@
+Editorial Notes — Folio 0042 (f. 18v)
+=====================================
+
+- **Manuscript foliation**: Verso of leaf 18 (unnumbered; ``18`` on recto ``0041``).
+- **Marginalia**: Rubricated Roman case numeral ``XXXIX`` in the left margin beside the rubricated initial ``S`` (line 14).
+- **Scribal notes**:
+  - Lines 2–3: Dittography ``superficies duorum triangulorum / que est`` repeated across the line break.
+  - Line 4: MS writes ``C`` for the center ``G``; line 7 writes ``ABD`` (for ``ABC``) and ``EDC`` (for ``ECD``).
+  - Lines 21–27: Piero uses single miniature square superscripts for *census* (:math:`x^2`) and double miniature square superscripts (above :math:`\frac{3}{16}` in line 26 and above ``3`` in line 27) for *census census* (:math:`x^4`).
+  - Lines 27–28: MS writes ``3 census censuum equantes 40000`` (omitting the factor 9 on the left-hand side of :math:`27 x^4 = 40000`), then immediately divides by ``27`` correctly to obtain :math:`1481\frac{13}{27}`.
+- **Diagrams**: Two side-by-side red-ink regular hexagons in the lower margin:
+  - ``0042.g1``: Hexagon inscribed in a circle with inscribed hexagram of two equilateral triangles and diameter (unlabeled).
+  - ``0042.g2``: Hexagon ``A, b, c, d, e, [f]`` divided into six equilateral triangles (labeled ``39``), with interior label ``superficie 100`` and upper-left side labeled ``Rx Rx 1481 13/27`` (Case XXXIX).
