@@ -19,7 +19,7 @@ Works in This Archive
 
 .. card:: quinque_corporibus/index
    :layout: hero
-   :highlights: Latin Title Page <quinque_corporibus/title-la>
+   :highlights: Preface <quinque_corporibus/epistola/index>, First Treatise <quinque_corporibus/tractatus_1/index>, Third Treatise <quinque_corporibus/tractatus_3/index>, Fourth Treatise <quinque_corporibus/tractatus_4/index>, Latin Title Page <quinque_corporibus/title-la>
 
 Key Features
 ------------

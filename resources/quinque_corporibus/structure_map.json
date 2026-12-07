@@ -1,12 +1,19 @@
 {
   "edition": "quinque_corporibus",
-  "title": "Libellus de Quinque Corporibus Regularibus",
-  "author": "Piero della Francesca (c. 1415 – 1492)",
+  "book_docsrc": "quinque_corporibus",
+  "title": "On the Five Regular Bodies",
+  "title_la": "Libellus de Quinque Corporibus Regularibus",
+  "author": "Piero della Francesca",
+  "year": 1482,
+  "year_label": "c. 1482–1492",
+  "language": "la",
   "composition_date": "c. 1482–1492 (Urbino / Borgo Sansepolcro)",
+  "witness": "Biblioteca Apostolica Vaticana: Cod. Urb. lat. 632 (IIIF)",
+  "total_scans": 154,
   "tracks": [
-    "en",
+    "index",
     "la",
-    "it_1509",
+    "summary",
     "notes"
   ],
   "primary_witnesses": {
@@ -36,8 +43,8 @@
   "sections": [
     {
       "id": "epistola",
-      "title_la": "Epistola Dedicatoria ad Guidobaldum Feretranum",
-      "title_en": "Dedicatory Epistle to Guidobaldo da Montefeltro, Duke of Urbino",
+      "title_la": "Prohemium",
+      "title_en": "Preface",
       "urb_lat_632_folios": "f. 1r – 1v",
       "mancini_pages": "488–489",
       "pacioli_1509_scans": "0085",
@@ -51,8 +58,8 @@
     },
     {
       "id": "tractatus_1",
-      "title_la": "Tractatus Primus — De figuris planis",
-      "title_en": "First Treatise — On Plane Figures and Pentagonal Chords",
+      "title_la": "Tractatus Primus",
+      "title_en": "First Treatise",
       "urb_lat_632_folios": "f. 2r – 23v",
       "mancini_pages": "490–516",
       "pacioli_1509_scans": "0085 – 0100",
@@ -108,8 +115,8 @@
     },
     {
       "id": "tractatus_2",
-      "title_la": "Tractatus Secundus — De quinque corporibus regularibus in sphaera",
-      "title_en": "Second Treatise — The Five Regular Bodies Inscribed in a Sphere",
+      "title_la": "Tractatus Secundus",
+      "title_en": "Second Treatise",
       "urb_lat_632_folios": "f. 24r – 37v",
       "mancini_pages": "517–537",
       "pacioli_1509_scans": "0101 – 0111",
@@ -149,13 +156,13 @@
     },
     {
       "id": "tractatus_3",
-      "title_la": "Tractatus Tertius — De mutua inscriptione corporum regularium",
-      "title_en": "Third Treatise — Mutual Inscriptions of the Five Regular Solids",
+      "title_la": "Tractatus Tertius",
+      "title_en": "Third Treatise",
       "urb_lat_632_folios": "f. 38r – 49r",
       "mancini_pages": "538–557",
       "pacioli_1509_scans": "0111 – 0121",
       "cases_count": 29,
-      "summary": "Pairwise inscriptions among the Platonic solids, highlighted by Casus 4: Piero's original inscription of a Regular Icosahedron of edge sqrt(180) - 6 = 6/phi inside a Cube of edge 12.",
+      "summary": "Pairwise inscriptions among the Platonic solids, highlighted by Casus 4: Piero's original inscription of a Regular Icosahedron of edge sqrt(180) - 6 = 12/phi inside a Cube of edge 12.",
       "scan_range": "0081–0103",
       "folios": [
         "0081",
@@ -185,8 +192,8 @@
     },
     {
       "id": "tractatus_4",
-      "title_la": "Tractatus Quartus — De corporibus irregularibus et sphaericis",
-      "title_en": "Fourth Treatise — Irregular, Truncated Archimedean & Vaulted Bodies",
+      "title_la": "Tractatus Quartus",
+      "title_en": "Fourth Treatise",
       "urb_lat_632_folios": "f. 49v – 68r",
       "mancini_pages": "558–580",
       "pacioli_1509_scans": "0121 – 0136",
@@ -235,44 +242,575 @@
       ]
     }
   ],
-  "witness": "Biblioteca Apostolica Vaticana: Cod. Urb. lat. 632 (IIIF)",
-  "total_scans": 154,
+  "collections": [
+    {
+      "path": "",
+      "title": "On the Five Regular Bodies",
+      "anchors": [
+        "quinque_corporibus-index"
+      ],
+      "meta": {
+        "navigation": "header",
+        "order": 1,
+        "type": "book",
+        "layout": "book",
+        "title": "On the Five Regular Bodies",
+        "nav_title": "Five Regular Bodies",
+        "breadcrumb_title": "Five Regular Bodies",
+        "book_title": "On the Five Regular Bodies",
+        "book_subtitle": "Libellus de Quinque Corporibus Regularibus — Cod. Urb. lat. 632 (c. 1482–1492)",
+        "author": "Piero della Francesca",
+        "year": 1482,
+        "year_label": "c. 1482–1492",
+        "languages": "English, Latin",
+        "folio": "0001",
+        "folios": "0001",
+        "tracks": "English: index | Latin: title-la | Summary: summary",
+        "kicker": "Urbino · c. 1482–1492 · Cod. Urb. lat. 632 · 4 Treatises · 154 Folios · 179 Plates",
+        "excerpt": "Piero della Francesca’s foundational Renaissance treatise uniting classical Euclidean stereometry with abacus radical algebra, mutual Platonic inscriptions, and Archimedean solids.",
+        "description": "Dedicated to Guidobaldo da Montefeltro, Duke of Urbino, uniting plane polygon chords, the five regular bodies inscribed in a sphere, mutual polyhedral inscriptions, five truncated Archimedean solids, and the bicylinder cross-vault.",
+        "card_image": "quinque_corporibus/tractatus_1/pars_01/0009.g1.png"
+      },
+      "rubric": "*Libellus de Quinque Corporibus Regularibus* — Piero della Francesca (c. 1482–1492)",
+      "title_page_lines": [
+        "**Author & Autograph Illustrator:** Piero della Francesca (*Petrus Pictor Burgensis*, c. 1415–1492)",
+        "**Presentation Manuscript:** Biblioteca Apostolica Vaticana, ``Cod. Urb. lat. 632`` *(ff. 1r–68v, 154 archival scans, 179 full-color plates)*",
+        "**Critical Latin Edition:** Girolamo Mancini, *Memorie della R. Accademia dei Lincei*, Ser. V, Vol. XIV (1915), pp. 488–580",
+        "**1509 Vernacular Witness:** Fra Luca Pacioli, *De Divina Proportione*, Part III *(Venice: Paganino Paganini, 1509)*",
+        "**Digital Scriptorium Edition:** Synchronized English Translation · Vatican Latin Witness · Analytical Summaries · Codicological Notes"
+      ],
+      "intro": [
+        "Composed at Borgo Sansepolcro in the final decade of Piero della Francesca’s life and dedicated to Guidobaldo da Montefeltro, Duke of Urbino, the *Libellus de quinque corporibus regularibus* is the landmark Renaissance treatise uniting Euclidean stereometry (Books XIII–XV) with abacus radical arithmetic over quadratic and biquadratic extensions."
+      ],
+      "collection_heading": "Divisions of the Codex",
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "tractatus_1",
+      "title": "First Treatise",
+      "anchors": [
+        "quinque_corporibus-tractatus_1"
+      ],
+      "meta": {
+        "layout": "book",
+        "type": "part",
+        "order": 2,
+        "canonical_id": "Tractatus I",
+        "breadcrumb_title": "First Treatise",
+        "title": "First Treatise",
+        "tracks": "English: index | Summary: summary",
+        "excerpt": "Plane figures and polygonal bases: exact radical mensuration of triangles, squares, regular pentagons, hexagons, octagons, and inscribed circle segments (Cod. Urb. lat. 632, ff. 2r–23v).",
+        "card_image": "pars_01/0009.g1.png",
+        "featured": 1
+      },
+      "rubric": "*Petri Pictoris Burgensis de Quinque Corporibus Regularibus* · Cod. Urb. lat. 632, ff. 2r–23v",
+      "intro": [
+        "Piero opens his treatise with the ratios of sides, altitudes, chords, and areas of the plane polygonal bases—triangular, square, pentagonal, hexagonal, octagonal, and circular—required to measure the faces of the five regular solids."
+      ],
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "tractatus_2",
+      "title": "Second Treatise",
+      "anchors": [
+        "quinque_corporibus-tractatus_2"
+      ],
+      "meta": {
+        "layout": "book",
+        "type": "part",
+        "order": 3,
+        "canonical_id": "Tractatus II",
+        "breadcrumb_title": "Second Treatise",
+        "title": "Second Treatise",
+        "tracks": "English: index | Summary: summary",
+        "excerpt": "The five regular bodies inscribed in a sphere: edges, axes, surface areas, circumspheres, and volumes of the tetrahedron, cube, octahedron, dodecahedron, and icosahedron (Cod. Urb. lat. 632, ff. 24r–37v).",
+        "card_image": "pars_01/0053.g1.png",
+        "featured": 2
+      },
+      "rubric": "*De quinque corporibus regularibus in spera tractandis* · Cod. Urb. lat. 632, ff. 24r–37v",
+      "intro": [
+        "Turning from plane bases to three-dimensional bodies, Piero arithmetizes Euclid Book XIII by computing exact radical edges, axes, surface areas, and volumes for all five regular bodies inscribed in a sphere."
+      ],
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "tractatus_3",
+      "title": "Third Treatise",
+      "anchors": [
+        "quinque_corporibus-tractatus_3"
+      ],
+      "meta": {
+        "layout": "book",
+        "type": "part",
+        "order": 4,
+        "canonical_id": "Tractatus III",
+        "breadcrumb_title": "Third Treatise",
+        "title": "Third Treatise",
+        "tracks": "English: index | Summary: summary",
+        "excerpt": "Mutual inscriptions of the five regular bodies, spherical surfaces, cones, cylinders, and equisurface or equivolume transmutations between spheres, cubes, and cones (Cod. Urb. lat. 632, ff. 38r–49r).",
+        "card_image": "pars_01/0081.g1.png",
+        "featured": 3
+      },
+      "rubric": "*Incipit Tertia pars quinque corporum. De dimensione laterum ipsorum, Divisionibus axis, Superficiebus, Transmutationibusque unius corporis in aliud* · Cod. Urb. lat. 632, ff. 38r–49r",
+      "intro": [
+        "Piero determines the edges of each regular solid inscribed inside another—highlighting his original inscription of the regular icosahedron inside the cube—before treating the surface, volume, and transmutations of spheres, cubes, and cones."
+      ],
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "tractatus_4",
+      "title": "Fourth Treatise",
+      "anchors": [
+        "quinque_corporibus-tractatus_4"
+      ],
+      "meta": {
+        "layout": "book",
+        "type": "part",
+        "order": 5,
+        "canonical_id": "Tractatus IV",
+        "breadcrumb_title": "Fourth Treatise",
+        "title": "Fourth Treatise",
+        "tracks": "English: index | Summary: summary",
+        "excerpt": "Irregular bodies inscribed in a sphere: the 72-faced sphere, five truncated Archimedean solids, groin cross-vault volume and surface, inscribed spheres in pyramids, bored sphere, barrel frusta, and hydrostatic displacement (Cod. Urb. lat. 632, ff. 49v–68r).",
+        "card_image": "pars_01/0104.g1.png",
+        "featured": 4
+      },
+      "rubric": "*De Corporibus irregularibus* · Cod. Urb. lat. 632, ff. 49v–68r",
+      "intro": [
+        "Extending beyond the five regular solids, Piero investigates irregular polyhedra whose vertices lie on a sphere—including the 72-faced mazzocchio and five truncated Archimedean solids—alongside architectural cross-vaults, inscribed spheres in pyramids, the bored sphere, barrel frusta, and hydrostatic displacement."
+      ],
+      "collection": {
+        "sort": "order"
+      }
+    }
+  ],
+  "units": [
+    {
+      "path": "epistola",
+      "section": "epistola",
+      "order": 1,
+      "canonical_id": "Prohemium",
+      "title_en": "Preface",
+      "title_la": "Prohemium",
+      "breadcrumb_en": "Preface",
+      "breadcrumb_la": "Prohemium",
+      "ms_folios": "ff. 1r–1v",
+      "rubric": "Dedicatory Preface to Guidobaldo da Montefeltro, Duke of Urbino (ff. 1r–1v)",
+      "excerpt": "Piero della Francesca dedicates his late-life mathematical treatise on the five regular bodies to Duke Guidobaldo da Montefeltro, placing it alongside De prospectiva pingendi in the Ducal Library of Urbino.",
+      "folios": [
+        "0007",
+        "0008"
+      ],
+      "card_image": ""
+    },
+    {
+      "path": "tractatus_1/pars_01",
+      "section": "tractatus_1",
+      "order": 1,
+      "canonical_id": "I.1",
+      "title_en": "Part I — Folios 2r–8v",
+      "title_la": "Pars I — Folia 2r–8v",
+      "breadcrumb_en": "I.1",
+      "breadcrumb_la": "I.1",
+      "ms_folios": "ff. 2r–8v",
+      "rubric": "Opening of the First Treatise & Mensuration of Plane Triangles (ff. 2r–8v)",
+      "excerpt": "Programmatic opening of the Libellus with illuminated initial M, followed by equilateral and scalene triangle altitudes, areas, medians, parallel subdivisions, and diagonal cevians.",
+      "folios": [
+        "0009",
+        "0010",
+        "0011",
+        "0012",
+        "0013",
+        "0014",
+        "0015",
+        "0016",
+        "0017",
+        "0018",
+        "0019",
+        "0020",
+        "0021",
+        "0022"
+      ],
+      "card_image": "0009.g1.png"
+    },
+    {
+      "path": "tractatus_1/pars_02",
+      "section": "tractatus_1",
+      "order": 2,
+      "canonical_id": "I.2",
+      "title_en": "Part II — Folios 9r–13r",
+      "title_la": "Pars II — Folia 9r–13r",
+      "breadcrumb_en": "I.2",
+      "breadcrumb_la": "I.2",
+      "ms_folios": "ff. 9r–13r",
+      "rubric": "Quadrilaterals & Squares — Cases XXIV–XXVI (ff. 9r–13r)",
+      "excerpt": "Square diagonals, cossist quadratic relations between sides and areas, inscribed rectangles, and oblique area-dividing secants through specified boundary points (Cases XXIV–XXVI).",
+      "folios": [
+        "0023",
+        "0024",
+        "0025",
+        "0026",
+        "0027",
+        "0028",
+        "0029",
+        "0030",
+        "0031"
+      ],
+      "card_image": "0023.g1.png"
+    },
+    {
+      "path": "tractatus_1/pars_03",
+      "section": "tractatus_1",
+      "order": 3,
+      "canonical_id": "I.3",
+      "title_en": "Part III — Folios 13v–17v",
+      "title_la": "Pars III — Folia 13v–17v",
+      "breadcrumb_en": "I.3",
+      "breadcrumb_la": "I.3",
+      "ms_folios": "ff. 13v–17v",
+      "rubric": "Case XXVII & Regular Pentagons over Q(sqrt(5)) — Cases XXVIII–XXXVII (ff. 13v–17v)",
+      "excerpt": "Final square division (Case XXVII) and Piero’s radical arithmetic of the regular pentagon: circumdiameters, pentagonal chords, perpendiculars, and pentagonal area via extreme and mean ratio (Cases XXVIII–XXXVII).",
+      "folios": [
+        "0032",
+        "0033",
+        "0034",
+        "0035",
+        "0036",
+        "0037",
+        "0038",
+        "0039",
+        "0040"
+      ],
+      "card_image": "0035.g1.png"
+    },
+    {
+      "path": "tractatus_1/pars_04",
+      "section": "tractatus_1",
+      "order": 4,
+      "canonical_id": "I.4",
+      "title_en": "Part IV — Folios 18r–23v",
+      "title_la": "Pars IV — Folia 18r–23v",
+      "breadcrumb_en": "I.4",
+      "breadcrumb_la": "I.4",
+      "ms_folios": "ff. 18r–23v",
+      "rubric": "Regular Hexagons, Octagons & Circles — Cases XXXVIII–LVI (ff. 18r–23v)",
+      "excerpt": "Regular hexagon and octagon mensuration, Archimedes’s 22/7 circle area and circumference, intersecting chords, and circular segments cut by regular polygon sides (Cases XXXVIII–LVI).",
+      "folios": [
+        "0041",
+        "0042",
+        "0043",
+        "0044",
+        "0045",
+        "0046",
+        "0047",
+        "0048",
+        "0049",
+        "0050",
+        "0051",
+        "0052"
+      ],
+      "card_image": "0041.g1.png"
+    },
+    {
+      "path": "tractatus_2/pars_01",
+      "section": "tractatus_2",
+      "order": 1,
+      "canonical_id": "II.1",
+      "title_en": "Part I — Folios 24r–28v",
+      "title_la": "Pars I — Folia 24r–28v",
+      "breadcrumb_en": "II.1",
+      "breadcrumb_la": "II.1",
+      "ms_folios": "ff. 24r–28v",
+      "rubric": "Intersecting Plane Sections & the Regular Tetrahedron — Cases I–XIII (ff. 24r–28v)",
+      "excerpt": "Opening of the Second Treatise with illuminated initial C, sphere-sectioning chord theorem, and complete mensuration of regular and scalene triangular pyramids (Cases I–XIII).",
+      "folios": [
+        "0053",
+        "0054",
+        "0055",
+        "0056",
+        "0057",
+        "0058",
+        "0059",
+        "0060",
+        "0061",
+        "0062"
+      ],
+      "card_image": "0053.g1.png"
+    },
+    {
+      "path": "tractatus_2/pars_02",
+      "section": "tractatus_2",
+      "order": 2,
+      "canonical_id": "II.2",
+      "title_en": "Part II — Folios 29r–32r",
+      "title_la": "Pars II — Folia 29r–32r",
+      "breadcrumb_en": "II.2",
+      "breadcrumb_la": "II.2",
+      "ms_folios": "ff. 29r–32r",
+      "rubric": "Cube, Octahedron & Opening of the Dodecahedron — Cases XIV–XXVII (ff. 29r–32r)",
+      "excerpt": "Tetrahedral frusta, cube edges, surfaces, and volumes in a sphere (Cases XV–XX), octahedron circumsphere and volume (Cases XXI–XXVI), and the opening circumsphere of the regular dodecahedron (Case XXVII).",
+      "folios": [
+        "0063",
+        "0064",
+        "0065",
+        "0066",
+        "0067",
+        "0068",
+        "0069"
+      ],
+      "card_image": "0063.g2.png"
+    },
+    {
+      "path": "tractatus_2/pars_03",
+      "section": "tractatus_2",
+      "order": 3,
+      "canonical_id": "II.3",
+      "title_en": "Part III — Folios 32v–37v",
+      "title_la": "Pars III — Folia 32v–37v",
+      "breadcrumb_en": "II.3",
+      "breadcrumb_la": "II.3",
+      "ms_folios": "ff. 32v–37v",
+      "rubric": "Dodecahedron, Icosahedron & All Five Solids in One Sphere — Cases XXVIII–XXXVII (ff. 32v–37v)",
+      "excerpt": "Dodecahedron surface and volume (Cases XXVIII–XXX), regular icosahedron edge, circumsphere, surface, and volume (Cases XXXI–XXXVII), culminating in Euclid XIII.18 comparison of all five regular bodies.",
+      "folios": [
+        "0070",
+        "0071",
+        "0072",
+        "0073",
+        "0074",
+        "0075",
+        "0076",
+        "0077",
+        "0078",
+        "0079",
+        "0080"
+      ],
+      "card_image": "0080.g1.png"
+    },
+    {
+      "path": "tractatus_3/pars_01",
+      "section": "tractatus_3",
+      "order": 1,
+      "canonical_id": "III.1",
+      "title_en": "Part I — Folios 38r–41v",
+      "title_la": "Pars I — Folia 38r–41v",
+      "breadcrumb_en": "III.1",
+      "breadcrumb_la": "III.1",
+      "ms_folios": "ff. 38r–41v",
+      "rubric": "Mutual Inscriptions of the Five Regular Solids — Cases I–VIII (ff. 38r–41v)",
+      "excerpt": "Opening of the Third Treatise with illuminated initial N: octahedron in tetrahedron, tetrahedron and octahedron in cube, Piero’s celebrated icosahedron inscribed in a cube (Case IV), and octahedron/dodecahedron inscriptions (Cases V–VIII).",
+      "folios": [
+        "0081",
+        "0082",
+        "0083",
+        "0084",
+        "0085",
+        "0086",
+        "0087",
+        "0088"
+      ],
+      "card_image": "0081.g1.png"
+    },
+    {
+      "path": "tractatus_3/pars_02",
+      "section": "tractatus_3",
+      "order": 2,
+      "canonical_id": "III.2",
+      "title_en": "Part II — Folios 42r–44v",
+      "title_la": "Pars II — Folia 42r–44v",
+      "breadcrumb_en": "III.2",
+      "breadcrumb_la": "III.2",
+      "ms_folios": "ff. 42r–44v",
+      "rubric": "Mutual Polyhedral Inscriptions & Opening of the Sphere — Cases IX–XV (ff. 42r–44v)",
+      "excerpt": "Icosahedron inscribed in octahedron and dodecahedron, dodecahedron inscribed in icosahedron, and the transition from regular polyhedra to the surface area of the sphere (Cases IX–XV).",
+      "folios": [
+        "0089",
+        "0090",
+        "0091",
+        "0092",
+        "0093",
+        "0094"
+      ],
+      "card_image": "0089.g1.png"
+    },
+    {
+      "path": "tractatus_3/pars_03",
+      "section": "tractatus_3",
+      "order": 3,
+      "canonical_id": "III.3",
+      "title_en": "Part III — Folios 45r–49r",
+      "title_la": "Pars III — Folia 45r–49r",
+      "breadcrumb_en": "III.3",
+      "breadcrumb_la": "III.3",
+      "ms_folios": "ff. 45r–49r",
+      "rubric": "Spherical Caps, Cones & Solid Transmutations — Cases XVI–XXIX (ff. 45r–49r)",
+      "excerpt": "Sphere volume and cube-sphere equisurface and equivolume transmutations, spherical segments and frusta, inscribed cones and cylinders, and the closing synthesis of the Third Treatise (Cases XVI–XXIX).",
+      "folios": [
+        "0095",
+        "0096",
+        "0097",
+        "0098",
+        "0099",
+        "0100",
+        "0101",
+        "0102",
+        "0103"
+      ],
+      "card_image": "0096.g1.png"
+    },
+    {
+      "path": "tractatus_4/pars_01",
+      "section": "tractatus_4",
+      "order": 1,
+      "canonical_id": "IV.1",
+      "title_en": "Part I — Folios 49v–56r",
+      "title_la": "Pars I — Folia 49v–56r",
+      "breadcrumb_en": "IV.1",
+      "breadcrumb_la": "IV.1",
+      "ms_folios": "ff. 49v–56r",
+      "rubric": "The 72-Faced Polyhedron & Five Truncated Archimedean Solids — Cases I–VI (ff. 49v–56r)",
+      "excerpt": "Opening of the Fourth Treatise with illuminated initial C: the 72-faced polygonal sphere (mazzocchio) and Piero’s pioneering mensuration of five truncated Archimedean solids (truncated icosahedron, dodecahedron, octahedron, cube, and tetrahedron).",
+      "folios": [
+        "0104",
+        "0105",
+        "0106",
+        "0107",
+        "0108",
+        "0109",
+        "0110",
+        "0111",
+        "0112",
+        "0113",
+        "0114",
+        "0115",
+        "0116",
+        "0117"
+      ],
+      "card_image": "0104.g1.png"
+    },
+    {
+      "path": "tractatus_4/pars_02",
+      "section": "tractatus_4",
+      "order": 2,
+      "canonical_id": "IV.2",
+      "title_en": "Part II — Folios 56v–60v",
+      "title_la": "Pars II — Folia 56v–60v",
+      "breadcrumb_en": "IV.2",
+      "breadcrumb_la": "IV.2",
+      "ms_folios": "ff. 56v–60v",
+      "rubric": "Irregular Triangle Divisions, Centroid & Cross-Vault Bicylinder — Cases VII–X (ff. 56v–60v)",
+      "excerpt": "Bisection of obtuse and scalene triangles through interior points, circumscribing and center-of-gravity constructions, and Piero’s exact Archimedean derivation of the cylindrical cross-vault volume (Cases VII–X).",
+      "folios": [
+        "0118",
+        "0119",
+        "0120",
+        "0121",
+        "0122",
+        "0123",
+        "0124",
+        "0125",
+        "0126"
+      ],
+      "card_image": "0125.g1.png"
+    },
+    {
+      "path": "tractatus_4/pars_03",
+      "section": "tractatus_4",
+      "order": 3,
+      "canonical_id": "IV.3",
+      "title_en": "Part III — Folios 61r–64v",
+      "title_la": "Pars III — Folia 61r–64v",
+      "breadcrumb_en": "IV.3",
+      "breadcrumb_la": "IV.3",
+      "ms_folios": "ff. 61r–64v",
+      "rubric": "Groin Vault Surface, Inscribed Spheres in Pyramids & Oblique Sections — Cases XI–XIV (ff. 61r–64v)",
+      "excerpt": "Concave groin-vault surface area (Case XI), 13-14-15 triangular pyramid circumscribing a sphere (Case XII), obliquely sectioned square pyramid and cone (first Case XIV), and maximal sphere in a triangular pyramid (second Case XIV).",
+      "folios": [
+        "0127",
+        "0128",
+        "0129",
+        "0130",
+        "0131",
+        "0132",
+        "0133",
+        "0134"
+      ],
+      "card_image": "0129.g1.png"
+    },
+    {
+      "path": "tractatus_4/pars_04",
+      "section": "tractatus_4",
+      "order": 4,
+      "canonical_id": "IV.4",
+      "title_en": "Part IV — Folios 65r–68r",
+      "title_la": "Pars IV — Folia 65r–68r",
+      "breadcrumb_en": "IV.4",
+      "breadcrumb_la": "IV.4",
+      "ms_folios": "ff. 65r–68r",
+      "rubric": "Bored Sphere, Wine-Barrel Frusta, Hydrostatic Volume & Inscribed Circle — Cases XV–XVIII (ff. 65r–68r)",
+      "excerpt": "Closing problems of the Fourth Treatise: the cylindrically bored sphere (Case XV), double-frustum wine barrel (Case XVI), hydrostatic displacement of a nude statue (Case XVII), and determining triangle sides from base and incircle (Case XVIII).",
+      "folios": [
+        "0135",
+        "0136",
+        "0137",
+        "0138",
+        "0139",
+        "0140",
+        "0141"
+      ],
+      "card_image": "0136.g1.png"
+    }
+  ],
   "folios": {
     "0001": {
       "kind": "blank",
       "role": "cover",
       "ms_folio": "piatto anteriore",
-      "section": "binding"
+      "section": "binding",
+      "status": "non_content"
     },
     "0002": {
       "kind": "blank",
       "role": "flyleaf",
       "ms_folio": "risguardia anteriore",
-      "section": "frontmatter"
+      "section": "frontmatter",
+      "status": "non_content"
     },
     "0003": {
       "kind": "blank",
       "role": "flyleaf",
       "ms_folio": "f. I r (flyleaf)",
-      "section": "frontmatter"
+      "section": "frontmatter",
+      "status": "non_content"
     },
     "0004": {
       "kind": "blank",
       "role": "blank",
       "ms_folio": "f. I v (flyleaf)",
-      "section": "frontmatter"
+      "section": "frontmatter",
+      "status": "non_content"
     },
     "0005": {
       "kind": "blank",
       "role": "blank",
       "ms_folio": "f. II r (flyleaf)",
-      "section": "frontmatter"
+      "section": "frontmatter",
+      "status": "non_content"
     },
     "0006": {
       "kind": "blank",
       "role": "blank",
       "ms_folio": "f. II v (flyleaf)",
-      "section": "frontmatter"
+      "section": "frontmatter",
+      "status": "non_content"
     },
     "0007": {
       "kind": "body",
@@ -281,7 +819,9 @@
       "section": "epistola",
       "cases_started": [],
       "graphics_count": 0,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "epistola"
     },
     "0008": {
       "kind": "body",
@@ -290,7 +830,9 @@
       "section": "epistola",
       "cases_started": [],
       "graphics_count": 0,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "epistola"
     },
     "0009": {
       "kind": "body",
@@ -299,7 +841,9 @@
       "section": "tractatus_1",
       "cases_started": [],
       "graphics_count": 1,
-      "transcription_blocked": true
+      "transcription_blocked": true,
+      "status": "blocked",
+      "unit": "tractatus_1/pars_01"
     },
     "0010": {
       "kind": "body",
@@ -308,7 +852,9 @@
       "section": "tractatus_1",
       "cases_started": [],
       "graphics_count": 1,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_1/pars_01"
     },
     "0011": {
       "kind": "body",
@@ -317,7 +863,9 @@
       "section": "tractatus_1",
       "cases_started": [],
       "graphics_count": 1,
-      "transcription_blocked": true
+      "transcription_blocked": true,
+      "status": "blocked",
+      "unit": "tractatus_1/pars_01"
     },
     "0012": {
       "kind": "body",
@@ -326,7 +874,9 @@
       "section": "tractatus_1",
       "cases_started": [],
       "graphics_count": 2,
-      "transcription_blocked": true
+      "transcription_blocked": true,
+      "status": "blocked",
+      "unit": "tractatus_1/pars_01"
     },
     "0013": {
       "kind": "body",
@@ -335,7 +885,9 @@
       "section": "tractatus_1",
       "cases_started": [],
       "graphics_count": 1,
-      "transcription_blocked": true
+      "transcription_blocked": true,
+      "status": "blocked",
+      "unit": "tractatus_1/pars_01"
     },
     "0014": {
       "kind": "body",
@@ -344,7 +896,9 @@
       "section": "tractatus_1",
       "cases_started": [],
       "graphics_count": 1,
-      "transcription_blocked": true
+      "transcription_blocked": true,
+      "status": "blocked",
+      "unit": "tractatus_1/pars_01"
     },
     "0015": {
       "kind": "body",
@@ -353,7 +907,9 @@
       "section": "tractatus_1",
       "cases_started": [],
       "graphics_count": 1,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_1/pars_01"
     },
     "0016": {
       "kind": "body",
@@ -362,7 +918,9 @@
       "section": "tractatus_1",
       "cases_started": [],
       "graphics_count": 1,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_1/pars_01"
     },
     "0017": {
       "kind": "body",
@@ -371,7 +929,9 @@
       "section": "tractatus_1",
       "cases_started": [],
       "graphics_count": 1,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_1/pars_01"
     },
     "0018": {
       "kind": "body",
@@ -380,7 +940,9 @@
       "section": "tractatus_1",
       "cases_started": [],
       "graphics_count": 1,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_1/pars_01"
     },
     "0019": {
       "kind": "body",
@@ -389,7 +951,9 @@
       "section": "tractatus_1",
       "cases_started": [],
       "graphics_count": 1,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_1/pars_01"
     },
     "0020": {
       "kind": "body",
@@ -398,7 +962,9 @@
       "section": "tractatus_1",
       "cases_started": [],
       "graphics_count": 1,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_1/pars_01"
     },
     "0021": {
       "kind": "body",
@@ -407,7 +973,9 @@
       "section": "tractatus_1",
       "cases_started": [],
       "graphics_count": 2,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_1/pars_01"
     },
     "0022": {
       "kind": "body",
@@ -416,7 +984,9 @@
       "section": "tractatus_1",
       "cases_started": [],
       "graphics_count": 2,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_1/pars_01"
     },
     "0023": {
       "kind": "body",
@@ -425,7 +995,9 @@
       "section": "tractatus_1",
       "cases_started": [],
       "graphics_count": 2,
-      "transcription_blocked": true
+      "transcription_blocked": true,
+      "status": "blocked",
+      "unit": "tractatus_1/pars_02"
     },
     "0024": {
       "kind": "body",
@@ -434,7 +1006,9 @@
       "section": "tractatus_1",
       "cases_started": [],
       "graphics_count": 2,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_1/pars_02"
     },
     "0025": {
       "kind": "body",
@@ -443,7 +1017,9 @@
       "section": "tractatus_1",
       "cases_started": [],
       "graphics_count": 1,
-      "transcription_blocked": true
+      "transcription_blocked": true,
+      "status": "blocked",
+      "unit": "tractatus_1/pars_02"
     },
     "0026": {
       "kind": "body",
@@ -452,7 +1028,9 @@
       "section": "tractatus_1",
       "cases_started": [],
       "graphics_count": 2,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_1/pars_02"
     },
     "0027": {
       "kind": "body",
@@ -461,7 +1039,9 @@
       "section": "tractatus_1",
       "cases_started": [],
       "graphics_count": 2,
-      "transcription_blocked": true
+      "transcription_blocked": true,
+      "status": "blocked",
+      "unit": "tractatus_1/pars_02"
     },
     "0028": {
       "kind": "body",
@@ -470,7 +1050,9 @@
       "section": "tractatus_1",
       "cases_started": [],
       "graphics_count": 1,
-      "transcription_blocked": true
+      "transcription_blocked": true,
+      "status": "blocked",
+      "unit": "tractatus_1/pars_02"
     },
     "0029": {
       "kind": "body",
@@ -481,7 +1063,9 @@
         "XXIIII"
       ],
       "graphics_count": 1,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_1/pars_02"
     },
     "0030": {
       "kind": "body",
@@ -492,7 +1076,9 @@
         "XXV"
       ],
       "graphics_count": 2,
-      "transcription_blocked": true
+      "transcription_blocked": true,
+      "status": "blocked",
+      "unit": "tractatus_1/pars_02"
     },
     "0031": {
       "kind": "body",
@@ -503,7 +1089,9 @@
         "XXVI"
       ],
       "graphics_count": 2,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_1/pars_02"
     },
     "0032": {
       "kind": "body",
@@ -515,7 +1103,9 @@
         "XXVIII"
       ],
       "graphics_count": 2,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_1/pars_03"
     },
     "0033": {
       "kind": "body",
@@ -526,7 +1116,9 @@
         "XXVIIII"
       ],
       "graphics_count": 2,
-      "transcription_blocked": true
+      "transcription_blocked": true,
+      "status": "blocked",
+      "unit": "tractatus_1/pars_03"
     },
     "0034": {
       "kind": "body",
@@ -537,7 +1129,9 @@
         "XXX"
       ],
       "graphics_count": 2,
-      "transcription_blocked": true
+      "transcription_blocked": true,
+      "status": "blocked",
+      "unit": "tractatus_1/pars_03"
     },
     "0035": {
       "kind": "body",
@@ -548,7 +1142,9 @@
         "XXXI"
       ],
       "graphics_count": 1,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_1/pars_03"
     },
     "0036": {
       "kind": "body",
@@ -559,7 +1155,9 @@
         "XXXII"
       ],
       "graphics_count": 1,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_1/pars_03"
     },
     "0037": {
       "kind": "body",
@@ -571,7 +1169,9 @@
         "XXXIIII"
       ],
       "graphics_count": 1,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_1/pars_03"
     },
     "0038": {
       "kind": "body",
@@ -582,7 +1182,9 @@
         "XXXV"
       ],
       "graphics_count": 1,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_1/pars_03"
     },
     "0039": {
       "kind": "body",
@@ -594,7 +1196,9 @@
         "XXXVII"
       ],
       "graphics_count": 2,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_1/pars_03"
     },
     "0040": {
       "kind": "body",
@@ -603,7 +1207,9 @@
       "section": "tractatus_1",
       "cases_started": [],
       "graphics_count": 1,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_1/pars_03"
     },
     "0041": {
       "kind": "body",
@@ -614,7 +1220,9 @@
         "XXXVIII"
       ],
       "graphics_count": 1,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_1/pars_04"
     },
     "0042": {
       "kind": "body",
@@ -625,7 +1233,9 @@
         "XXXIX"
       ],
       "graphics_count": 2,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_1/pars_04"
     },
     "0043": {
       "kind": "body",
@@ -636,7 +1246,9 @@
         "XL"
       ],
       "graphics_count": 1,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_1/pars_04"
     },
     "0044": {
       "kind": "body",
@@ -647,7 +1259,9 @@
         "XLI"
       ],
       "graphics_count": 1,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_1/pars_04"
     },
     "0045": {
       "kind": "body",
@@ -659,7 +1273,9 @@
         "XLIII"
       ],
       "graphics_count": 1,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_1/pars_04"
     },
     "0046": {
       "kind": "body",
@@ -670,7 +1286,9 @@
         "XLIIII"
       ],
       "graphics_count": 1,
-      "transcription_blocked": true
+      "transcription_blocked": true,
+      "status": "blocked",
+      "unit": "tractatus_1/pars_04"
     },
     "0047": {
       "kind": "body",
@@ -683,7 +1301,9 @@
         "XLVII"
       ],
       "graphics_count": 3,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_1/pars_04"
     },
     "0048": {
       "kind": "body",
@@ -695,7 +1315,9 @@
         "XLVIIII"
       ],
       "graphics_count": 2,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_1/pars_04"
     },
     "0049": {
       "kind": "body",
@@ -708,7 +1330,9 @@
         "LII"
       ],
       "graphics_count": 2,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_1/pars_04"
     },
     "0050": {
       "kind": "body",
@@ -720,7 +1344,9 @@
         "LIIII"
       ],
       "graphics_count": 2,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_1/pars_04"
     },
     "0051": {
       "kind": "body",
@@ -732,7 +1358,9 @@
         "LVI"
       ],
       "graphics_count": 2,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_1/pars_04"
     },
     "0052": {
       "kind": "body",
@@ -741,7 +1369,9 @@
       "section": "tractatus_1",
       "cases_started": [],
       "graphics_count": 1,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_1/pars_04"
     },
     "0053": {
       "kind": "body",
@@ -750,7 +1380,9 @@
       "section": "tractatus_2",
       "cases_started": [],
       "graphics_count": 2,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_2/pars_01"
     },
     "0054": {
       "kind": "body",
@@ -761,7 +1393,9 @@
         "I"
       ],
       "graphics_count": 1,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_2/pars_01"
     },
     "0055": {
       "kind": "body",
@@ -774,7 +1408,9 @@
         "IIII"
       ],
       "graphics_count": 2,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_2/pars_01"
     },
     "0056": {
       "kind": "body",
@@ -785,7 +1421,9 @@
         "V"
       ],
       "graphics_count": 2,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_2/pars_01"
     },
     "0057": {
       "kind": "body",
@@ -797,7 +1435,9 @@
         "VII"
       ],
       "graphics_count": 2,
-      "transcription_blocked": true
+      "transcription_blocked": true,
+      "status": "blocked",
+      "unit": "tractatus_2/pars_01"
     },
     "0058": {
       "kind": "body",
@@ -809,7 +1449,9 @@
         "VIIII"
       ],
       "graphics_count": 2,
-      "transcription_blocked": true
+      "transcription_blocked": true,
+      "status": "blocked",
+      "unit": "tractatus_2/pars_01"
     },
     "0059": {
       "kind": "body",
@@ -820,7 +1462,9 @@
         "X"
       ],
       "graphics_count": 2,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_2/pars_01"
     },
     "0060": {
       "kind": "body",
@@ -831,7 +1475,9 @@
         "XI"
       ],
       "graphics_count": 1,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_2/pars_01"
     },
     "0061": {
       "kind": "body",
@@ -842,7 +1488,9 @@
         "XII"
       ],
       "graphics_count": 1,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_2/pars_01"
     },
     "0062": {
       "kind": "body",
@@ -853,7 +1501,9 @@
         "XIII"
       ],
       "graphics_count": 2,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_2/pars_01"
     },
     "0063": {
       "kind": "body",
@@ -865,7 +1515,9 @@
         "XV"
       ],
       "graphics_count": 2,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_2/pars_02"
     },
     "0064": {
       "kind": "body",
@@ -877,7 +1529,9 @@
         "XVII"
       ],
       "graphics_count": 2,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_2/pars_02"
     },
     "0065": {
       "kind": "body",
@@ -890,7 +1544,9 @@
         "XX"
       ],
       "graphics_count": 3,
-      "transcription_blocked": true
+      "transcription_blocked": true,
+      "status": "blocked",
+      "unit": "tractatus_2/pars_02"
     },
     "0066": {
       "kind": "body",
@@ -902,7 +1558,9 @@
         "XXII"
       ],
       "graphics_count": 3,
-      "transcription_blocked": true
+      "transcription_blocked": true,
+      "status": "blocked",
+      "unit": "tractatus_2/pars_02"
     },
     "0067": {
       "kind": "body",
@@ -914,7 +1572,9 @@
         "XXIIII"
       ],
       "graphics_count": 2,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_2/pars_02"
     },
     "0068": {
       "kind": "body",
@@ -926,7 +1586,9 @@
         "XXVI"
       ],
       "graphics_count": 2,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_2/pars_02"
     },
     "0069": {
       "kind": "body",
@@ -937,7 +1599,9 @@
         "XXVII"
       ],
       "graphics_count": 2,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_2/pars_02"
     },
     "0070": {
       "kind": "body",
@@ -948,7 +1612,9 @@
         "XXVIII"
       ],
       "graphics_count": 1,
-      "transcription_blocked": true
+      "transcription_blocked": true,
+      "status": "blocked",
+      "unit": "tractatus_2/pars_03"
     },
     "0071": {
       "kind": "body",
@@ -959,7 +1625,9 @@
         "XXVIIII"
       ],
       "graphics_count": 1,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_2/pars_03"
     },
     "0072": {
       "kind": "body",
@@ -970,7 +1638,9 @@
         "XXX"
       ],
       "graphics_count": 1,
-      "transcription_blocked": true
+      "transcription_blocked": true,
+      "status": "blocked",
+      "unit": "tractatus_2/pars_03"
     },
     "0073": {
       "kind": "body",
@@ -979,7 +1649,9 @@
       "section": "tractatus_2",
       "cases_started": [],
       "graphics_count": 1,
-      "transcription_blocked": true
+      "transcription_blocked": true,
+      "status": "blocked",
+      "unit": "tractatus_2/pars_03"
     },
     "0074": {
       "kind": "body",
@@ -990,7 +1662,9 @@
         "XXXI"
       ],
       "graphics_count": 2,
-      "transcription_blocked": true
+      "transcription_blocked": true,
+      "status": "blocked",
+      "unit": "tractatus_2/pars_03"
     },
     "0075": {
       "kind": "body",
@@ -1001,7 +1675,9 @@
         "XXXII"
       ],
       "graphics_count": 1,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_2/pars_03"
     },
     "0076": {
       "kind": "body",
@@ -1012,7 +1688,9 @@
         "XXXIII"
       ],
       "graphics_count": 2,
-      "transcription_blocked": true
+      "transcription_blocked": true,
+      "status": "blocked",
+      "unit": "tractatus_2/pars_03"
     },
     "0077": {
       "kind": "body",
@@ -1024,7 +1702,9 @@
         "XXXV"
       ],
       "graphics_count": 2,
-      "transcription_blocked": true
+      "transcription_blocked": true,
+      "status": "blocked",
+      "unit": "tractatus_2/pars_03"
     },
     "0078": {
       "kind": "body",
@@ -1035,7 +1715,9 @@
         "XXXVI"
       ],
       "graphics_count": 1,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_2/pars_03"
     },
     "0079": {
       "kind": "body",
@@ -1046,7 +1728,9 @@
         "XXXVII"
       ],
       "graphics_count": 1,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_2/pars_03"
     },
     "0080": {
       "kind": "body",
@@ -1055,7 +1739,9 @@
       "section": "tractatus_2",
       "cases_started": [],
       "graphics_count": 1,
-      "transcription_blocked": true
+      "transcription_blocked": true,
+      "status": "blocked",
+      "unit": "tractatus_2/pars_03"
     },
     "0081": {
       "kind": "body",
@@ -1066,7 +1752,9 @@
         "I"
       ],
       "graphics_count": 3,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_3/pars_01"
     },
     "0082": {
       "kind": "body",
@@ -1078,7 +1766,9 @@
         "III"
       ],
       "graphics_count": 1,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_3/pars_01"
     },
     "0083": {
       "kind": "body",
@@ -1089,7 +1779,9 @@
         "IIII"
       ],
       "graphics_count": 1,
-      "transcription_blocked": true
+      "transcription_blocked": true,
+      "status": "blocked",
+      "unit": "tractatus_3/pars_01"
     },
     "0084": {
       "kind": "body",
@@ -1098,7 +1790,9 @@
       "section": "tractatus_3",
       "cases_started": [],
       "graphics_count": 1,
-      "transcription_blocked": true
+      "transcription_blocked": true,
+      "status": "blocked",
+      "unit": "tractatus_3/pars_01"
     },
     "0085": {
       "kind": "body",
@@ -1107,7 +1801,9 @@
       "section": "tractatus_3",
       "cases_started": [],
       "graphics_count": 0,
-      "transcription_blocked": true
+      "transcription_blocked": true,
+      "status": "blocked",
+      "unit": "tractatus_3/pars_01"
     },
     "0086": {
       "kind": "body",
@@ -1118,7 +1814,9 @@
         "V"
       ],
       "graphics_count": 1,
-      "transcription_blocked": true
+      "transcription_blocked": true,
+      "status": "blocked",
+      "unit": "tractatus_3/pars_01"
     },
     "0087": {
       "kind": "body",
@@ -1127,7 +1825,9 @@
       "section": "tractatus_3",
       "cases_started": [],
       "graphics_count": 1,
-      "transcription_blocked": true
+      "transcription_blocked": true,
+      "status": "blocked",
+      "unit": "tractatus_3/pars_01"
     },
     "0088": {
       "kind": "body",
@@ -1140,7 +1840,9 @@
         "VIII"
       ],
       "graphics_count": 2,
-      "transcription_blocked": true
+      "transcription_blocked": true,
+      "status": "blocked",
+      "unit": "tractatus_3/pars_01"
     },
     "0089": {
       "kind": "body",
@@ -1151,7 +1853,9 @@
         "VIIII"
       ],
       "graphics_count": 2,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_3/pars_02"
     },
     "0090": {
       "kind": "body",
@@ -1162,7 +1866,9 @@
         "X"
       ],
       "graphics_count": 1,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_3/pars_02"
     },
     "0091": {
       "kind": "body",
@@ -1173,7 +1879,9 @@
         "XI"
       ],
       "graphics_count": 1,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_3/pars_02"
     },
     "0092": {
       "kind": "body",
@@ -1184,7 +1892,9 @@
         "XII"
       ],
       "graphics_count": 2,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_3/pars_02"
     },
     "0093": {
       "kind": "body",
@@ -1195,7 +1905,9 @@
         "XIII"
       ],
       "graphics_count": 1,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_3/pars_02"
     },
     "0094": {
       "kind": "body",
@@ -1207,7 +1919,9 @@
         "XV"
       ],
       "graphics_count": 2,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_3/pars_02"
     },
     "0095": {
       "kind": "body",
@@ -1221,7 +1935,9 @@
         "XIX"
       ],
       "graphics_count": 5,
-      "transcription_blocked": true
+      "transcription_blocked": true,
+      "status": "blocked",
+      "unit": "tractatus_3/pars_03"
     },
     "0096": {
       "kind": "body",
@@ -1233,7 +1949,9 @@
         "XXI"
       ],
       "graphics_count": 6,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_3/pars_03"
     },
     "0097": {
       "kind": "body",
@@ -1245,7 +1963,9 @@
         "XXIII"
       ],
       "graphics_count": 2,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_3/pars_03"
     },
     "0098": {
       "kind": "body",
@@ -1257,7 +1977,9 @@
         "XXV"
       ],
       "graphics_count": 1,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_3/pars_03"
     },
     "0099": {
       "kind": "body",
@@ -1268,7 +1990,9 @@
         "XXVI"
       ],
       "graphics_count": 1,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_3/pars_03"
     },
     "0100": {
       "kind": "body",
@@ -1279,7 +2003,9 @@
         "XXVII"
       ],
       "graphics_count": 1,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_3/pars_03"
     },
     "0101": {
       "kind": "body",
@@ -1290,7 +2016,9 @@
         "XXVIII"
       ],
       "graphics_count": 1,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_3/pars_03"
     },
     "0102": {
       "kind": "body",
@@ -1301,7 +2029,9 @@
         "XXVIIII"
       ],
       "graphics_count": 1,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_3/pars_03"
     },
     "0103": {
       "kind": "body",
@@ -1310,7 +2040,9 @@
       "section": "tractatus_3",
       "cases_started": [],
       "graphics_count": 1,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_3/pars_03"
     },
     "0104": {
       "kind": "body",
@@ -1321,7 +2053,9 @@
         "case_unnumbered"
       ],
       "graphics_count": 2,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_4/pars_01"
     },
     "0105": {
       "kind": "body",
@@ -1330,7 +2064,9 @@
       "section": "tractatus_4",
       "cases_started": [],
       "graphics_count": 1,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_4/pars_01"
     },
     "0106": {
       "kind": "body",
@@ -1339,7 +2075,9 @@
       "section": "tractatus_4",
       "cases_started": [],
       "graphics_count": 0,
-      "transcription_blocked": true
+      "transcription_blocked": true,
+      "status": "blocked",
+      "unit": "tractatus_4/pars_01"
     },
     "0107": {
       "kind": "body",
@@ -1348,7 +2086,9 @@
       "section": "tractatus_4",
       "cases_started": [],
       "graphics_count": 1,
-      "transcription_blocked": true
+      "transcription_blocked": true,
+      "status": "blocked",
+      "unit": "tractatus_4/pars_01"
     },
     "0108": {
       "kind": "body",
@@ -1359,7 +2099,9 @@
         "II"
       ],
       "graphics_count": 0,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_4/pars_01"
     },
     "0109": {
       "kind": "body",
@@ -1368,7 +2110,9 @@
       "section": "tractatus_4",
       "cases_started": [],
       "graphics_count": 1,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_4/pars_01"
     },
     "0110": {
       "kind": "body",
@@ -1379,7 +2123,9 @@
         "III"
       ],
       "graphics_count": 1,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_4/pars_01"
     },
     "0111": {
       "kind": "body",
@@ -1388,7 +2134,9 @@
       "section": "tractatus_4",
       "cases_started": [],
       "graphics_count": 1,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_4/pars_01"
     },
     "0112": {
       "kind": "body",
@@ -1399,7 +2147,9 @@
         "IIII"
       ],
       "graphics_count": 1,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_4/pars_01"
     },
     "0113": {
       "kind": "body",
@@ -1408,7 +2158,9 @@
       "section": "tractatus_4",
       "cases_started": [],
       "graphics_count": 0,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_4/pars_01"
     },
     "0114": {
       "kind": "body",
@@ -1419,7 +2171,9 @@
         "V"
       ],
       "graphics_count": 0,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_4/pars_01"
     },
     "0115": {
       "kind": "body",
@@ -1428,7 +2182,9 @@
       "section": "tractatus_4",
       "cases_started": [],
       "graphics_count": 1,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_4/pars_01"
     },
     "0116": {
       "kind": "body",
@@ -1439,7 +2195,9 @@
         "VI"
       ],
       "graphics_count": 0,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_4/pars_01"
     },
     "0117": {
       "kind": "body",
@@ -1448,7 +2206,9 @@
       "section": "tractatus_4",
       "cases_started": [],
       "graphics_count": 1,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_4/pars_01"
     },
     "0118": {
       "kind": "body",
@@ -1459,7 +2219,9 @@
         "VII"
       ],
       "graphics_count": 1,
-      "transcription_blocked": true
+      "transcription_blocked": true,
+      "status": "blocked",
+      "unit": "tractatus_4/pars_02"
     },
     "0119": {
       "kind": "body",
@@ -1470,7 +2232,9 @@
         "VIII"
       ],
       "graphics_count": 1,
-      "transcription_blocked": true
+      "transcription_blocked": true,
+      "status": "blocked",
+      "unit": "tractatus_4/pars_02"
     },
     "0120": {
       "kind": "body",
@@ -1479,7 +2243,9 @@
       "section": "tractatus_4",
       "cases_started": [],
       "graphics_count": 1,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_4/pars_02"
     },
     "0121": {
       "kind": "body",
@@ -1490,7 +2256,9 @@
         "IX"
       ],
       "graphics_count": 1,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_4/pars_02"
     },
     "0122": {
       "kind": "body",
@@ -1499,7 +2267,9 @@
       "section": "tractatus_4",
       "cases_started": [],
       "graphics_count": 0,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_4/pars_02"
     },
     "0123": {
       "kind": "body",
@@ -1508,7 +2278,9 @@
       "section": "tractatus_4",
       "cases_started": [],
       "graphics_count": 1,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_4/pars_02"
     },
     "0124": {
       "kind": "body",
@@ -1519,7 +2291,9 @@
         "X"
       ],
       "graphics_count": 0,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_4/pars_02"
     },
     "0125": {
       "kind": "body",
@@ -1528,7 +2302,9 @@
       "section": "tractatus_4",
       "cases_started": [],
       "graphics_count": 1,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_4/pars_02"
     },
     "0126": {
       "kind": "body",
@@ -1537,7 +2313,9 @@
       "section": "tractatus_4",
       "cases_started": [],
       "graphics_count": 1,
-      "transcription_blocked": true
+      "transcription_blocked": true,
+      "status": "blocked",
+      "unit": "tractatus_4/pars_02"
     },
     "0127": {
       "kind": "body",
@@ -1548,7 +2326,9 @@
         "XI"
       ],
       "graphics_count": 1,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_4/pars_03"
     },
     "0128": {
       "kind": "body",
@@ -1559,7 +2339,9 @@
         "XII"
       ],
       "graphics_count": 0,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_4/pars_03"
     },
     "0129": {
       "kind": "body",
@@ -1568,7 +2350,9 @@
       "section": "tractatus_4",
       "cases_started": [],
       "graphics_count": 2,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_4/pars_03"
     },
     "0130": {
       "kind": "body",
@@ -1579,7 +2363,9 @@
         "XIIII"
       ],
       "graphics_count": 0,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_4/pars_03"
     },
     "0131": {
       "kind": "body",
@@ -1588,7 +2374,9 @@
       "section": "tractatus_4",
       "cases_started": [],
       "graphics_count": 2,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_4/pars_03"
     },
     "0132": {
       "kind": "body",
@@ -1597,7 +2385,9 @@
       "section": "tractatus_4",
       "cases_started": [],
       "graphics_count": 1,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_4/pars_03"
     },
     "0133": {
       "kind": "body",
@@ -1608,7 +2398,9 @@
         "XIIII"
       ],
       "graphics_count": 0,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_4/pars_03"
     },
     "0134": {
       "kind": "body",
@@ -1617,7 +2409,9 @@
       "section": "tractatus_4",
       "cases_started": [],
       "graphics_count": 2,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_4/pars_03"
     },
     "0135": {
       "kind": "body",
@@ -1628,7 +2422,9 @@
         "XV"
       ],
       "graphics_count": 1,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_4/pars_04"
     },
     "0136": {
       "kind": "body",
@@ -1639,7 +2435,9 @@
         "XVI"
       ],
       "graphics_count": 1,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_4/pars_04"
     },
     "0137": {
       "kind": "body",
@@ -1648,7 +2446,9 @@
       "section": "tractatus_4",
       "cases_started": [],
       "graphics_count": 1,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_4/pars_04"
     },
     "0138": {
       "kind": "body",
@@ -1660,7 +2460,9 @@
         "XVIII (unnumbered)"
       ],
       "graphics_count": 0,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_4/pars_04"
     },
     "0139": {
       "kind": "body",
@@ -1669,7 +2471,9 @@
       "section": "tractatus_4",
       "cases_started": [],
       "graphics_count": 0,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_4/pars_04"
     },
     "0140": {
       "kind": "body",
@@ -1678,7 +2482,9 @@
       "section": "tractatus_4",
       "cases_started": [],
       "graphics_count": 0,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_4/pars_04"
     },
     "0141": {
       "kind": "body",
@@ -1687,85 +2493,100 @@
       "section": "tractatus_4",
       "cases_started": [],
       "graphics_count": 1,
-      "transcription_blocked": false
+      "transcription_blocked": false,
+      "status": "transcribed",
+      "unit": "tractatus_4/pars_04"
     },
     "0142": {
       "kind": "blank",
       "role": "blank",
       "ms_folio": "f. 68v",
-      "section": "back_matter"
+      "section": "back_matter",
+      "status": "non_content"
     },
     "0143": {
       "kind": "blank",
       "role": "flyleaf",
       "ms_folio": "rear flyleaf 1r",
-      "section": "back_matter"
+      "section": "back_matter",
+      "status": "non_content"
     },
     "0144": {
       "kind": "blank",
       "role": "flyleaf",
       "ms_folio": "rear flyleaf 1v",
-      "section": "back_matter"
+      "section": "back_matter",
+      "status": "non_content"
     },
     "0145": {
       "kind": "blank",
       "role": "flyleaf",
       "ms_folio": "rear flyleaf 2r",
-      "section": "back_matter"
+      "section": "back_matter",
+      "status": "non_content"
     },
     "0146": {
       "kind": "blank",
       "role": "flyleaf",
       "ms_folio": "rear flyleaf 2v",
-      "section": "back_matter"
+      "section": "back_matter",
+      "status": "non_content"
     },
     "0147": {
       "kind": "blank",
       "role": "cover",
       "ms_folio": "risguardia.posteriore",
-      "section": "back_matter"
+      "section": "back_matter",
+      "status": "non_content"
     },
     "0148": {
       "kind": "blank",
       "role": "cover",
       "ms_folio": "dorso",
-      "section": "back_matter"
+      "section": "back_matter",
+      "status": "non_content"
     },
     "0149": {
       "kind": "blank",
       "role": "cover",
       "ms_folio": "taglio.centrale",
-      "section": "back_matter"
+      "section": "back_matter",
+      "status": "non_content"
     },
     "0150": {
       "kind": "blank",
       "role": "cover",
       "ms_folio": "taglio.inferiore",
-      "section": "back_matter"
+      "section": "back_matter",
+      "status": "non_content"
     },
     "0151": {
       "kind": "blank",
       "role": "cover",
       "ms_folio": "taglio.superiore",
-      "section": "back_matter"
+      "section": "back_matter",
+      "status": "non_content"
     },
     "0152": {
       "kind": "blank",
       "role": "cover",
       "ms_folio": "piatto.posteriore",
-      "section": "back_matter"
+      "section": "back_matter",
+      "status": "non_content"
     },
     "0153": {
       "kind": "archive_boilerplate",
       "role": "archive_boilerplate",
       "ms_folio": "colorchecker",
-      "section": "archive_boilerplate"
+      "section": "archive_boilerplate",
+      "status": "non_content"
     },
     "0154": {
       "kind": "archive_boilerplate",
       "role": "archive_boilerplate",
       "ms_folio": "scala.millimetrica",
-      "section": "archive_boilerplate"
+      "section": "archive_boilerplate",
+      "status": "non_content"
     }
   }
 }
