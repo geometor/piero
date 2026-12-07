@@ -1,0 +1,12 @@
+Folio 0106 (f. 50v) — Editorial & Paleographic Notes
+====================================================
+
+- **Manuscript**: Biblioteca Apostolica Vaticana, Cod. Urb. lat. 632, f. 50v (scan ``0106``, 1600 x 2375 px).
+- **Section**: Continuation of Tractatus Quartus, Case 1 (72-faced polyhedron inscribed in a sphere): surface areas of the 24 triangular and 48 trapezoidal faces, transitioning to the pyramid altitude computation for the volume.
+- **Transcription Status**: ``transcription_blocked: true`` — verbatim Latin output triggered automated recitation filtering and was omitted per editorial policy.
+- **Marginalia**:
+  - Left margin (upper-middle): two stacked marginal insertions adding a missing radical cross-term for the ``CDEF`` trapezoidal surface-area calculation, keyed by vertical tick marks in the main text.
+  - Right margin (upper-middle): small cross mark ``+``.
+  - Left margin (lower): marginal insertion of a missing verb keyed to the ``OR`` remainder line.
+  - Right margin (lower): marginal label ``OG`` keyed to the ``OGR`` triangle side specification.
+- **Graphics**: None (text-only folio).

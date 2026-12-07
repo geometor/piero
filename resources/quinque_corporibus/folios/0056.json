@@ -1,0 +1,36 @@
+{
+  "folio": "0056",
+  "ms_folio": "f. 25v",
+  "section": "tractatus_2",
+  "role": "content",
+  "cases_started": ["V"],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0056.g1",
+      "file": "0056.g1.png",
+      "svg_file": "",
+      "bbox": [400, 1622, 455, 483],
+      "bbox_xyxy": [400, 1622, 855, 2105],
+      "type": "diagram",
+      "label": "Tetrahedron Axis from Edge radix 12 (Case IIII)",
+      "caption": "Red-ink diagram of regular tetrahedron in a sphere for Case IIII, annotated with edge radix 12 and axis radix 8.",
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0056.g2",
+      "file": "0056.g2.png",
+      "svg_file": "",
+      "bbox": [830, 1622, 450, 483],
+      "bbox_xyxy": [830, 1622, 1280, 2105],
+      "type": "diagram",
+      "label": "Tetrahedron Volume (Case V)",
+      "caption": "Red-ink diagram of regular tetrahedron in a sphere for Case V, annotated with edge radix 24, axis 4, and quadratura radix 192.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

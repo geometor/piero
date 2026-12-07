@@ -1,0 +1,36 @@
+{
+  "folio": "0039",
+  "ms_folio": "f. 17r",
+  "section": "tractatus_1",
+  "role": "content",
+  "cases_started": ["XXXVI", "XXXVII"],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0039.g1",
+      "file": "0039.g1.png",
+      "svg_file": "",
+      "bbox": [310, 1615, 470, 495],
+      "bbox_xyxy": [310, 1615, 780, 2110],
+      "type": "diagram",
+      "label": "Fig. 35 (Tr. I, Casus XXXV)",
+      "caption": "Regular pentagon AEbcd of side 4 inscribed in a circle (labeled 35), with altitude AF inscribed Rx(20 + Rx 320).",
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0039.g2",
+      "file": "0039.g2.png",
+      "svg_file": "",
+      "bbox": [775, 1615, 500, 495],
+      "bbox_xyxy": [775, 1615, 1275, 2110],
+      "type": "diagram",
+      "label": "Fig. 36 (Tr. I, Casus XXXVI)",
+      "caption": "Regular pentagon AEbcd of side 4 inscribed in a circle (labeled 36), with chord Eb = Rx 20 + 2 and perpendicular AF = Rx(10 - Rx 20).",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

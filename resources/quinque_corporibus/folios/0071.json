@@ -1,0 +1,23 @@
+{
+  "folio": "0071",
+  "ms_folio": "f. 33r",
+  "section": "tractatus_2",
+  "role": "content",
+  "cases_started": ["XXVIIII"],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0071.g1",
+      "file": "0071.g1.png",
+      "svg_file": "",
+      "bbox": [860, 1615, 515, 505],
+      "bbox_xyxy": [860, 1615, 1375, 2120],
+      "type": "diagram",
+      "label": "Dodecahedron of Edge 4 — Surface Area (Case XXVIIII)",
+      "caption": "Red-ink diagram of regular dodecahedron of edge 4 in a sphere for Case XXVIIII, annotated with 29, edges 4, and surface area radix(57600 + radix 2654208000).",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

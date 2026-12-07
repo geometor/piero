@@ -1,0 +1,13 @@
+- **Manuscript folio**: ``f. 45v``.
+- **Marginalia & scribal notes**:
+  - Rubricated initial ``R`` opens the solution to Case XIX (cube equal in volume to sphere of axis 7).
+  - Red Roman numerals ``· XX ·`` and ``· XXI ·`` in left margin open Cases XX (sphere equal in volume to cube of volume 64, citing Archimedes *De Spera et Chilindro* II.1) and XXI (equilateral cone equal in volume to sphere of axis 7; continues onto ``f. 46r``); rubricated initials ``S``, ``S``, ``S``, ``P``.
+  - Line 21 writes ``repperis`` (or ``repis`` with bar -> *reperias*/*reperis*); line 26 omits final ``t`` in ``reddi`` (normalized to ``reddit``).
+  - Partial red numerals ``· XX...`` and ``· XXI...`` beyond the right gutter belong to facing ``f. 46r`` (folio ``0097``).
+- **Diagrams**: Six pale red-ink diagrams in the left and lower margins:
+  - ``0096.g1.png`` (left margin, top): Circle for Case XIX (``19``, ``quadrato 179 2/3``, diameter ``7``).
+  - ``0096.g2.png`` (left margin, upper-middle): Square for Case XIX (``19``, ``Rx cuba de 179 2/3``).
+  - ``0096.g3.png`` (left margin, lower-middle): Square for Case XX (``20``, ``4``, ``quadrato 64``).
+  - ``0096.g4.png`` (bottom-left): Circle for Case XX (``20``, vertical diameter ``Rx cuba de 122 2/11``).
+  - ``0096.g5.png`` (bottom-center): Circle for Case XXI (``21``, ``quadrato 179 2/3``, ``7``).
+  - ``0096.g6.png`` (bottom-right): Equilateral cone/triangle for Case XXI (``21``, vertical axis ``Rx cuba de 514 1/2``).

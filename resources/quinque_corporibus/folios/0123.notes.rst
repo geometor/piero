@@ -1,0 +1,11 @@
+Folio 0123 (f. 59r) — Editorial & Paleographic Notes
+====================================================
+
+- **Manuscript**: Biblioteca Apostolica Vaticana, Cod. Urb. lat. 632, f. 59r (scan ``0123``, 1600 x 2358 px; modern ink foliation ``59`` in top-right margin).
+- **Section**: Continuation of Tractatus Quartus, Case **IX** (similarity scaling of the 4–6–8 triangle ``LMN`` into the unit-diameter circumcircle to obtain triangle ``ABC``, its three sides, three altitudes ``CK``, ``BI``, ``AH``, altitude feet, and three medians ``CF``, ``AD``, ``BE`` meeting at centroid ``G``).
+- **Textual & Mathematical Notes**:
+  - Circumdiameter squared of ``LMN``: :math:`68\frac{4}{15} = \frac{1024}{15}`; scaling factor for unit diameter is :math:`\frac{15}{1024}`.
+  - Sides of ``ABC`` are exact: :math:`AC^2 = \frac{15}{64}`, :math:`BC^2 = \frac{135}{256}`, :math:`AB^2 = \frac{60}{64}`.
+  - Altitudes ``BI`` (:math:`\frac{2025}{4096}`) and ``AH`` (:math:`\frac{225}{1024}`) are exact, whereas minor altitude ``CK`` has a computational slip (:math:`\frac{225}{4096}` instead of exact :math:`\frac{2025}{16384}`), which propagates consistently to :math:`AK^2 = \frac{15}{64} - \frac{225}{4096} = \frac{6615}{36864}` and to the area on ``f. 59v``. Note that all three foot-distance fractions are expressed with denominator multiplied by 9 (:math:`\frac{6615}{36864}`, :math:`\frac{135}{9216}`, :math:`\frac{1215}{36864}`).
+  - All three medians are exact: :math:`CF^2 = \frac{150}{1024}`, :math:`AD^2 = \frac{465}{1024}`, :math:`BE^2 = \frac{690}{1024}`.
+- **Diagram**: Red-ink triangle diagram in the lower margin (``0123.g1.png``), showing triangle ``A b c`` with interior altitude ``c K``, external altitude ``A h`` (to extended ``b c``), midpoints ``F``, ``d``, ``e``, and medians ``A d``, ``b e``, ``c F`` intersecting at centroid ``g``.

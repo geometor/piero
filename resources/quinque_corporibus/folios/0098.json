@@ -1,0 +1,23 @@
+{
+  "folio": "0098",
+  "ms_folio": "f. 46v",
+  "section": "tractatus_3",
+  "role": "content",
+  "cases_started": ["XXIIII", "XXV"],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0098.g1",
+      "file": "0098.g1.png",
+      "svg_file": "",
+      "bbox": [505, 1630, 540, 495],
+      "bbox_xyxy": [505, 1630, 1045, 2125],
+      "type": "diagram",
+      "label": "Case XXIIII — Sphere Cut by Chord of Length 9",
+      "caption": "Red-ink circle diagram for Case XXIIII (diameter 14, chord 9, labeled 24 and '7 m Rx 28 3/4').",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

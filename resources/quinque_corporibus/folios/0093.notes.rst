@@ -1,0 +1,6 @@
+- **Manuscript folio**: ``f. 44r`` (modern ink foliation ``44`` in top-right margin; small ``4`` at lower-right corner).
+- **Marginalia & scribal corrections**:
+  - Red Roman case numeral ``· XIII ·`` in left margin beside rubricated initial ``D`` (dodecahedron inscribed in icosahedron); rubricated initial ``H`` opens the solution.
+  - At line 10, a caret after ``48`` points to a right-margin addition ``plus Rx 1843 1/5 mtca sexdecies 48.`` (incorporated into the normalized text above).
+  - Arithmetic notes: at line 15, Piero writes ``2446117892 4/5`` (for ``2446118092 4/5``) and computes the exact reduced mixed quotient ``460 2654083/3317760`` from ``2446117892 4/5 / 5308416``; at line 21, he writes ``1243`` (omitting ``1/5`` and slipping ``8`` to ``2``) for ``1843 1/5``, yet obtains the exact product ``5308416`` (= ``2880 * 1843 1/5``).
+- **Diagram**: Red-ink circular projection of a regular icosahedron containing an inscribed dodecahedron (labeled ``13``) in the lower margin (``0093.g1.png``), annotated in Italian with ``Rx del rema.te de 72 tracto ne Rx 1036 4/5`` and ``Rx de la so.a che fa Rx 460 2654083/3317760 posta sopra 8 tracto ne Rx 320``.

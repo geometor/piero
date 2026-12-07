@@ -1,0 +1,76 @@
+{
+  "folio": "0095",
+  "ms_folio": "f. 45r",
+  "section": "tractatus_3",
+  "role": "content",
+  "cases_started": ["XVI", "XVII", "XVIII", "XIX"],
+  "verified_vision": true,
+  "transcription_blocked": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0095.g1",
+      "file": "0095.g1.png",
+      "svg_file": "",
+      "bbox": [1140, 745, 295, 320],
+      "bbox_xyxy": [1140, 745, 1435, 1065],
+      "type": "diagram",
+      "label": "Case XVII — Sphere Surface Circle (Superficies 154)",
+      "caption": "Pale red-ink marginal circle for Case XVII labeled 17 and 'Superficies 154'.",
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0095.g2",
+      "file": "0095.g2.png",
+      "svg_file": "",
+      "bbox": [1140, 1080, 295, 310],
+      "bbox_xyxy": [1140, 1080, 1435, 1390],
+      "type": "diagram",
+      "label": "Case XVII — Equivalent-Surface Cube Square",
+      "caption": "Pale red-ink marginal square for Case XVII labeled 17 and 'Rx de 25 2/3'.",
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g3",
+      "graphic_id": "0095.g3",
+      "file": "0095.g3.png",
+      "svg_file": "",
+      "bbox": [1140, 1410, 295, 335],
+      "bbox_xyxy": [1140, 1410, 1435, 1745],
+      "type": "diagram",
+      "label": "Case XVIII — Cube of Edge 4 (Surface 96, Volume 64)",
+      "caption": "Pale red-ink marginal square for Case XVIII labeled 4, 18, 'quadrato 64', and 'Superficies 96'.",
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g4",
+      "graphic_id": "0095.g4",
+      "file": "0095.g4.png",
+      "svg_file": "",
+      "bbox": [285, 1620, 440, 440],
+      "bbox_xyxy": [285, 1620, 725, 2060],
+      "type": "diagram",
+      "label": "Case XVI — Sphere Volume Diagram (Diameter 7, Volume 179 2/3)",
+      "caption": "Pale red-ink lower-left circle for Case XVI labeled 16, diameter 7, and 'quadratura 179 2/3'.",
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g5",
+      "graphic_id": "0095.g5",
+      "file": "0095.g5.png",
+      "svg_file": "",
+      "bbox": [720, 1655, 495, 455],
+      "bbox_xyxy": [720, 1655, 1215, 2110],
+      "type": "diagram",
+      "label": "Case XVIII — Sphere of Equivalent Surface (Axis radix 30 6/11)",
+      "caption": "Pale red-ink lower-right circle for Case XVIII labeled 18 with vertical diameter 'Rx de 30 6/11'.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

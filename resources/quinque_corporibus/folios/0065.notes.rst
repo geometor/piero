@@ -1,0 +1,14 @@
+Folio 30r (Cod. Urb. lat. 632, scan 0065). Completion of Case XVII; complete Cases XVIII and XVIIII; opening of Case XX.
+
+- **Transcription status**: Blocked by automated recitation/copyright filter during transcription; marked ``"transcription_blocked": true`` in ``0065.json`` for manual entry.
+- **Foliation**: Ink numeral ``30`` in the upper right margin.
+- **Rubrics and initials**:
+  - Red marginal numeral ``XVIII`` at line 7 with two-line red initial ``S`` (volume of cube of edge 4 = 64), followed by two-line red initial ``D`` at line 9.
+  - Red marginal numeral ``XVIIII`` at line 14 with two-line red initial ``C`` (edge of cube of volume 100 = :math:`\sqrt[3]{100}`), followed by two-line red initial ``F`` at line 16.
+  - Red marginal numeral ``XX`` at line 18 with two-line red initial ``C`` (diameter of sphere circumscribing a cube of volume 100), followed by two-line red initial ``H`` at line 20.
+- **Scribal notes**:
+  - Line 22 writes ``triplam`` (for ``tripla``); line 25–26 spells ``vigesies setties`` (for ``septies``).
+- **Diagrams**: Three red-ink cube diagrams along the lower margin:
+  - Left (``0065.g1.png``, Case XVII): isometric cube in sphere of diameter ``7``, labeled ``17`` and ``superficies 98``.
+  - Center (``0065.g2.png``, Case XVIII): oblique cube ``AbcdEFgh``, labeled ``18``, edge ``4``, and ``quadrato 64``.
+  - Right (``0065.g3.png``, Case XX): oblique cube ``AbcdEFgh``, labeled ``20``, edge ``radix cuba de 100``, and ``quadrato 100``.

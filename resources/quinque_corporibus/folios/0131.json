@@ -1,0 +1,36 @@
+{
+  "folio": "0131",
+  "ms_folio": "f. 63r",
+  "section": "tractatus_4",
+  "role": "content",
+  "cases_started": [],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0131.g1",
+      "file": "0131.g1.png",
+      "svg_file": "",
+      "bbox": [270, 1625, 525, 460],
+      "bbox_xyxy": [270, 1625, 795, 2085],
+      "type": "diagram",
+      "label": "Plan of Subdivided Square Pyramid Base BCDE (Tr. IV, Case XIIII, f. 63r)",
+      "caption": "Red-ink plan view of the 6x6 square pyramid base BCDE partitioned into corner squares BPLN and EOMR, rectangles LNQC and MODS, and central strip LPMR for exact volume decomposition.",
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0131.g2",
+      "file": "0131.g2.png",
+      "svg_file": "",
+      "bbox": [985, 1250, 485, 830],
+      "bbox_xyxy": [985, 1250, 1470, 2080],
+      "type": "diagram",
+      "label": "Vertical Elevation of Obliquely Cut Square Pyramid (Tr. IV, Case XIIII, f. 63r)",
+      "caption": "Tall red-ink vertical cross-section of the pyramid (apex A, height AF = 12) showing horizontal line GK = 4, perpendicular GL = 4, and oblique cutting line GC meeting axis AF at T.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

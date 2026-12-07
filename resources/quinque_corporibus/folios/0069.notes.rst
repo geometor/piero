@@ -1,0 +1,12 @@
+Folio 32r (Cod. Urb. lat. 632, scan 0069). Completion of Case XXVI; introduction to the dodecahedron (*De Corpore duodecim basium penthagonalium*); complete Case XXVII.
+
+- **Foliation**: Ink numeral ``32`` in the upper right margin; trimmed earlier ink numeral ``31`` at the bottom right corner.
+- **Illumination**: Three-line gold-and-white-vine illuminated initial ``C`` on a blue and red ground opening *De Corpore duodecim basium penthagonalium* (``0069.g1.png``).
+- **Rubrics and initials**:
+  - Red section heading *De Corpore duodecim basium penthagonalium* at line 4.
+  - Red marginal numeral ``.XXVII.`` at line 12 with two-line red initial ``D`` (*Dato duodecim*), followed by two-line red initial ``E`` (*Euclides in ultima*) at line 15.
+- **Marginalia and scribal notes**:
+  - Line 17: manuscript spells ``dudecim`` (omitted ``o`` for ``duodecim``), preserved verbatim.
+  - Lines 20–21: cossic markers appear above ``1`` (bar for *res*) and ``1`` (square for *census*).
+  - Lines 21–24 (right margin): autograph marginal addition ``// Deinde in se mtca .4. erit 16. equans .4. res et .1. censum //`` keyed into line 21 immediately before ``Dimidiatur res``, supplying the right-hand side of the quadratic equation :math:`4x + x^2 = 16`.
+- **Diagram**: Red-ink sphere enclosing a regular dodecahedron in projection at bottom right (``0069.g2.png``, Case XXVII), annotated with ``27``, edge ``4``, and vertical diameter ``radix de la soma de radix 2880 posta sopra 72`` (:math:`\sqrt{72 + \sqrt{2880}}`).

@@ -1,0 +1,16 @@
+Folio 0109 (f. 52r) — Editorial & Paleographic Notes
+====================================================
+
+- **Manuscript**: Biblioteca Apostolica Vaticana, Cod. Urb. lat. 632, f. 52r (scan ``0109``, 1600 x 2358 px).
+- **Foliation & Signatures**: Top-right Arabic folio number ``52``; bottom-right quire mark ``51`` (or ``5`` with stroke).
+- **Section**: Continuation of Tractatus Quartus, Case **II** (32-faced truncated icosahedron of 20 hexagons and 12 pentagons): circumradius of the pentagonal face, pyramid axes, surface areas of the 12 pentagons and 20 hexagons, and exact radical volumes of the hexagonal and pentagonal pyramids.
+- **Interlinear & Scribal Notes**:
+  - Line 7: ``axis`` inserted above the line between ``vis`` and ``pyramidis``. Both here and in l. 28, the mixed number :math:`84\frac{1}{20}` bears a horizontal cancellation/correction stroke across ``84 1/20``, though :math:`84\frac{1}{20}` is the exact mathematical value (:math:`(\frac{9\sqrt{5}}{2} - \frac{2\sqrt{5}}{5})^2 = \frac{1681}{20} = 84\frac{1}{20}`) used in l. 28 to compute ``10758400`` and ``13448000``.
+  - Lines 23–24: ``261700000`` appears verbatim twice (the exact product :math:`4800^2 \cdot 101\frac{1}{4}` is ``2332800000``).
+  - Line 26: ``1036800`` (scribal omission of one trailing zero for ``10368000``, cf. ll. 10, 19; the subsequent division by :math:`9^2 = 81` correctly yields ``128000``).
+  - Line 28: ``19800000`` appears verbatim (the exact product :math:`128000 \cdot (12\frac{1}{2})^2` is ``20000000``); the final term ``& R 13448000`` is tucked directly below the end of l. 28 to the right of the top of the diagram.
+- **Diagram & Vernacular Italian Inscriptions (``0109.g1.png``)**:
+  - Iconic red-ink orthographic drawing of the **truncated icosahedron** (32-faced Archimedean solid: 20 regular hexagons, 12 regular pentagons) circumscribed by a red circle, containing Piero's autograph vernacular Italian annotations written inside two faces:
+
+    - Upper-left pentagonal face: ``R de la soma / che fa R 500 / posta sopra .25.`` (area of one pentagon of side 2, :math:`\sqrt{25 + \sqrt{500}}`).
+    - Central hexagonal face: two faint upper lines (``Superfitie ... / in tuto ...``) above ``R de .108. & tute .20. / R 43200`` (area of one hexagon of side 2 is :math:`\sqrt{108}`, and all 20 hexagons total :math:`\sqrt{43200}`).

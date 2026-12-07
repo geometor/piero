@@ -1,0 +1,49 @@
+{
+  "folio": "0081",
+  "ms_folio": "f. 38r",
+  "section": "tractatus_3",
+  "role": "content",
+  "cases_started": ["I"],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0081.g1",
+      "file": "0081.g1.png",
+      "svg_file": "",
+      "bbox": [300, 410, 176, 172],
+      "bbox_xyxy": [300, 410, 476, 582],
+      "type": "plate",
+      "label": "Illuminated Initial N (Tractatus III)",
+      "caption": "Gold-leaf white-vine (bianchi girari) illuminated initial N opening Tractatus Tertius on f. 38r.",
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0081.g2",
+      "file": "0081.g2.png",
+      "svg_file": "",
+      "bbox": [235, 1602, 483, 420],
+      "bbox_xyxy": [235, 1602, 718, 2022],
+      "type": "diagram",
+      "label": "Case I — Octahedron Inscribed in Tetrahedron (Elevation)",
+      "caption": "Red-ink perspective elevation of regular tetrahedron ABCD with inscribed octahedron FGHIKL and altitude/axis points.",
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g3",
+      "graphic_id": "0081.g3",
+      "file": "0081.g3.png",
+      "svg_file": "",
+      "bbox": [714, 1602, 478, 413],
+      "bbox_xyxy": [714, 1602, 1192, 2015],
+      "type": "diagram",
+      "label": "Case I — Octahedron Inscribed in Tetrahedron (Plan)",
+      "caption": "Red-ink orthographic plan of tetrahedron with inscribed octahedron and circumscribing circle.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+- **Manuscript folio**: ``f. 40v``.
+- **Transcription status**: Blocked by automated recitation filter (``transcription_blocked: true`` in ``0086.json``).
+- **Structure & marginalia**: Completes Case IIII (lines 1–7, concluding with ``216 minus radicem 25920``, matching ``(radix 180 - 6)^2``), followed by the large central red-ink diagram of the icosahedron inscribed in cube ``1,2,3,4 / 11,12,13,14``, then opens Case V (cube inscribed in regular octahedron ``ABCDEF`` of edge 12; red marginal numeral ``· V ·``, rubricated initials ``S`` and ``H``).
+- **Diagram**: Large central red-ink perspective figure of the regular icosahedron inscribed in cube ``1, 2, 3, 4 / 11, 12, 13, 14`` with all 12 vertices and 6 face-center pairs labeled (``0086.g1.png``).

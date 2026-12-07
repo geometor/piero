@@ -1,0 +1,14 @@
+Folio 36r (Cod. Urb. lat. 632, scan 0077). Conclusion of Case XXXIII; complete Case XXXIIII (edge of a regular icosahedron of surface area 200 = :math:`\sqrt[4]{533\frac{1}{3}}`); opening and main body of Case XXXV (diameter of the sphere circumscribing an icosahedron of surface area 200).
+
+- **Transcription status**: Blocked by automated recitation/copyright filter during transcription; marked ``"transcription_blocked": true`` in ``0077.json`` for manual entry.
+- **Foliation and marginalia**: Ink numeral ``36`` in the upper right margin; small ink numerals ``3`` at the extreme right edge opposite lines 3 and 16.
+- **Rubrics and initials**:
+  - Red marginal numeral ``XXXIIII`` at line 3 with two-line red initial ``V`` (opening Case XXXIIII), followed by two-line red initial ``I`` at line 5.
+  - Red marginal numeral ``XXXV`` at line 16 with two-line red initial ``E`` (opening Case XXXV), followed by two-line red initial ``H`` at line 19.
+- **Scribal notes**:
+  - Line 3 writes ``supfici`` / ``est`` (omitting ``es`` from ``superficies``).
+  - Line 7 inserts superscript ``am`` above ``.11.`` (``11am primi``); line 20 inserts superscript ``am`` above ``XXXI.`` (``XXXIam secundi`` — note this cross-references the Case XXXII result for diameter from edge 4).
+  - Lines 22–24 write ``512400`` where Piero computes :math:`40^2 \cdot 320 = 512000` (omitting the cross-term factor of 2 in :math:`(40 + \sqrt{320})^2 = 1920 + \sqrt{2048000}`, and slipping a ``4`` into the hundreds place, corrected to ``512000`` on f. 36v line 1).
+- **Diagrams**:
+  - Bottom left (``0077.g1.png``, Case XXXIIII): Red-ink regular icosahedron in projection, annotated with ``34``, ``supficies .200``, and slanted edge inscription ``Rx de Rx 533 1/3`` (:math:`\sqrt[4]{533\frac{1}{3}}`).
+  - Bottom right (``0077.g2.png``, Case XXXV): Red-ink sphere enclosing a regular icosahedron in projection, annotated with ``35``, ``supficies .200``, and vernacular diameter formula (:math:`\sqrt[4]{4000 + \sqrt{2223958\frac{128}{379}}}`).

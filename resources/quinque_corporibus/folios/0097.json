@@ -1,0 +1,36 @@
+{
+  "folio": "0097",
+  "ms_folio": "f. 46r",
+  "section": "tractatus_3",
+  "role": "content",
+  "cases_started": ["XXII", "XXIII"],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0097.g1",
+      "file": "0097.g1.png",
+      "svg_file": "",
+      "bbox": [125, 1645, 585, 450],
+      "bbox_xyxy": [125, 1645, 710, 2095],
+      "type": "diagram",
+      "label": "Case XXII — Equilateral Cone (Axis 4) and Equivalent-Volume Sphere",
+      "caption": "Red-ink equilateral cone (labeled 22, axis 4) beside pale red-ink sphere circle annotated 'diametro Rx cuba de 42 7546/11319'.",
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0097.g2",
+      "file": "0097.g2.png",
+      "svg_file": "",
+      "bbox": [780, 1605, 510, 490],
+      "bbox_xyxy": [780, 1605, 1290, 2095],
+      "type": "diagram",
+      "label": "Case XXIII — Spherical Cap Surface Area (Diameter 14, Height 4)",
+      "caption": "Red-ink circle diagram for Case XXIII showing sphere of diameter 14 cut at height 4 with cap annotation 'Superficies 176'.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

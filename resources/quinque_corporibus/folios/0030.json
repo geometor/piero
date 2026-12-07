@@ -1,0 +1,37 @@
+{
+  "folio": "0030",
+  "ms_folio": "f. 12v",
+  "section": "tractatus_1",
+  "role": "content",
+  "cases_started": ["XXV"],
+  "verified_vision": true,
+  "transcription_blocked": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0030.g1",
+      "file": "0030.g1.png",
+      "svg_file": "",
+      "bbox": [370, 1640, 475, 480],
+      "bbox_xyxy": [370, 1640, 845, 2120],
+      "type": "diagram",
+      "label": "Fig. 24b (Tr. I, Casus XXIIII)",
+      "caption": "Square ABCD showing division by line EF (length Rx 40) cutting off one-third of the area, with remaining area 24.",
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0030.g2",
+      "file": "0030.g2.png",
+      "svg_file": "",
+      "bbox": [840, 1635, 480, 480],
+      "bbox_xyxy": [840, 1635, 1320, 2115],
+      "type": "diagram",
+      "label": "Fig. 25 (Tr. I, Casus XXV)",
+      "caption": "Square ABCD with diagonals intersecting at K and a line parallel to diagonal AD (length Rx 48, altitude Rx 12) cutting off one-third of the area.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

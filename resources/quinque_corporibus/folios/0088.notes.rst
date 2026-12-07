@@ -1,0 +1,7 @@
+- **Manuscript folio**: ``f. 41v``.
+- **Transcription status**: Blocked by automated recitation filter (``transcription_blocked: true`` in ``0088.json``).
+- **Structure & marginalia**: Three cases begin on this leaf, marked by red Roman numerals ``· VI ·``, ``· VII ·``, and ``· VIII ·`` in the left margin (with faint small Arabic numbers ``6`` and ``8`` further left):
+  - **Case VI**: Tetrahedron inscribed in regular octahedron of edge 12 (rubricated initials ``C`` and ``P``; yields edge ``radix (1728 minus radix 163552)`` — manuscript writes ``1728 minus radix 163552``).
+  - **Case VII**: Cube inscribed in regular dodecahedron of edge 4 (rubricated initials ``C`` and ``R``; uses cossic notation with horizontal bar over ``4`` for *res* and little square superscript over ``1`` for *census*, yielding cube edge ``radix 20 plus 2``).
+  - **Case VIII**: Opens with rubricated initial ``S`` (tetrahedron inscribed in regular dodecahedron of edge 4; continues onto ``f. 42r``).
+- **Diagrams**: Two red-ink diagrams in the lower margin: left (``0088.g1.png``) showing the octahedron-cube-tetrahedron configuration for Case VI (labeled ``A, E, h, l, k, d, b, m, o, F, n, c``); right (``0088.g2.png``) showing the regular dodecahedron with inscribed cube for Case VII, annotated with edge ``4`` and vernacular label ``lato cubo 2 piu Rx 20``.

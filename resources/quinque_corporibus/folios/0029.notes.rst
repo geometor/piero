@@ -1,0 +1,12 @@
+Editorial Notes — Folio 0029 (f. 12r)
+=====================================
+
+- **Manuscript foliation**: ``12`` in dark ink at the upper right margin.
+- **Marginalia**: Rubricated Roman case numeral ``XXIIII`` in the left margin beside the rubricated initial ``S`` (line 18).
+- **Scribal notes**:
+  - Line 8–9: ``cathetus`` (line 8) and ``cateti`` (line 9), preserving Piero's alternating spelling.
+  - Line 11: ``fac.`` expanded to ``facit``.
+  - Line 20: ``supficie`` with suspension mark expanded to ``superficie`` / ``superficiei`` (dative/genitive ``superficiei`` matching context).
+  - Line 27: ``eqs`` with macron expanded to ``equis`` (``equis portionibus``).
+- **Diagrams**:
+  - ``0029.g1``: Red-ink square ``ABCD`` (sides ``6``) with points ``E``, ``L`` on ``AB``, ``H``, ``M``, ``F`` on ``CD``, intersection ``K`` of ``EF`` and ``LM``, area label ``24``, and length label ``Rx 40`` along ``EF`` (illustrating Case XXIIII).

@@ -1,0 +1,10 @@
+Folio 27v (Cod. Urb. lat. 632, scan 0060). Completion of Case X and opening of Case XI.
+
+- **Rubrics and initials**:
+  - Small red dot above line 1 in the upper margin.
+  - Red marginal numeral ``.XI.`` at line 8 with two-line red initial ``Q`` (*Quadribasis*), followed by two-line red initial ``R`` (*Reperias*) at line 11.
+- **Scribal notes**:
+  - Line 3: manuscript writes ``786`` instead of ``784`` in ``186 616/786`` (corrected back to ``784`` on lines 4–5); preserved verbatim.
+  - Line 26: manuscript spells ``quadragitanonas`` (for ``quadragintanonas``, forty-ninths), preserved verbatim.
+  - Line 28: Piero's autograph arithmetic slip writes ``15 405161/1382976`` instead of the exact square of ``3 1071/1176`` (:math:`15\frac{406161}{1382976}`, off by 1000 in the numerator); preserved verbatim.
+- **Diagram**: Single red-ink scalene triangular pyramid ``Abcd`` in the lower margin (``0060.g1.png``, Case XI), without circumcircle or numerical labels.

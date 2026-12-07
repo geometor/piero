@@ -1,0 +1,9 @@
+et est 4. Ergo si cadat cathetus anguli A, cadet super basi CD eam partiens per equa in puncto F. Et quia AC equat AD, et quelibet est radix ipsius 20 additis 2, et per penultimam primi Euclidis habes quod AC potest quantum 2 linee AF et DF, que tenent angulum rectum, et sic AD potest quantum AF et DF. Ideo multiplicata AC, que radix ipsius 20 additis 2, cum radice ipsius 20 additis 2, cum radice ipsius 20 additis 2, reddit 24 addita radice ipsius 320. Unde demas multiplicationem CF, que est 2, qui in se multiplicata efficit 4, quem tolle de 24 addita radice ipsius 320, relinquetur 20 addita radice ipsius 320. Et radix sume que efficit radicem ipsius 320 posita super 20 est cathetus AF, que est perpendicularis que queritur.
+
+**XXXVI.** Si ab angulo penthagoni equilateri cuius latus est 4 demittitur perpendicularis super lineam tendentem sub angulum penthagonicum, queritur quanta sit ipsa perpendicularis.
+
+Est penthagonus ABCDE, et linea que subtenditur angulo penthagonico est BE. Et per precedentem habes quod est radix ipsius 20 additis 2, et fit triangulus ABE. Et ab angulo A cadit perpendicularis super BE in puncto F, et fiunt partes due equales. Partire igitur radicem ipsius 20 additis 2, erit radix ipsius 5 addito 1, que in se multiplicata facit 6 addita radice ipsius 20, quam auferas a ui lateris AB, que est 16, relinquetur 10 dempta radice ipsius 20. Ergo AF perpendicularis est radix eius quod super est de 10 educta radice de 20.
+
+**XXXVII.** Penthagoni equilateri ABCDE, cuius circuli diameter ubi est descriptus est 12, quanta sit eius superficies?
+
+Euclides in VIII XIII dicit quod latus sexanguli additum lateri decanguli efficiunt lineam diuisionem habentem

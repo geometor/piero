@@ -1,0 +1,23 @@
+{
+  "folio": "0135",
+  "ms_folio": "f. 65r",
+  "section": "tractatus_4",
+  "role": "content",
+  "cases_started": ["XV"],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0135.g1",
+      "file": "0135.g1.png",
+      "svg_file": "",
+      "bbox": [865, 1615, 545, 495],
+      "bbox_xyxy": [865, 1615, 1410, 2110],
+      "type": "diagram",
+      "label": "Bored Sphere Cross-Section Sketch (Tr. IV, Case XV, f. 65r)",
+      "caption": "Faint red-ink axial cross-section of a sphere of diameter 10 bored through by a cylinder of diameter 2, showing axis and chord points (b, A, e, 10, F).",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

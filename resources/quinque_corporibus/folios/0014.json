@@ -1,0 +1,24 @@
+{
+  "folio": "0014",
+  "ms_folio": "f. 4v",
+  "section": "tractatus_1",
+  "role": "content",
+  "cases_started": [],
+  "verified_vision": true,
+  "transcription_blocked": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0014.g1",
+      "file": "0014.g1.png",
+      "svg_file": "",
+      "bbox": [386, 1650, 730, 370],
+      "bbox_xyxy": [386, 1650, 1116, 2020],
+      "type": "diagram",
+      "label": "Scalene Triangle c-A-b with Perpendicular",
+      "caption": "Red-ink scalene triangle diagram with apex c, base vertices A and b, and dropped perpendicular in the lower margin of f. 4v.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

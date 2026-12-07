@@ -1,0 +1,23 @@
+{
+  "folio": "0137",
+  "ms_folio": "f. 66r",
+  "section": "tractatus_4",
+  "role": "content",
+  "cases_started": [],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0137.g1",
+      "file": "0137.g1.png",
+      "svg_file": "",
+      "bbox": [660, 1620, 515, 490],
+      "bbox_xyxy": [660, 1620, 1175, 2110],
+      "type": "diagram",
+      "label": "Longitudinal Cross-Section of Wine Barrel Veges (Tr. IV, Case XVI, f. 66r)",
+      "caption": "Red-ink diagram of a wine barrel (veges) of length 10 divided into four conical frusta at diameters EK = 8, DI = 9, CH = 10, BG = 9, AF = 8 and axial intervals 2, 3, 3, 2.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+- **Manuscript folio**: ``f. 39r`` (modern ink foliation ``39`` in top-right margin).
+- **Transcription status**: Blocked by automated recitation filter (``transcription_blocked: true`` in ``0083.json``).
+- **Structure & marginalia**: Completes Case III (octahedron in cube, rubricated initial ``C`` for the solution) and opens Case IIII (icosahedron inscribed in cube, marginal red numeral ``· IIII ·``, rubricated initials ``C`` and ``S``) using Renaissance cossic algebra (``res`` and ``census``).
+- **Diagram**: Red-ink perspective cube ``A b c d F g h i`` with inscribed octahedron in the lower margin (``0083.g1.png``), annotated with ``12`` and ``Rdz. 72``.

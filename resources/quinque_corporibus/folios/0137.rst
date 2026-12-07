@@ -1,0 +1,34 @@
+Facito sic. Multiplica fundum, qui est .2. in se, fit .4. Deinde
+multiplica illud quod est inter fundum et cacumen, quod est :math:`2\frac{2}{9}`.
+fit :math:`4\frac{76}{81}`. que simul iuncta extant :math:`8\frac{76}{81}`. Deinde multiplica .2. cum
+:math:`2\frac{2}{9}` fit :math:`4\frac{4}{9}`, iungas cum :math:`8\frac{76}{81}`. fit :math:`13\frac{31}{81}`. Divide per .3. devenit :math:`4\frac{112}{243}`.
+id est radix de :math:`4\frac{112}{243}`. quod in se multiplicatum, facit :math:`4\frac{112}{243}` quod tene menti
+Tu habes quod :math:`2\frac{2}{9}` in se multiplicatum facit :math:`4\frac{76}{81}`. Nunc multiplica :math:`2\frac{1}{4}` in se fit
+:math:`5\frac{1}{16}`, quod si iungatur cum :math:`4\frac{76}{81}`. conficit :math:`10\frac{1}{1296}`. Deinde multiplica :math:`2\frac{2}{9}`
+cum :math:`2\frac{1}{4}`, fit .5. iungas simul fit :math:`15\frac{1}{1296}`. Dividas per .3. devenit
+:math:`5\frac{1}{3888}`. id est radix de :math:`5\frac{1}{3888}`. quod in se multiplicatum facit :math:`5\frac{1}{3888}`. quod iungas
+cum superiori, quod est :math:`4\frac{112}{243}`, fit :math:`9\frac{1792}{3888}` [#f0137_1]_. quod multiplica per .11. et divide
+per .14. fiet :math:`7\frac{23600}{54432}`. Tanta erit dicta veges quadrata. Modus hic
+servari potest quando mensure abinvicem equaliter distent.
+
+Sed quando non equidistarent, huiusmodi agatur. Id est, po-
+natur, quod uterque fundus per dyametrum sit .8. brachiorum, et usque ad
+cacumen sit .10. Et anterior fundus habeat dyametrum .AF. et
+dyameter fundi posterioris sit EK. Et veges in longitudine sit .10.
+Et penes AF. per .2. brachia sit .BG. et sit .9. Et cacumen .CH. est .10.
+et tertium .DI. et est .9. quod dista [#f0137_2]_ ab EK. per .2. brachia. Nunc primo
+multiplica illam mensuram que est usque ad cacumen que est .CH. in se
+fit 100. Deinde multiplica .BG. que est .9. in se fit .81. iungas simul, fit
+181. Nunc multiplica .CH. cum BG. fit .90. iungas cum 181. fit .271. quod
+dividas per .3. devenit :math:`90\frac{1}{3}`. quod multiplica per .11. et divide per .14. devenit
+:math:`70\frac{41}{42}`. et hoc multiplica per .6. quod est a .BG. ad DI. fit :math:`428\frac{31}{42}` [#f0137_3]_. Et hoc
+reserva. Tu multiplicasti .BG. quod est .9. facit .91. [#f0137_4]_ Nunc multiplica fundum
+AF. qui est .8. in se, fit .64. iungas simul fit .145. Et multiplica .8. cum .9.
+fit .72. simul iungas fit .217. divide per .3. devenit :math:`72\frac{1}{3}`. quod multiplica
+per .11. et divide per .14. devenit :math:`56\frac{35}{42}`. quod multiplica per .4. quia a linea
+AF. ad lineam BG. sunt .2. Et a linea .DI. ad lineam EK. sunt .2.
+
+.. [#f0137_1] Scribal arithmetic slip in MS (`9 1792/3888`, dropping the :math:`\frac{1}{3888}` from :math:`5\frac{1}{3888} + 4\frac{112}{243} = 9\frac{1793}{3888}`); the subsequent multiplication by :math:`\frac{11}{14}` uses :math:`9\frac{1792}{3888}` to give :math:`7\frac{23600}{54432}` exactly.
+.. [#f0137_2] So MS (`dista`), for `distat` (cf. `diste` and `dista` on f. 66v).
+.. [#f0137_3] Scribal arithmetic slip in MS (`428 31/42`) for :math:`6 \times 70\frac{41}{42} = 425\frac{36}{42}`; this value :math:`428\frac{31}{42}` is carried forward on f. 66v to give :math:`656\frac{1}{14}`.
+.. [#f0137_4] Scribal slip in MS (`91`) for `81` (used accurately as `81` in the next line: :math:`81 + 64 = 145`).

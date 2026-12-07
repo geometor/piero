@@ -1,0 +1,11 @@
+Folio 37v (Cod. Urb. lat. 632, scan 0080). Concluding epilogue of *Tractatus Secundus*: comparative synthesis of all five regular Platonic solids inscribed in a single sphere of diameter 12 (following Euclid XIII.18).
+
+- **Transcription status**: Blocked by automated recitation/copyright filter during transcription; marked ``"transcription_blocked": true`` in ``0080.json`` for manual entry.
+- **Marginalia**: Small ink numeral ``8`` (or ``B``) at the top-left edge; red ``.I.`` peeking at the extreme right gutter from the facing leaf f. 38r (opening *Tractatus Tertius*).
+- **Rubrics and initials**:
+  - Two-line red initial ``C`` at line 1 opening the concluding comparative section (*Cum hactenus...*).
+  - Red pilcrow ``¶`` at line 4 with red line-filler flourish at the end of line 3, marking the construction for a sphere of diameter 12.
+- **Mathematical summary and scribal notes**:
+  - Lists the five edges inscribed in a single sphere of diameter 12: tetrahedron (:math:`\sqrt{96}`), cube (:math:`\sqrt{48}`), octahedron (:math:`\sqrt{72}`), dodecahedron (:math:`\sqrt{72 - \sqrt{2880}}`), and icosahedron (:math:`\sqrt{72 - \sqrt{1036\frac{4}{5}}}`).
+  - Line 7 writes ``4or`` (superscript ``or`` for ``quatuor``); line 18 writes ``descrip`` / ``descruptarum`` (for ``descriptarum``); line 19 writes ``XXam huius`` (with superscript ``am``, referencing the icosahedron-in-sphere construction of Case XXXI).
+- **Diagram**: Iconic red-ink Euclid XIII.18 master diagram at bottom left (``0080.g1.png``): semicircle on diameter :math:`AB = 12` with perpendicular :math:`FA = 12` and secant from :math:`F`, simultaneously exhibiting and labeling all five regular solid edges inside the same sphere in Italian vernacular: ``20 baxe``, ``quatro baxe triangulare``, ``oto baxe triangulare``, ``chubo``, and ``12 baxe``.

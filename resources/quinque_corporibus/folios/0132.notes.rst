@@ -1,0 +1,11 @@
+Folio 0132 (MS f. 63v) — Tractatus Quartus (Case XIIII continued)
+==================================================================
+
+- **Foliation**: Unnumbered verso of f. 63.
+- **Content**: Completes the first (prism-and-pyramid decomposition) method for the obliquely truncated square pyramid (lower portion ``BCDEGH = 64``, upper portion ``AGHCD = 80``, total ``144``), then introduces a second, generalizable method (``Nunc aliter, ut possimus dividere pyramides rotundas``) computing the perpendicular altitude ``TX`` onto the oblique cutting plane ``GHCD`` and the area of trapezoid ``GHCD`` (:math:`\sqrt{1025}`).
+- **Scribal observations**:
+  - Line 1: MS writes ``.HM. HO. ND. NS.`` where ``ND. NS.`` is a slip for ``HD. HS.``.
+  - Line 17: MS writes ``1025`` with superscript ``um`` (immediately glossed in lines 17–18 as ``id est ad millenos vigesimos quintos``), referring to the common denominator :math:`41 \times 25 = 1025`.
+  - Lines 19–28: Text narrows to the right half of the page to wrap cleanly around the tall red-ink triangle elevation diagram.
+- **Diagrams**:
+  - ``0132.g1`` (lower left): Tall red-ink vertical elevation ``ABC`` (apex ``A``, base ``B``–``L``–``F``–``C``) illustrating the second method: point ``g`` (``G``) on ``AB``, perpendicular ``GL``, oblique cut ``GC`` crossing axis ``AF`` at ``T`` (labeled ``T``/``V``), and altitude ``LV`` dropped from ``L`` onto ``GC``.

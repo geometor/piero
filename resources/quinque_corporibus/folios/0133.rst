@@ -1,0 +1,32 @@
+cum axe .TX. qui est :math:`56\frac{8}{41}`. fit .57600. et dividas per .3. redactum ad
+radicem quod est .9. provenit .6400. et radix 6400, que est 80. est AG. AC. AD
+AH. que est pars superior pyramidis. Et GBHECD. pars infe-
+rior, est residuum usque ad .144. quod est .64 pro ut primo. Et si py-
+ramis esset rotunda. Rotunda basem, que rotunda erit radix de
+:math:`632\frac{153}{196}` quam multiplica cum :math:`56\frac{8}{41}` fit :math:`35559\frac{9}{49}`, quem dividas per .9.
+proveniet radix de :math:`3951\frac{1}{49}`. ex quo tanta erit pars superior pyra-
+midis. Et illa inferior residuum, usque ad :math:`113\frac{1}{7}` numero. Et sic de-
+bet esse pars superior :math:`62\frac{6}{7}` et inferior :math:`50\frac{2}{7}`. Et pyramis .AGC.
+est equalis pyramidi .XGC. quia sunt super eandem basem, et in
+duas lineas paralelleas. ut per .XXXVII. primi Euclidis, licet dicat
+de superficiebus in XIX\ :sup:`a`. XI\ :sup:`i`. dicat de solidis.
+
+**XIIII.** [#f0133_1]_ Est quedam pyramis triangularis, cuius basis est .BCD. et
+BC. est 14. BD. 13. et CD. 15. Et suus axis .AE. est .16. In qua in-
+tercluditur quedam spera maioris quantitatis quam possit locari. Que-
+ritur de axe dicte spere, et de lateribus pyramidis.
+
+Tu habes pyramidem .AB. AC. AD. cuius basis est .BCD.
+et BC. est .14. BD. 13. et CD. 15. Super quam describas cir-
+culum tangentem quodlibet latus basis, et centrum sit .F. et erit
+AF. 16. qui est axis pyramidis, trahas ab .F. lineam perpendicula-
+rem super quodlibet latus basis, dividet BC. in puncto .E. Et BD.
+in puncto .G. et CD. in puncto .H. Erit FE. 4. et ita quecumque
+alia, quia dyameter circuli, qui describitur in tali base est .8. Fa-
+cias igitur lineam, que sit .8. KL. super quam facias triangulum, cuius ca-
+thetus sit .16. MN. dividens .KL. per equalia, in puncto .N. Postea
+lineas lineas .MK. ML. et sit triangulus .MKL. in quo descri-
+bas circulum contingentem quodlibet latus trianguli KL. in punc-
+to .N. et MK. in puncto .O. et ML. in puncto .P. et eius centrum sit
+
+.. [#f0133_1] Duplicate marginal Roman numeral ``·XIIII·`` in MS (Case XIIII already appeared on f. 62v; the next case on f. 65r is numbered ``·XV·``).

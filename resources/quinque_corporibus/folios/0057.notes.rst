@@ -1,0 +1,14 @@
+Folio 26r (Cod. Urb. lat. 632, scan 0057). Completion of Case V; complete Case VI; opening of Case VII.
+
+- **Transcription status**: Blocked by automated recitation/copyright filter during transcription batch; marked ``"transcription_blocked": true`` in ``0057.json`` for manual entry.
+- **Foliation**: Ink numeral ``26`` in the upper right margin.
+- **Rubrics and initials**:
+  - Red marginal numeral ``.VI.`` at line 2 with two-line red initial ``E`` (finding distance from sphere center to vertices of an equilateral tetrahedron of edge :math:`\sqrt{24}` and axis 4), followed by two-line red initial ``H`` at line 5.
+  - Red marginal numeral ``.VII.`` at line 20 with two-line red initial ``Q`` (finding edges of an equilateral tetrahedron of volume 100), followed by two-line red initial ``R`` at line 22.
+- **Scribal notes**:
+  - Line 1 repeats ``cuius`` from the end of f. 25v.
+  - Line 10 has a scribal slip ``AE 3`` (for ``AF 3``); line 12 spells ``baxis``; line 19 spells ``circunferentia``.
+  - Line 20 exhibits dittography (``est est``); line 23 shows an ink correction on ``quodlibet``; line 25 includes marginal ``sub`` (``sᵦ``) and interlinear ``in``; line 27 has a crossed-out ``.18.`` replaced by ``radix .18.``.
+- **Diagrams**: Two red-ink spheres with inscribed regular tetrahedra in the lower margin:
+  - Left (``0057.g1.png``, Case VI): tetrahedron annotated with ``6``, ``3``, ``4``, ``3``, ``i``, ``2``, ``radix 18``, ``e``, ``3``, ``g``.
+  - Right (``0057.g2.png``, Case VII): tetrahedron annotated with ``7``, ``100``, ``4``, ``e``, ``g``.

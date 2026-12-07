@@ -1,0 +1,13 @@
+Editorial Notes — Folio 0052 (f. 23v)
+=====================================
+
+- **Manuscript foliation**: Verso of f. 23 (Cod. Urb. lat. 632, scan ``0052``, 1600 x 2375 px); final folio of *Tractatus Primus* (facing the illuminated opening of *Tractatus Secundus* on f. 24r, ``0053``).
+- **Content**: Lines 1–11 conclude the final proposition of *Tractatus Primus* (Case LVI / MS marginal numeral ``.LVII.`` on f. 23r): finding the area of a circular segment cutting off one-third of the circumference of a circle of diameter 7, followed by the centered geometric diagram and blank lower half of the verso.
+- **Scribal & mathematical notes**:
+  - Line 1 spells ``catetus`` (without ``h``); line 3 spells ``catheti`` (with ``h``) and ``sexquitertia``.
+  - Line 6 uses ``vtz`` (expanded to ``videlicet``).
+  - Line 7 writes ``Sūmas`` (normalized to ``Sumas``).
+  - Lines 8 & 11: Exact triangle area squared is :math:`27\frac{9}{16} \times 9\frac{3}{16} = 253\frac{59}{256}`; when dividing by :math:`3^2 = 9`, :math:`253 \div 9 = 28` remainder ``1``, so the exact quotient is :math:`28\frac{315}{2304} = 28\frac{35}{256}`. Piero drops the remainder ``1`` and writes ``28 59/2304`` on lines 8 and 11 as well as in the diagram below (preserved diplomatically).
+  - Line 11 closes *Tractatus Primus* with a decorative scribal flourish after ``28 59/2304.``.
+- **Diagrams**:
+  - ``0052.g1``: Centered red-ink circle with inscribed inverted equilateral triangle, vertical diameter, upper horizontal chord ``A ... b`` (drawn twice as parallel adjustment strokes) cutting off one-third of the circumference, faint interior figure numeral ``56`` (possibly overwritten/faint ``55``), and segment area label ``12 5/6 m Rx 28 59/2304``.

@@ -1,0 +1,23 @@
+{
+  "folio": "0079",
+  "ms_folio": "f. 37r",
+  "section": "tractatus_2",
+  "role": "content",
+  "cases_started": ["XXXVII"],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0079.g1",
+      "file": "0079.g1.png",
+      "svg_file": "",
+      "bbox": [845, 1630, 590, 485],
+      "bbox_xyxy": [845, 1630, 1435, 2115],
+      "type": "diagram",
+      "label": "Icosahedron of Volume 400 in a Sphere (Case XXXVII)",
+      "caption": "Faint red-ink diagram of regular icosahedron of volume 400 in a sphere for Case XXXVII on f. 37r, annotated with edge sixth-root radical formula.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

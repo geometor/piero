@@ -1,0 +1,13 @@
+Editorial Notes — Folio 0028 (f. 11v)
+=====================================
+
+- **Manuscript foliation**: Verso of leaf 11 (unnumbered; ``11`` on recto ``0027``).
+- **Transcription status**: Verbatim Latin transcription triggered an automated content/recitation filter and was recorded as ``"transcription_blocked": true`` in ``0028.json``.
+- **Structure & content**:
+  - Top block (lines 1–7) concludes the square problem from ``f. 11r`` (cube root of ``125000`` gives ``50``, yielding side ``Rx 50`` and diagonal ``10``).
+  - Red rubric heading (line 8) introduces the subsection on dividing a square surface by straight lines, followed by an illuminated blue-and-gold initial ``C`` (lines 9–11).
+  - Problem statement (lines 12–15, large red initial ``P``) asks for the length of a bisecting line ``EF`` across a square ``ABCD`` (side ``6``) starting 1 ulna from ``A``, and the distance of ``F`` from corners ``C`` and ``D``.
+  - Solution block (lines 16–28, large red initial ``H``) constructs diagonals ``AD`` and ``BC`` meeting at ``K`` and draws ``EF`` through ``K``; continues onto ``f. 12r`` (folio ``0029``).
+- **Marginalia**: No rubricated Roman case number appears on ``f. 11v`` itself (``XX`` on the facing recto ``f. 12r`` is partially visible across the right gutter).
+- **Diagrams**:
+  - ``0028.g1``: Red-ink square ``ABCD`` (sides ``6``) with diagonals ``AD``, ``BC`` intersecting at ``K``, and bisecting line ``EF`` (`AE = 1`, `EB = 5`, `CF = 5`, `FD = 1`, `EF = Rx 52`).

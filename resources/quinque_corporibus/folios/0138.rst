@@ -1,0 +1,36 @@
+que sunt .4. Igitur quater :math:`56\frac{35}{42}`. facit :math:`227\frac{1}{3}`. Iungas cum :math:`428\frac{31}{42}`
+quod observasti, fiet :math:`656\frac{1}{14}`. Tanta est dicta veges quadrata. id est
+:math:`656\frac{1}{14}`. quod propositum fuerat.
+
+**XVII.** Cum non numquam accidat mensuranda esse corpora irre-
+gularia, quorum quadratura per lineas haberi non potest.
+ut de statuis marmoreis eneis ligneisque in figura personarum
+animalium ceterarumque rerum materialiter existentibus, Ad huius-
+modi quadranda corpora, hunc modum servandum fore, videlicet
+
+Ponatur quod scire velis de statua hominis nudi quanta
+sit. que in longitudine sit .3. brachiorum, et bene
+proportionata. Conficias vas ex ligno, aut ex alia re lon-
+gum per brachia :math:`3\frac{1}{4}` et latum :math:`1\frac{1}{2}` et altum .1. quod sit qua-
+dratum, id est habeat angulos rectos et bene clausum, quod ex
+eo aque non labatur quicquid. deinde colloca illud in loco bene
+plano, quod stet ad amusim. Postea infunde in ipsum tantum
+aque, quod diste [#f0138_1]_ a superiori superficie per tertiam partem ipsius.
+Deinde signa eam partem vasis, que a summitate aque tan-
+gitur. Postea intus ponas statuam quam vis metiri, et
+sinas aquam quietam stare. Deinde videas quantum crevit
+et facias aliud signum ad summitatem aque de directo supra
+primum deinde extrahe statuam. Et mensura quantum dista [#f0138_2]_ se-
+cundum signum a primo. Ponatur quod sit :math:`\frac{1}{4}`. Nunc multiplica lon-
+gitudinem vasis que est :math:`3\frac{1}{4}` cum latitudine, que est :math:`1\frac{1}{2}`
+fit :math:`4\frac{7}{8}`. quod multiplica per :math:`\frac{1}{4}`, sicut crevit aqua, fit :math:`1\frac{7}{32}`. Tan-
+ta est est [#f0138_3]_ quadrata dicta statua. et hunc modum in mensu-
+randis huiusmodi corporibus.
+
+Est quidam triangulus .ABC. cuius basis .BC. est
+14. supra quam collocatus quidam circulus perfectus,
+cuius dyameter est .8. brachiorum. Et punctus contactus est
+
+.. [#f0138_1] So MS (`diste`), for `distet`.
+.. [#f0138_2] So MS (`dista`), for `distat` (cf. f. 66r line 18).
+.. [#f0138_3] Dittography in MS (`est est`).

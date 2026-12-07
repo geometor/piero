@@ -1,0 +1,31 @@
+Q. Et a puncto .P. transeuntem per .Q. ducas lineam PR. Po-
+stea ducas lineam a puncto .L. transeuntem per .K. usque ad .R.
+dico, quod PR. est 16. et cadit perpendiculariter super .ML. quia
+transit per centrum circuli, et terminat in contactu linee
+ML. per XVII\ :sup:`am`. III\ :sup:`ii`. Euclidis. Et PL. est .4. quia est equalis
+ad .LN. Et illa proportio est ab .RP., ad PL. que est ab
+RN., ad NQ. Videas quanta sit linea .RL. qua [#f0134_1]_ scis posse
+tantum, quantum possunt due linee .RP. et PL. RP. est 16
+potest .256. et PL est .4. potest .16. simul iuncta faciunt .272.
+detractis NL. que sunt .4. Et superius dictum est, eam esse
+proportionem ab RP. quod est 16. ad PL. quod est .4. que est
+ab RN. que est radix de 272. detractis .4. ad NQ. Ideo dicas. Si
+16. quod est .RF. [#f0134_2]_ dat .4. quod erit PL. quid dabit radix de 272 de-
+tractis .4. quod est RN. Multiplica radix de .272 per 4. redactum ad radicem facit
+4352, quem dividas per 16 redactum ad radicem provenit radix de .17. Postea
+multiplica .4. cum .4 minus, fit .16. divide per .16. provenit .1. minus
+Tantum est .QN. id est radix de 17. detracto .1. numero. qui est semidy-
+ameter spere. Et totus axis est radix de
+68. minus .2. numero. Et sic habes quod axis
+que erit in pyramide .ABCD. cuius
+basis BCD. unum latus est .14. et
+aliud .13. et aliud .15. est radix
+de 68. minus .2. Et latus
+AB. pyramidis potest quan-
+tum possunt due li-
+nee .AF et BF. et
+BF. potest quantum
+FE. et BE.
+
+.. [#f0134_1] So MS (`qua`, without nasal macron), for `quam`.
+.. [#f0134_2] So MS (`RF`), a scribal slip for `RP`.

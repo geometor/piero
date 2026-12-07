@@ -1,0 +1,16 @@
+est 12 quintam partem, quantum superficiei auferet?
+
+Per ultimam penthagonorum habes quod circuli cuius diameter est 12, uis superficiei penthagoni quem circunscribit est :math:`5062\frac{1}{2}`, cui addita radice :math:`5125781\frac{1}{4}` [#f0051_1]_. Cuius cape :math:`\frac{1}{5}`, id est partiare :math:`5062\frac{1}{2}` per uim 5, que est 25, eueniet :math:`202\frac{1}{2}`. Nunc reducas 25 ad radicem, fiet 625, quo partire hunc :math:`5125781\frac{1}{4}`, eueniet radix :math:`8201\frac{1}{4}`. Et habes per :math:`\frac{1}{5}` :math:`202\frac{1}{2}` et radicem ipsius :math:`8201\frac{1}{4}`. Nunc uide quanta sit quinta pars superficiei circuli cuius diameter est 12, que tota est :math:`113\frac{1}{7}`. Cape :math:`\frac{1}{5}`, que :math:`22\frac{22}{25}` [#f0051_2]_. Vnde demas radicem summe que est radix :math:`8201\frac{1}{4}` supposita :math:`202\frac{1}{2}`. Igitur linea que aufert :math:`\frac{1}{5}` de circunferentia, aufert de superficie :math:`22\frac{23}{25}` dempta radice summe que facit radicem :math:`8201\frac{1}{4}` supposita :math:`202\frac{1}{2}`, quod querebatur.
+
+**LV.** Si de circunferentia circuli cuius diameter est 7 quarta pars recidatur per lineam rectam, quantum superficiei auferatur? Querendum est.
+
+Per primam ottogoni habes quod maioris quadrati quod fieri possit in circulo cuius diameter est 7 latus est radix :math:`24\frac{1}{2}`, quod in se multiplicatus reddit :math:`24\frac{1}{2}` [#f0051_3]_. Demas de superficie circuli que est :math:`38\frac{1}{2}`, relinquetur 14. Partire per 4, contingent :math:`3\frac{1}{2}`. Et :math:`3\frac{1}{2}` demas de superficie eiusmodi circuli linea que secat :math:`\frac{1}{4}` de circunferentia.
+
+**LVI.** Circuli cuius diameter est 7, si de circunferentia pars tertia auferatur, quantum superficiei tolletur?
+
+Si in circulo triangulum effeceris equilaterum ac cum suis angulis circunferentiam contingentem, is diuidet circunferentiam in partes tres easque equales [#f0051_4]_. Sit is triangulus ABC. Habes per primam exagoni quod cathetus est :math:`\frac{3}{4}`
+
+.. [#f0051_1] The rubricator erroneously placed the marginal numeral ``.LV.`` beside the proof initial ``P`` at line 2 (actually the solution to Case LIIII, begun at f. 22v line 28, matching diagram ``54`` below).
+.. [#f0051_2] MS reads ``22 22/25`` at line 10 (and ``22 23/25`` at line 12, ``22 22/25`` in Fig. 54); the exact quotient :math:`113\frac{1}{7} \div 5` is :math:`22\frac{22}{35}`.
+.. [#f0051_3] The rubricator placed ``.LVI.`` beside this proof initial ``P`` at line 17 rather than beside the enunciation ``S`` at line 14 (matching Piero's diagram ``55`` below).
+.. [#f0051_4] The rubricator placed ``.LVII.`` beside this proof initial ``S`` at line 25 rather than beside the enunciation ``C`` at line 23 (matching diagram ``56`` on f. 23v).

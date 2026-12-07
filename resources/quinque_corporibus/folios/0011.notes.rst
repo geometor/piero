@@ -1,0 +1,12 @@
+Folio 3r — Scalene Triangle Cathetus Calculations (Tractatus Primus)
+====================================================================
+
+- **Manuscript**: Biblioteca Apostolica Vaticana, Cod. Urb. lat. 632, ``f. 3r`` (scan ``0011``, 1600 x 2358 px)
+- **Foliation & Layout**:
+  - Faint ink foliation numeral ``3`` in the upper-right margin.
+  - 29 lines of continuous body text continuing the 13–14–15 scalene triangle altitude calculations from ``f. 2v`` (``0010``) onto ``f. 3v`` (``0012``), including mixed-fraction arithmetic (:math:`6\frac{3}{5}`, :math:`43\frac{14}{25}`, :math:`125\frac{11}{25}`, :math:`11\frac{1}{5}`). No rubricated initials or marginal case numerals on this folio.
+- **Diagrams**:
+  - Lower margin contains a faint preparatory ink/leadpoint scalene triangle diagram (cropped as ``0011.g1.png``) with visible base vertex labels ``b``, ``d``, ``c`` and interior/side numerals ``12`` and ``13``.
+- **Scribal Notes**:
+  - Line 2 contains a minor scribal transposition (``169`` written where ``196`` is mathematically intended in ``196 + 169 = 365``).
+  - Full-folio transcription deferred (``transcription_blocked: true``) due to an automated recitation filter on the folio output; diagram crop ``0011.g1.png`` is saved and verified.

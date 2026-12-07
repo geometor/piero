@@ -1,0 +1,23 @@
+{
+  "folio": "0019",
+  "ms_folio": "f. 7r",
+  "section": "tractatus_1",
+  "role": "content",
+  "cases_started": [],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0019.g1",
+      "file": "0019.g1.png",
+      "svg_file": "",
+      "bbox": [306, 1595, 549, 496],
+      "bbox_xyxy": [306, 1595, 855, 2091],
+      "type": "diagram",
+      "label": "Triangle A-b-c with Parallel Cut F-g and Cathetus A-d",
+      "caption": "Red-ink triangle A b c with vertical altitude A d and parallel dividing line F g in the lower margin of f. 7r.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "folio": "0104",
+  "ms_folio": "f. 49v",
+  "section": "tractatus_4",
+  "role": "content",
+  "cases_started": [
+    "case_unnumbered"
+  ],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0104.g1",
+      "file": "0104.g1.png",
+      "svg_file": "",
+      "bbox": [
+        430,
+        340,
+        210,
+        185
+      ],
+      "bbox_xyxy": [
+        430,
+        340,
+        640,
+        525
+      ],
+      "type": "plate",
+      "label": "Illuminated Initial C (Tractatus IV)",
+      "caption": "Gold-and-white-vine (bianchi girari) illuminated initial C opening Tractatus Quartus (De Corporibus irregularibus), f. 49v.",
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0104.g2",
+      "file": "0104.g2.png",
+      "svg_file": "",
+      "bbox": [
+        595,
+        1632,
+        545,
+        483
+      ],
+      "bbox_xyxy": [
+        595,
+        1632,
+        1140,
+        2115
+      ],
+      "type": "diagram",
+      "label": "Twelve-Divided Great Circle AEFBHIDKLCMN",
+      "caption": "Red-ink construction of the 12-divided meridian circle AEFBHIDKLCMN with center G and diameter AD = 8 for the 72-faced polyhedron, f. 49v.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

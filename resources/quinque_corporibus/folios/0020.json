@@ -1,0 +1,23 @@
+{
+  "folio": "0020",
+  "ms_folio": "f. 7v",
+  "section": "tractatus_1",
+  "role": "content",
+  "cases_started": [],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0020.g1",
+      "file": "0020.g1.png",
+      "svg_file": "",
+      "bbox": [370, 1595, 619, 499],
+      "bbox_xyxy": [370, 1595, 989, 2094],
+      "type": "diagram",
+      "label": "Triangle A-b-c (15, 13, 14) with Parallel Cut F-g",
+      "caption": "Red-ink triangle A b c with sides 15, 13, 14, vertical altitude A d, and parallel line F g in the lower margin of f. 7v.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

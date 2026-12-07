@@ -1,0 +1,15 @@
+Folio 8r — Parallel Cut Length 8 Completion & Oblique Area-Bisecting Cut E.F.
+=============================================================================
+
+- **Manuscript**: Biblioteca Apostolica Vaticana, Cod. Urb. lat. 632, ``f. 8r`` (scan ``0021``, 1600 x 2358 px)
+- **Foliation & Rubrication**:
+  - Ink foliation numeral ``8`` in the upper-right margin.
+  - Lines 1–10 conclude the parallel-cut-of-length-8 problem from ``f. 7v`` (``0020``), obtaining sub-altitude :math:`6\frac{6}{7}` and area removed :math:`27\frac{3}{7}`, followed by the remark on dividing a triangle by a cevian from a vertex.
+  - Line 11: two-line red initial ``E`` introduces the oblique-cut bisection problem from point ``E`` on side ``A.B.`` (3 *ulnae* from ``A``) across to ``F`` on ``B.C.``
+  - Line 17: two-line red initial ``H`` opens the worked solution finding :math:`B.F. = 8\frac{3}{4}` and computing :math:`E.F.` via the altitude of ``E.B.F.`` (:math:`9\frac{3}{5}`), continuing onto ``f. 8v`` (``0022``).
+- **Diagrams**:
+  - Lower margin contains two side-by-side red-ink diagrams of triangle ``A b c`` (``15``, ``13``, ``14``) with vertical altitude ``A d`` and horizontal parallel line ``F g`` (cropped as ``0021.g1.png`` and ``0021.g2.png``).
+- **Scribal Notes**:
+  - Line 12: ``catetus`` (without ``h``); line 13: ``ulnas`` preserved diplomatically.
+  - Line 21: manuscript writes ``quo est 15`` (for *qui/quod est 15*) and ``B.C. qui est 12`` (scribal slip for ``B.E.``, which was just stated as 12 on line 19).
+  - Line 28: ``dimittitur`` (for *demittitur*).

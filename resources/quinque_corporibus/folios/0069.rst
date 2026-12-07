@@ -1,0 +1,9 @@
+partire per :math:`57\frac{1}{6}`, evenient 2400. Et radix cuba huius 2400 est diameter spere, que ottobasim circunscribit, quadraturam habentem quantitatem 400.
+
+.. rubric:: De corpore duodecim basium penthagonalium.
+
+Corpus duodecim basium penthagonalium est quartum eorum regularium, quod spera circunscribit, duodecimque habens bases, quarum quelibet penthagona est. Dividique potest in triangulos 60. Et superficiem suam habemus a lateribus basium, et a linea que tenditur sub angulo penthagonico unius basis, et a diametro circuli, qui basim circunscribit. Et ita per illa, et per diametrum spere habetur quadratura.
+
+**XXVII.** Dato duodecim basium corpore penthagonico, cuius cuiuslibet basis latus est 4. De diametro spere, que eum continet, investigandum est.
+
+Euclides in ultima XIII dicit quod latus cubi in spera descriptum, ac in proportione divisum, que habeat medium et duo extrema, maior pars est latus dudecim basii penthagonici. Et non habemus latus cubi, nec spere diametrum, sed maiorem lateris partem cubi, qui est 4. Et latus duodecim basii. Ideo dic, quod latus cubi sit 4 et 1 res. Multiplica semel 1 rem cum 4 et 1 re, reddit 4 res et 1 censum. Deinde in se multiplica 4, erit 16, equans 4 res et 1 censum. Dimidiatur res, erunt 2, multiplicate in se fient 4, pone super numerum 16, fient 20. Et radix 20 deductis 2 valet res, que iuncte cum 4 efficit radicem 20 additis 2. Multiplica in se, fiet 24 addita radice 320. Multiplica per 3, erit 72 addita radice 2880. Itaque dic quod vis diametri spere, que circunscribit corpus XII basium penthagonicum sit 72 addita radice 2880, quando latus corporis duodecim basium est 4.

@@ -1,0 +1,6 @@
+- **Manuscript folio**: ``f. 43r`` (modern ink foliation ``43`` in top-right margin).
+- **Marginalia & scribal slips**:
+  - Red marginal Roman numeral ``· XI ·`` opens Case XI (cube inscribed in icosahedron); rubricated initials ``C`` and ``H``.
+  - Line 4 writes ``addata`` for *addita*; line 13 writes ``ad icem`` (haplography for *ad radicem*, expanded to ``ad radicem``).
+  - Line 12 writes ``1484 4/5`` and line 17 writes ``1584 4/5`` as digit transpositions for ``1548 4/5``, yet Piero's products (``8028979 1/5`` and ``1605795 21/25``) and quotients (``387 5184/25920`` and ``77 228096/518400``) are computed with the exact value ``1548 4/5``.
+- **Diagram**: Red-ink circular projection of a regular dodecahedron containing an inscribed icosahedron (Case X, labeled ``10`` at center and ``4`` on edges) in the lower margin (``0091.g1.png``), annotated above in Italian with ``Rx de la soma cha fa 20 piu Rx 387 5184/25920 a sotracto ne Rx 80 et Rx 77 228096/518400``.

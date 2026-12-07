@@ -1,0 +1,15 @@
+Folio 0137 (MS f. 66r) — Tractatus Quartus (Case XVI continued)
+================================================================
+
+- **Foliation**: Arabic numeral ``66`` in the upper-right margin; faint later/alternate numeral ``67`` in the bottom-right corner.
+- **Structure**:
+  - Line 1 begins the solution of Case XVI (wine barrel / *veges* with equally spaced cross-sections: ends 2, intermediate :math:`2\frac{2}{9}`, bung :math:`2\frac{1}{4}`, length 2) with a two-line rubricated red initial ``F`` (``Facito sic.``).
+  - Line 13 opens a second subsection with a rubricated red pilcrow (``¶``) for barrels whose cross-sectional measurements are unevenly spaced (diameters ``AF = 8``, ``BG = 9``, ``CH = 10``, ``DI = 9``, ``EK = 8`` at axial distances ``2``, ``3``, ``3``, ``2``).
+- **Scribal observations**:
+  - Line 10: Piero computes :math:`4\frac{112}{243} + 5\frac{1}{3888}` as :math:`9\frac{1792}{3888}` (omitting the :math:`\frac{1}{3888}`), then accurately computes :math:`9\frac{1792}{3888} \times \frac{11}{14} = 7\frac{23600}{54432}` in line 11.
+  - Line 18: MS writes ``dista`` (Italianate form for ``distat``).
+  - Line 23: MS writes ``428 31/42`` for :math:`6 \times 70\frac{41}{42}` (exact :math:`425\frac{36}{42}`), and carries ``428 31/42`` onto f. 66v.
+  - Line 24: MS writes ``facit .91.`` (slip for ``81``, immediately summed correctly as :math:`81 + 64 = 145` on line 25).
+  - Left margin edge shows faint ink offset from the right-margin addition ``242750 34/49`` on facing verso f. 65v (folio 0136); right margin shows red show-through from ``·XVII·`` on verso f. 66v.
+- **Diagrams**:
+  - ``0137.g1`` (bottom center-right): Red-ink longitudinal cross-section of the wine barrel (*veges*) with five vertical chords ``EK = 8``, ``DI = 9``, ``CH = 10``, ``BG = 9``, ``AF = 8`` (labeled ``E``, ``d``, ``c``, ``b``, ``A`` above and ``K``, ``I``, ``h``, ``g``, ``F`` below) and axial intervals ``2``, ``3``, ``3``, ``2`` along the horizontal axis of total length ``10``.

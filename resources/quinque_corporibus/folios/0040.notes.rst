@@ -1,0 +1,13 @@
+Editorial Notes — Folio 0040 (f. 17v)
+=====================================
+
+- **Manuscript foliation**: Verso of leaf 17 (unnumbered; ``17`` on recto ``0039``).
+- **Marginalia**: No rubricated case numerals (continues Case XXXVII from ``f. 17r`` onto ``f. 18r``).
+- **Scribal notes**:
+  - Line 2, 5, 22: Euclid citations written with ordinal/genitive superscripts (``.viiii.a .xiii.i``, ``.x.a .xiii.i``, ``.viiii.a .xiiii.i`` — Campanus numbering).
+  - Line 11: Algebraic *censo* square superscript above ``1`` and horizontal *res* bars over linear coefficients (lines 8, 10–12).
+  - Line 17: MS writes ``64`` (scribal slip for ``54``, since :math:`(\sqrt{45}-3)^2 = 54 - \sqrt{1620}`; Piero immediately uses ``54 + 36 = 90`` in line 19).
+  - Lines 22–23: Dittography ``ubi / ubi`` across the line break.
+  - Line 28: MS writes :math:`5042\frac{1}{2}` (arithmetic slip for :math:`56\frac{1}{4} \times 90 = 5062\frac{1}{2}`, repeated in the diagram caption).
+- **Diagrams**:
+  - ``0040.g1``: Red-ink regular pentagon ``A, E, b, c, d`` inscribed in a circle (labeled ``37``), with Italian inscription inside: ``superficie / Rx de la soma che fa Rx de 5125781 1/4 posta sopra 5042 1/2`` (Case XXXVII).

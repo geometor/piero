@@ -1,0 +1,37 @@
+{
+  "folio": "0074",
+  "ms_folio": "f. 34v",
+  "section": "tractatus_2",
+  "role": "content",
+  "cases_started": ["XXXI"],
+  "verified_vision": true,
+  "transcription_blocked": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0074.g1",
+      "file": "0074.g1.png",
+      "svg_file": "",
+      "bbox": [425, 710, 163, 170],
+      "bbox_xyxy": [425, 710, 588, 880],
+      "type": "plate",
+      "label": "Illuminated Initial Q (De Corpore Viginti Basium)",
+      "caption": "Gold-and-white-vine illuminated initial Q opening the section De corpore XX basium triangularium on f. 34v.",
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0074.g2",
+      "file": "0074.g2.png",
+      "svg_file": "",
+      "bbox": [215, 1415, 565, 620],
+      "bbox_xyxy": [215, 1415, 780, 2035],
+      "type": "diagram",
+      "label": "Euclid XIII.18 Semicircle Construction for the Icosahedron (Case XXXI)",
+      "caption": "Red-ink semicircle and right-triangle construction AFD / AEB with altitude EC for Case XXXI on f. 34v, annotated with 31, diameter 12, and radical lengths.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

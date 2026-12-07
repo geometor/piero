@@ -1,0 +1,8 @@
+- **Manuscript folio**: ``f. 46r`` (modern ink foliation ``46`` in top-right margin).
+- **Marginalia & scribal notes**:
+  - Completes Case XXI (lines 1–6: equilateral cone equal in volume to sphere of diameter 7 has axis ``radix cuba 514 1/2``).
+  - Red Roman numerals ``· XXII ·`` and ``· XXIII ·`` in the left margin open Cases XXII (sphere equal in volume to equilateral cone of axis 4, giving diameter ``radix cuba 42 7546/11319``) and XXIII (surface area of spherical cap of height 4 cut from sphere of diameter 14, citing Campanus Euclid III.34 = standard III.35; continues onto ``f. 46v``); rubricated initials ``S``, ``E``, ``D``, ``I``.
+  - Line 11 writes ``redde`` omitting final ``t`` (normalized to ``reddet``); ``as.`` is expanded to ``assis`` throughout.
+- **Diagrams**: Two red-ink figure groups in the lower margin:
+  - Left (``0097.g1.png``): Equilateral cone (labeled ``22``, vertical ``axis 4``) paired with pale red-ink equivalent-volume sphere circle (labeled ``22`` above and ``diametro Rx cuba de 42 7546/11319``).
+  - Right (``0097.g2.png``): Sphere of diameter ``14`` cut by a horizontal chord at cap height ``4`` for Case XXIII, labeled ``23``, ``4``, ``14``, and ``Superficies 176``.

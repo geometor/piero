@@ -1,0 +1,15 @@
+Folio 7r — Cutting Arbitrary Areas (35 and 2/5) from a Triangle
+===============================================================
+
+- **Manuscript**: Biblioteca Apostolica Vaticana, Cod. Urb. lat. 632, ``f. 7r`` (scan ``0019``, 1600 x 2358 px)
+- **Foliation & Rubrication**:
+  - Ink foliation numeral ``7`` in the upper-right margin.
+  - Lines 1–8 finish the area-bisection problem from ``f. 6v`` (``0018``), finding sub-altitude :math:`A.H. = \sqrt{72}` and verifying :math:`\sqrt{72 \times 24\frac{1}{2}} = \sqrt{1764} = 42`.
+  - Line 9: two-line red initial ``S`` opens the problem of finding a parallel line cutting off area 35 from the 13–14–15 triangle.
+  - Line 13: two-line red initial ``P`` opens the worked solution yielding dividing line :math:`F.G. = \sqrt{81\frac{14}{21}}` (:math:`= \sqrt{81\frac{2}{3}}`).
+  - Line 24: two-line red initial ``I`` opens the problem of finding where a parallel line cutting off :math:`\frac{2}{5}` of the area intersects the cathetus (solution begins on ``f. 7v``).
+- **Diagrams**:
+  - Lower margin contains a red-ink triangle ``A b c`` (``0019.g1.png``) with vertical cathetus ``A d`` and parallel line ``F g`` (with a lightly drawn corrected/double baseline near ``b c``).
+- **Scribal Notes**:
+  - Line 8: ``catetus`` (without ``h``); line 23: ``preposuimus`` (abbreviated ``p̄posuimus``).
+  - Line 27: ``secationem`` (macron over ``ne`` at start of line 27).

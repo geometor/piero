@@ -1,0 +1,15 @@
+Folio 0104 (f. 49v) — Editorial & Paleographic Notes
+====================================================
+
+- **Manuscript**: Biblioteca Apostolica Vaticana, Cod. Urb. lat. 632, f. 49v (scan ``0104``, 1600 x 2375 px).
+- **Section**: Tractatus Quartus (*De Corporibus irregularibus*) — opening proemium and Case 1 (unnumbered in margin; 72-faced polyhedron inscribed in a sphere, often called the *mazzocchio* / faceted sphere from Campanus's Euclid XII.14 = Heiberg XII.17).
+- **Rubric & Illumination**:
+  - Top red-ink rubric: ``De Corporibus irregularibus.``
+  - Four-line illuminated white-vine (*bianchi girari*) gold initial ``C`` on blue, green, and crimson ground (``0104.g1.png``).
+  - Enlarged red-ink initials ``Q`` (Case 1 statement) and ``H`` (proof/construction opening); no marginal Roman case numeral is written.
+- **Textual & Orthographic Notes**:
+  - ``superficiei`` (l. 13): clearly written ``supficiei`` in the manuscript (grammatically for ``superficies``, cf. ``superficies`` in l. 16).
+  - ``in XIIII parte XII Euclidis``: refers to Campanus's medieval numbering of Euclid's *Elements* XII.14 (corresponding to Heiberg XII.17).
+  - **Page-turn dittography**: The final two lines of f. 49v (``habet vim dyametri 64, reducas 2 ad radicem conficiet 4, multiplica quater 64 fit 256. Invenias dimensorem de 32 detracta``) are accidentally repeated at the top of f. 50r (``0105``) after ``768`` (with ``conficit`` for ``conficiet``).
+- **Diagram (``0104.g2.png``)**:
+  - Bottom-margin red-ink circle with center ``g`` and vertical diameter ``a``–``d``, circumference divided into 12 equal arcs labeled clockwise ``a, e, F, b, h, i, d, k, l, c, m, n`` (corresponding to ``AEFBHIDKLCMN`` in the text; ``a`` sits beneath the bottom line of text).

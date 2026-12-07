@@ -1,0 +1,18 @@
+Folio 1r — Epistola Dedicatoria (Prohemium)
+===========================================
+
+- **Manuscript**: Biblioteca Apostolica Vaticana, Cod. Urb. lat. 632, ``f. 1r`` (scan ``0007``, 1600 x 2375 px)
+- **Marginalia & Provenance**:
+  - Upper-left corner: old Urbino inventory/shelfmark ``489`` in brown ink.
+  - Upper-center: shelfmark ``Urb 632`` in lighter brown ink.
+  - Lower-right margin: circular black ink stamp of the ``BIBLIOTHECA APOSTOLICA VATICANA`` bearing the papal tiara and crossed keys.
+- **Rubrication & Script**:
+  - Three-line rubricated incipit in red ink (*Ad illustrissimum et excelsum principem GUIDONEM Ubaldinum Urbini Ducem. petri burgensis pictoris. Prohemium.*), followed by a three-line tall red initial ``I`` projecting into the left margin.
+  - Elegant humanist minuscule hand (22 body lines beneath the 3-line rubric), with dry-point ruling visible.
+- **Scribal Notes & Orthography**:
+  - Line 7: ``obaliud`` (written slightly cramped as ``obaluid``/``obaliud``), normalized to ``ob aliud``.
+  - Line 13: interlinear Tironian *et* (``⁊``) inserted above the space between ``experimenta`` and ``opera``; ``principibus`` shows a slightly looped ``c``.
+  - Line 15: manuscript reads ``furtune`` (for *fortune*), preserved diplomatically.
+  - Line 17: ``Ottauiani`` (for *Octaviani*), ``Mecenatis``, ``etate`` (with e-caudata ``ę`` in ``meę``, ``ętatis``).
+  - Source allusion: the catalog of lesser-famed ancient artists (*Aristomene, Thasio, Polide, Chione, Pharaxe, Boeda*) paraphrases Vitruvius, *De architectura* III, praef. 2.
+  - Text continues seamlessly onto ``f. 1v`` (``0008``) without break (``ex obscuritate sua / a claritate tua illustretur``).

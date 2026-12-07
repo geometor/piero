@@ -1,0 +1,13 @@
+Folio 0134 (MS f. 64v) — Tractatus Quartus (Duplicate Case XIIII continued)
+============================================================================
+
+- **Foliation**: Unnumbered verso of f. 64.
+- **Content**: Computes the inscribed sphere diameter (:math:`\sqrt{68} - 2`) of the 13–14–15 triangular pyramid of height 16 by congruent/similar right triangles ``MNL``, ``PRL``, and ``RNQ`` (citing Campanus Euclid III.17 for radius perpendicular to tangent), then begins computing the slant edges ``AB``, ``AC``, ``AD``.
+- **Scribal observations**:
+  - Line 5: ``per XVIIam. IIIii. Euclidis`` (Campanus numbering, corresponding to Heiberg III.18).
+  - Line 7: MS writes ``qua`` without nasal macron (for ``quam``).
+  - Line 13: MS writes ``.RF.`` (scribal slip for ``.RP.``).
+  - Lines 18–28: Text narrows cleanly into the center column between the two red-ink geometric diagrams.
+- **Diagrams**:
+  - ``0134.g1`` (lower left): Red-ink triangular base ``BCD`` (``B``, ``C``, ``d``) with inscribed circle tangent at ``E``, ``g``, ``h``, center ``F`` / elevated apex ``A``, and segments to vertices.
+  - ``0134.g2`` (lower right, extending left to ``R``): Red-ink vertical cross-section of isosceles triangle ``MKL`` (base 8, height 16) with inscribed circle (center ``Q``, tangent points ``N``, ``O``, ``P``) and tangent-normal ``PQR`` meeting the extended base ``LNK`` at ``R``.

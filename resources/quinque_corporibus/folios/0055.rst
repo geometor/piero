@@ -1,0 +1,9 @@
+ter est 6. Et quod BE sit radix 8. Habes quod latus talis quadribasis est radix 24, et suus cathetus BG est radix 18. Et :math:`\frac{2}{3}` radicis 18 est radix 8, que est BE, sicut dictum est. Itaque diameter quem proposuimus erit 6.
+
+**II.** Preterea dictum fuit quod latus illius quadribasis erat media proportio inter axem quadribasis et diametrum spere, id est inter 4 et 6. Igitur multiplica 4 per 6, erit 24, et radix 24 est latus AB, et ita alii ut supra. Nunc pro superficie reperi catetum unius basis. Scis enim quod latus potest 24, cape mediam partem sicut radicem que est 6, subduc de 24, relinquitur 18, que est BG, veluti supra dixi que est cathetus basis. Multiplices sexies 18, reddet 108, tanta est superficies unius basis. Et tu vis 4. Referas 4 ad radicem, erit 16. Multiplices sedecies 108, reddet 1728, cuius radix superficies quadribasis, et eius axis est 4.
+
+**III.** Quadribasis triangularis equilateri et a spera contenti cuius diameter est 7. Latus reperiendum.
+
+Per eam que precessit habes quod ea est proportio ab axe ad latus, que est a latere ad diametrum spere eum continentis. Habesque quod posse axis ad posse sui lateris est subsexquialterum. Et similiter vis lateris ad vim diametri eadem proportione tenetur. Nunc habes diametrum qui est 7, et posse suum est 49. Igitur posse diametri spere est posse lateris quadribasis, est sicut 3 ad 2. Itaque dic, si 3 esset 49, quid est 2. Multiplices bis 49, habebis 98, partire per 3, eveniunt :math:`32\frac{2}{3}`, cuius radix est latus quadribasis a spera contenti, et cuius diameter est 7.
+
+**IIII.** Latus quadribasis triangularis et equorum laterum est radix

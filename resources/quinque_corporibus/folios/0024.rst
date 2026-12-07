@@ -1,0 +1,9 @@
+Igitur linea A.C., qui est diameter quadrati A.B.C.D., cuius latus quodlibet est 6, continentis angulum rectum oppositum diametro A.C., potest quantum duo latera. Igitur multiplices sex in se bis, duplicetur simul reddet 72, et radix 72 fiet diameter A.C. Cum vero diameter quadrati est 8, quod erit latus suum? Multiplicetur in se 8, et fient 64, cape eius medietatem, que est 32, et radix 32 erit super latus dictus quadrangulus.
+
+Eius quadrati cuius superficies est bis tanta quanta sunt latera sua quatuor, latus invenire.
+
+Habes in Algebra quod quadrata figura capitur pro censu, et suum latus habetur pro radice, id est pro re. Igitur dic sic: Est census qui est 4 res, quia equat duplum 4, quod est 8 res. Et regula dicit quod partiaris res per census, et res tantum valet quantum inde provenit. Partiare 8 per 1, eveniet 8, et 8 valebit res, que posita fuit pro latere quadranguli: igitur fuit 8. Multiplica in se 8, fient 64. Et sua quatuor latera, quorum quodlibet 8, efficit 32. Et quadratum est 64, qui est duplum ad 32, qui sunt quatuor sua latera, quod propositum fuit.
+
+Quadranguli qui quatuor suis lateribus et 60 numero equalis est, suum latus inveniendum.
+
+Ut supra dic, quadrangulum esse quendam censum, et latus rem unam: ideo quatuor eius latera erunt 4 res; igitur census unus equabit 4 et 60 numero. Et regula dicit: Quando census equat res et numerum, quod dimidium facias rerum, id quod in se multiplices, et quod iunxeris numero, est radix summe plus dimidio rerum valet res

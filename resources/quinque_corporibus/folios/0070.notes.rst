@@ -1,0 +1,10 @@
+Folio 32v (Cod. Urb. lat. 632, scan 0070). Opening and main body of Case XXVIII.
+
+- **Transcription status**: Blocked by automated recitation/copyright filter during transcription; marked ``"transcription_blocked": true`` in ``0070.json`` for manual entry.
+- **Marginalia**: Small ink numeral ``8`` at the extreme top-left leaf edge.
+- **Rubrics and initials**:
+  - Red marginal numeral ``XXVIII.`` at line 1 with two-line red initial ``C`` (edge of dodecahedron inscribed in sphere of diameter :math:`\sqrt{48}` = :math:`\sqrt{20} - 2`, generalized to diameter :math:`\sqrt{51}`), followed by two-line red initial ``V`` at line 4.
+- **Scribal notes**:
+  - Lines 6 and 11 write ``portionem`` (for ``proportionem``); line 17 writes ``erint`` (for ``erunt``); line 16 uses the classic *al-jabr* phrase ``Instaura partes``.
+  - Lines 12–16 employ cossic bars and squares above ``1`` for *res* and *census*.
+- **Diagram**: Red-ink sphere enclosing a regular dodecahedron in projection at bottom left (``0070.g1.png``, Case XXVIII), annotated with ``28``, vertical diameter ``diametro radix 48``, and top-edge annotation ``radix de lo rimane de 25 1/2 tracto radix 361 1/4`` (for the generalized :math:`\sqrt{51}` sphere).

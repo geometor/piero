@@ -1,0 +1,16 @@
+Folio 0110 (f. 52v) — Editorial & Paleographic Notes
+====================================================
+
+- **Manuscript**: Biblioteca Apostolica Vaticana, Cod. Urb. lat. 632, f. 52v (scan ``0110``, 1600 x 2375 px).
+- **Section**: Conclusion of Tractatus Quartus, Case **II** (truncated icosahedron), followed by Case **III** (32-faced **truncated dodecahedron**: 20 equilateral triangles and 12 regular decagons, constructed by truncating the 20 vertices of a regular dodecahedron of edge 4).
+- **Rubrics & Initials**:
+  - Red marginal numeral ``.III.`` at l. 6 beside two-line red initial ``D`` (``Dato corpore``).
+  - Two-line red initial ``E`` at l. 10 (``Et quia``).
+- **Marginalia**:
+  - Top margin above l. 1: ``& R 10758400`` inserted in brown ink, keyed by a caret before ``superius posita 5000``.
+- **Textual & Orthographic Notes**:
+  - ``XXXam II`` (l. 13): reference to Tractatus II, Case 30 (dodecahedron inradius / face-to-face axis).
+  - ``XXVII I`` (l. 17): reference to Tractatus I, Case 27 (pentagon circumdiameter).
+  - ``VIIIIam XIII Euclidis`` (l. 27): Euclid *Elements* XIII.9 (extreme and mean ratio division of the hexagon side to yield the decagon side).
+- **Diagram (``0110.g1.png``)**:
+  - Bottom-margin red-ink circle (radius 4) with inscribed central decagonal wedge triangle ``FGH`` (top edge ``FG`` labeled ``F``, ``I``, ``B``/``G`` with ``R 20 m 2`` and ``2``; vertical altitude ``HI`` annotated in Italian ``10 p R 20`` = :math:`10 + \sqrt{20}`).

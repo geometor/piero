@@ -1,0 +1,12 @@
+Folio 24v (Cod. Urb. lat. 632, scan 0054). Continuation of *De lineis intersecantibus corpora* and opening of Case I (*De triangulari quadribasi*).
+
+- **Rubrics and initials**:
+  - Red Roman numeral ``I.`` in the left margin beside line 11, accompanied by a two-line red initial ``Q`` (*Quadribasis*).
+  - Red subsection title *De Triangulari Quadribasi* written on the right side of lines 12–13 beside the enunciation and opening of the demonstration.
+  - Enlarged two-line red initial ``S`` opens *Sciendum est* (line 13).
+- **Scribal notes**:
+  - Line 5: manuscript writes ``eruz`` (omitted ``a`` for ``earum``).
+  - Line 17: vernacularized spelling ``assem`` for ``axem`` preserved verbatim.
+  - Line 19: final stroke after ``axe`` (``in axe/`` or ``axes``) precedes ``AE in 3/4`` on line 20.
+  - Line 25: manuscript repeats ``qui est 3/4`` (``qui est 4, qui est 3/4. Et 3...``), preserved verbatim.
+- **Diagram**: Red-ink circle in the lower margin (``0054.g1.png``) depicting a regular tetrahedron ``Abcd`` inscribed in a sphere with apex ``A``, base vertices ``b, c, d``, base center ``e``, sphere center ``F``, and numerical labels (``radix 24``, ``1``, ``3``, ``radix 8``, ``3``).

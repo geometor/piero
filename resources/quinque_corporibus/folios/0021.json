@@ -1,0 +1,36 @@
+{
+  "folio": "0021",
+  "ms_folio": "f. 8r",
+  "section": "tractatus_1",
+  "role": "content",
+  "cases_started": [],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0021.g1",
+      "file": "0021.g1.png",
+      "svg_file": "",
+      "bbox": [162, 1590, 576, 539],
+      "bbox_xyxy": [162, 1590, 738, 2129],
+      "type": "diagram",
+      "label": "Triangle A-b-c (15, 13, 14) with Parallel Cut F-g (Left)",
+      "caption": "Red-ink triangle A b c with sides 15, 13, 14, vertical altitude A d, and parallel line F g in the lower-left margin of f. 8r.",
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0021.g2",
+      "file": "0021.g2.png",
+      "svg_file": "",
+      "bbox": [718, 1590, 564, 469],
+      "bbox_xyxy": [718, 1590, 1282, 2059],
+      "type": "diagram",
+      "label": "Triangle A-b-c (15, 13, 14) with Parallel Cut F-g (Right)",
+      "caption": "Red-ink triangle A b c with sides 15, 13, 14, vertical altitude A d, and parallel line F g in the lower-right margin of f. 8r.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

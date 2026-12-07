@@ -1,0 +1,16 @@
+Folio 25v (Cod. Urb. lat. 632, scan 0056). Completion of Case IIII and opening of Case V.
+
+- **Rubrics and initials**:
+  - Two-line red initial ``F`` (*Fieri potest*) at line 2 opening the demonstration of Case IIII.
+  - Red pilcrow (``¶``) in the middle of line 6 introducing the alternative proof (*Alia via fieri potest*); red line-filler at the end of line 5.
+  - Red marginal numeral ``.V.`` at line 18 with two-line red initial ``D`` (*Dati quadribasis*), followed by two-line red initial ``P`` (*Primo invenias*) at line 20.
+- **Scribal notes**:
+  - Line 8: manuscript writes ``unius basarum`` (for ``basium``), preserved verbatim.
+  - Line 10: interlinear ``in`` inserted above the space between ``sexqtertia`` and ``pportione`` (``subsexquitertia in proportione``).
+  - Line 14: manuscript reads ``residuum estat 8`` (for ``restat``/``exstat``), preserved verbatim.
+  - Line 21: manuscript reads ``pro quemlibet`` (for ``quolibet``), preserved verbatim.
+  - Line 26: manuscript spells ``sexdecies`` (cf. ``sedecies`` on f. 25r).
+  - Line 28: manuscript writes ``quadrangulus`` for solid volume (``quadratura`` in the diagram) and ends with a small marginal cross ``+`` after ``cuius``.
+- **Diagrams**: Two red-ink spheres with inscribed regular tetrahedra in the lower margin:
+  - Left (``0056.g1.png``, Case IIII): tetrahedron labeled ``4``, edge ``radix 12``, axis ``radix 8``, base foot ``E``.
+  - Right (``0056.g2.png``, Case V): tetrahedron labeled ``5``, edge ``radix 24``, axis ``4``, ``quadratura radix 192``, base center ``e``, midpoint ``g``.

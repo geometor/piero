@@ -1,0 +1,36 @@
+{
+  "folio": "0118",
+  "ms_folio": "f. 56v",
+  "section": "tractatus_4",
+  "role": "content",
+  "cases_started": [
+    "VII"
+  ],
+  "verified_vision": true,
+  "transcription_blocked": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0118.g1",
+      "file": "0118.g1.png",
+      "svg_file": "",
+      "bbox": [
+        435,
+        1650,
+        850,
+        485
+      ],
+      "bbox_xyxy": [
+        435,
+        1650,
+        1285,
+        2135
+      ],
+      "type": "diagram",
+      "label": "Obtuse 2-3-4 Triangle Bisection Diagram (Case VII)",
+      "caption": "Fine red-ink construction of the 2-3-4 triangle with external altitude and bisecting perpendicular from an exterior point, f. 56v.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

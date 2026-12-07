@@ -1,0 +1,37 @@
+{
+  "folio": "0057",
+  "ms_folio": "f. 26r",
+  "section": "tractatus_2",
+  "role": "content",
+  "cases_started": ["VI", "VII"],
+  "verified_vision": true,
+  "transcription_blocked": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0057.g1",
+      "file": "0057.g1.png",
+      "svg_file": "",
+      "bbox": [305, 1600, 440, 495],
+      "bbox_xyxy": [305, 1600, 745, 2095],
+      "type": "diagram",
+      "label": "Tetrahedron Center-to-Vertex Distance (Case VI)",
+      "caption": "Red-ink diagram of regular tetrahedron ABCD in a sphere for Case VI, with axis, center distances, and base altitude radix 18.",
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0057.g2",
+      "file": "0057.g2.png",
+      "svg_file": "",
+      "bbox": [735, 1605, 475, 495],
+      "bbox_xyxy": [735, 1605, 1210, 2100],
+      "type": "diagram",
+      "label": "Tetrahedron of Volume 100 (Case VII)",
+      "caption": "Red-ink diagram of regular tetrahedron ABCD in a sphere for Case VII, annotated with volume 100 and reference axis 4.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

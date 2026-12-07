@@ -1,0 +1,13 @@
+Editorial Notes — Folio 0043 (f. 19r)
+=====================================
+
+- **Manuscript foliation**: ``19`` in dark ink at the upper right margin.
+- **Marginalia**: Rubricated Roman case numeral ``XL`` in the left margin beside the rubricated initial ``D`` (line 8).
+- **Rubrics & initials**:
+  - Inline red rubric ``De Ottagono.`` on line 2, followed by an illuminated blue-and-gold initial ``O`` (lines 3–4).
+- **Scribal notes**:
+  - Line 12: MS reads ``maiores`` (for ``maioris``).
+  - Line 16: MS reads ``quadratare`` (slip for ``quadrature``).
+  - Line 24: Point letter ``I`` inserted interlinearly above ``in puncto / que``.
+- **Diagrams**:
+  - ``0043.g1``: Red-ink regular octagon ``A, b, c, d, e, f, g, h`` with inscribed square ``bdfh``, four diameters meeting at center ``k``, labeled ``40``, and upper-left side ``hA`` labeled ``Rx R 24 1/2 m Rx 300 1/8`` (Case XL).

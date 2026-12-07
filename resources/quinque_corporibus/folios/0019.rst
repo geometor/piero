@@ -1,0 +1,7 @@
+Et si vis A.H., qui est cathetus qui demittitur super F.G., multiplica per cathetum A.D., qui est 12, et reddet 144. Cape medietatem, que est 72, et radix 72 est A.H., quam multiplica cum media parte 98, que est :math:`24\frac{1}{2}`, et facit radicem 1764, que est 42. Igitur dicas quod linea que resecat medium superficiei trianguli, que est F.G., est radix 98. Et A.H. est catetus cadens super F.G., et est radix 72.
+
+Si in triangulo A.B.C., cuius A.B. est 15, B.C. 14, A.C. 13, cathetus A.D. est 12, et superficies est 84, linea quedam equidistans B.C. removet de superficie 35. Queritur quantitas dividentis.
+
+Ponas lineam dividentem F.G., et fiant trianguli duo A.B.C. et A.F.G., et cathetus A.D. dividet F.G. in puncto H. Et dictum fuit in prima divisione triangulorum quod talis proportio est inter vim basis et superficiem trianguli, qualis est inter vim linee dividentis et superficiem quam dividit. Parique modo se habet proportio inter quod potest basis et id quod potest linea dividens, ut se habet inter superficiem A.B.C., que est 84, et superficiem trianguli A.F.G., que est 35. Ideo dic sic: Si 84 reddit 35, quid reddet 196? Multiplica trigesies quinquies 196, fient 6860; partiare per 84, in partes venient :math:`81\frac{14}{21}`. Et radix :math:`81\frac{14}{21}` est dividentis linee F.G., cuius quesitum preposuimus.
+
+In triangulo A.B.C., cuius A.B. est 15, B.C. 14, A.C. 13, et cathetus A.D. 12, et superficies 84, linea quedam equidistans B.C., que de superficie tollat :math:`\frac{2}{5}`. Ubi secationem facit catheti invenire.

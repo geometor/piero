@@ -1,0 +1,7 @@
+Front Flyleaf II Recto (``cy_0002r``)
+=====================================
+
+- **Manuscript**: Biblioteca Apostolica Vaticana, Cod. Urb. lat. 632
+- **Scan**: ``0005`` (front paper flyleaf ``II r``, manifest label ``2r`` / ``cy_0002r``, 1600 x 2375 px)
+- **Description**: Blank second front paper flyleaf with light age staining along the fore-edge and upper-right corner. No inscriptions or diagrams.
+- **Editorial Status**: Blank flyleaf (``skip: true``).

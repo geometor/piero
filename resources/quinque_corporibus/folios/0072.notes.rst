@@ -1,0 +1,11 @@
+Folio 33v (Cod. Urb. lat. 632, scan 0072). Conclusion of Case XXVIIII (surface area of a regular dodecahedron of edge 4); opening of Case XXX (volume of the same dodecahedron).
+
+- **Transcription status**: Blocked by automated recitation/copyright filter during transcription; marked ``"transcription_blocked": true`` in ``0072.json`` for manual entry.
+- **Rubrics and initials**:
+  - Red marginal numeral ``XXX`` at line 24 with two-line red initial ``D`` (opening Case XXX, seeking the volume of a regular dodecahedron of edge 4), followed by two-line red initial ``I`` at line 26.
+- **Marginalia and scribal notes**:
+  - Line 5 writes ``subititur`` (scribal slip for ``subtenditur``).
+  - Lines 6–9 use cossic bars and squares above numerals for *res* and *census* (quadratic setup yielding the pentagonal diagonal :math:`\sqrt{20} + 2`); line 9 writes ``erint`` (for ``erunt``).
+  - Line 22 (left margin): autograph marginal insertion keyed by an insertion mark before the final sum expression, supplying the missing outer square-root clause for :math:`\sqrt{57600 + \sqrt{2654208000}}`.
+  - Line 22 writes ``576000`` (scribal extra zero for ``57600``, whereas line 20 and the diagrams on ``0071`` and ``0072`` correctly show ``57600``).
+- **Diagram**: Red-ink sphere enclosing a regular dodecahedron in projection at bottom left (``0072.g1.png``), annotated with edges ``4`` along the upper perimeter and the Case XXVIIII surface-area formula (:math:`\sqrt{57600 + \sqrt{2654208000}}`) reused as input to Case XXX.

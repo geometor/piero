@@ -1,0 +1,12 @@
+Editorial Notes — Folio 0035 (f. 15r)
+=====================================
+
+- **Manuscript foliation**: ``15`` in dark ink at the upper right margin.
+- **Marginalia**: Rubricated Roman case numeral ``XXXI`` in the left margin beside the rubricated initial ``S`` (line 11).
+- **Scribal notes**:
+  - Lines 6, 7, 20, 21: Algebraic *censo* square superscript drawn above ``1`` (and horizontal *res* bars above ``1``, ``2``, ``4`` for unknown/linear terms).
+  - Line 14: MS writes ``secūdem`` (normalized to ``secundum``).
+  - Line 17: ``Ponāz`` = ``Ponam`` (characteristic ``-z`` for final ``-m``).
+  - Line 21: ``ēq̄tē`` = ``equantem``; note the equation :math:`4x + 16 = x^2` solved by completing the square (where Piero writes ``demptis 2 rebus`` for the minor segment :math:`\sqrt{20}-2` when shifting by 4, yielding chord :math:`\sqrt{20}+2`).
+- **Diagrams**:
+  - ``0035.g1``: Red-ink regular pentagon ``A, b, c, d, E`` labeled ``31`` with side ``AE = 4``, vertical axis from ``A``, and horizontal chord ``Eb`` labeled ``Rx 20 p 2`` (Case XXXI).

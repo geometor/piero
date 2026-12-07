@@ -1,0 +1,23 @@
+{
+  "folio": "0136",
+  "ms_folio": "f. 65v",
+  "section": "tractatus_4",
+  "role": "content",
+  "cases_started": ["XVI"],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0136.g1",
+      "file": "0136.g1.png",
+      "svg_file": "",
+      "bbox": [815, 1605, 545, 510],
+      "bbox_xyxy": [815, 1605, 1360, 2115],
+      "type": "diagram",
+      "label": "Bored Sphere Cross-Section ABCDEF (Tr. IV, Case XV, f. 65v)",
+      "caption": "Red-ink axial cross-section of sphere ABCDEF (center G, diameter AD = 10) perforated by cylindrical bore BCEF (diameter BE = CF = 2, intersections H and K).",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

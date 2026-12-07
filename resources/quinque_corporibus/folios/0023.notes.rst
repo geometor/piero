@@ -1,0 +1,16 @@
+Folio 9r — Cevian Conclusion & Opening of *De Superficiebus Quadrilateris*
+==========================================================================
+
+- **Manuscript**: Biblioteca Apostolica Vaticana, Cod. Urb. lat. 632, ``f. 9r`` (scan ``0023``, 1600 x 2358 px)
+- **Foliation & Marginalia**:
+  - Ink foliation numeral ``9`` in the upper-right margin.
+  - Line 4 (right margin): scribal insertion marked with ``+`` adding ``& vis D.E. est 25.`` (completing :math:`C.D.^2 + D.E.^2 = 25 + 25 = 50 \Rightarrow C.E. = \sqrt{50}`).
+- **Rubrication & Illumination**:
+  - Line 10: rubricated section heading in red ink: *De Superficiebus quadrilateris.*
+  - Line 11: illuminated gold-leaf initial ``S`` on a blue-and-crimson panel with fine white penwork (cropped as ``0023.g1.png``) opening the section on quadrilaterals.
+  - Line 18: two-line red initial ``Q`` introduces the square diagonal problem (side 6).
+  - Line 20: two-line red initial ``S`` begins the Euclidean proof via I.47, continuing onto ``f. 9v`` (``0024``).
+- **Diagrams**:
+  - Lower-left margin contains a red-ink square ``A b c d`` of side 6 with diagonal ``A c`` (cropped as ``0023.g2.png``).
+- **Editorial Status**:
+  - Full-folio transcription deferred (``transcription_blocked: true``) due to an automated recitation filter on this section opening; both the illuminated initial plate ``0023.g1.png`` and square diagram ``0023.g2.png`` are cropped and verified.

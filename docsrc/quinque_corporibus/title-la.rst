@@ -1,14 +1,18 @@
 :type: book_title
 :layout: book
+:language: la
 :title: Libellus de Quinque Corporibus Regularibus
 :book_title: Libellus de Quinque Corporibus Regularibus
-:book_subtitle: Petrus Burgensis (c. 1482–1492) · Cod. Urb. lat. 632
-:author: Petrus Burgensis (Piero della Francesca)
+:book_subtitle: Petri Pictoris Burgensis (c. 1482–1492) · Cod. Urb. lat. 632
+:breadcrumb_title: Titulus
+:author: Petrus Pictor Burgensis (Piero della Francesca)
+:folio: 0001
+:folios: 0001
 :toc_label: Conspectus
 :persons_label: Index Nominum
 :bibliography_label: Bibliographia
 :glossary_label: Glossarium
-:tracks: English: index | Latin: title-la
+:tracks: English: index | Latin: title-la | Summary: summary
 
 .. _quinque_corporibus-title-la:
 
@@ -16,24 +20,25 @@
 Libellus de Quinque Corporibus Regularibus
 ==========================================
 
-.. rubric:: *Petrus Burgensis* — Ad Guidobaldum Ducem Urbini (c. 1482–1492)
+.. rubric:: *Ad illustrissimum et excelsum principem Guidonem Ubaldinum Urbini Ducem, Petri Burgensis pictoris Prohemium*
 
 .. container:: title-page
 
-   | **Auctor:** Petrus Burgensis (Piero della Francesca, c. 1415 – 1492)
-   | **Codex Autographus:** Biblioteca Apostolica Vaticana, ``Cod. Urb. lat. 632`` *(f. 1r–68v)*
+   | **Auctor:** Petrus Pictor Burgensis (c. 1415–1492)
+   | **Codex:** Biblioteca Apostolica Vaticana, ``Cod. Urb. lat. 632`` *(ff. 1r–68v)*
    | **Editio Critica:** Hieronymus Mancini, *Memorie della R. Accademia dei Lincei*, Ser. V, Vol. XIV (1915), pp. 488–580
+   | **Testis Venetus (1509):** Frater Lucas Paciolus, *De Divina Proportione*, Pars III
 
 ----
 
-Conspectus Totius Operis
-------------------------
+Conspectus Totius Codicis
+-------------------------
 
-* **Epistola Nuncupatoria** *(f. 1r–1v)* — Dedicatio ad Guidobaldum Montefeltrinum Ducem Urbini.
-* **Tractatus Primus** *(f. 2r–21v, LV Casus)* — De figuris planis, triangulis, quadratis et pentagonis regularibus.
-* **Tractatus Secundus** *(f. 22r–36v, XXXVII Casus)* — De quinque corporibus regularibus in sphaera descriptis.
-* **Tractatus Tertius** *(f. 37r–50v, XXIX Casus)* — De mutuis inscriptionibus quinque corporum regularium.
-* **Tractatus Quartus** *(f. 51r–68v, XIX Casus)* — De corporibus irregularibus, Archimedeis et sphaera LXXII basium.
+* **Prohemium** *(ff. 1r–1v)* — *Ad illustrissimum et excelsum principem Guidonem Ubaldinum Urbini Ducem, Petri Burgensis pictoris Prohemium.*
+* **Tractatus Primus** *(ff. 2r–23v)* — *Petri Pictoris Burgensis de quinque corporibus regularibus* (rationes laterum ac superficierum basium).
+* **Tractatus Secundus** *(ff. 24r–37v)* — *De quinque corporibus regularibus in spera tractandis.*
+* **Tractatus Tertius** *(ff. 38r–49r)* — *Incipit Tertia pars quinque corporum. De dimensione laterum ipsorum, Divisionibus axis, Superficiebus, Transmutationibusque unius corporis in aliud.*
+* **Tractatus Quartus** *(ff. 49v–68r)* — *De Corporibus irregularibus.*
 
 ----
 
@@ -42,3 +47,4 @@ Apparatus Criticus
 
 * :ref:`Bibliographia <bibliography>`
 * :ref:`Index Nominum <persons>`
+* :doc:`Fontes </sources/index>`

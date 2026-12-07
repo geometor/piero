@@ -1,0 +1,36 @@
+{
+  "folio": "0055",
+  "ms_folio": "f. 25r",
+  "section": "tractatus_2",
+  "role": "content",
+  "cases_started": ["II", "III", "IIII"],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0055.g1",
+      "file": "0055.g1.png",
+      "svg_file": "",
+      "bbox": [545, 1615, 420, 470],
+      "bbox_xyxy": [545, 1615, 965, 2085],
+      "type": "diagram",
+      "label": "Tetrahedron Surface Area (Case II)",
+      "caption": "Red-ink diagram of regular tetrahedron ABCD in a sphere annotated with surface area radix 1728 and base altitude radix 18.",
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0055.g2",
+      "file": "0055.g2.png",
+      "svg_file": "",
+      "bbox": [935, 1615, 440, 470],
+      "bbox_xyxy": [935, 1615, 1375, 2085],
+      "type": "diagram",
+      "label": "Tetrahedron Edge from Sphere Diameter 7 (Case III)",
+      "caption": "Red-ink diagram of regular tetrahedron ABCD in a sphere of diameter 7 with edge annotated radix 32 2/3.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

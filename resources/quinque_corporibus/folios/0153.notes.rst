@@ -1,0 +1,6 @@
+Folio 0153 (Color Calibration Target / ColorChecker)
+====================================================
+
+- **Classification**: Vatican Library digitization color calibration reference image (``zx_colorchecker``).
+- **Details**: X-Rite ``colorchecker CLASSIC`` 24-patch color calibration target (oriented vertically on the left with a millimeter scale along its upper-right border) placed over the left leaf of the open codex at spread ``f. 39v–40r`` (recto ``f. 40r`` is visible on the right, concerning the icosahedron inscribed in a cube).
+- **Transcription**: Skipped (archive digitization boilerplate).

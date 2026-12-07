@@ -1,0 +1,7 @@
+Front Binding Cover (*Piatto Anteriore*)
+=========================================
+
+- **Manuscript**: Biblioteca Apostolica Vaticana, Cod. Urb. lat. 632
+- **Scan**: ``0001`` (``piatto.anteriore``, 1600 x 2313 px)
+- **Description**: Red morocco leather binding of the Biblioteca Apostolica Vaticana over boards, framed by a gilt triple-fillet border along all four edges. Five raised spine bands are visible along the left edge, with a printed Vatican Library shelfmark label (``... VATICANA.``) affixed in the second compartment from the top.
+- **Editorial Status**: Binding cover plate; cropped as ``0001.g1.png`` (``skip: true`` for body text assembly).

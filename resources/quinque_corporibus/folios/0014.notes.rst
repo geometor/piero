@@ -1,0 +1,13 @@
+Folio 4v — Sesquitertian Triangle Solution (Rule of Three & Algebraic Method)
+=============================================================================
+
+- **Manuscript**: Biblioteca Apostolica Vaticana, Cod. Urb. lat. 632, ``f. 4v`` (scan ``0014``, 1600 x 2375 px)
+- **Layout & Paleographic Highlights**:
+  - 28 lines of continuous body text continuing directly from ``f. 4r`` (``0013``).
+  - Lines 1–11 complete the rule-of-three proportion yielding fourth-root (*radix radicis*) side lengths for ``A.C.``, ``A.B.``, and ``B.C.`` (with denominators ``9139`` and ``16``).
+  - Lines 12–28 give the alternative algebraic solution (*per Algebram*) setting the sides to 9 *res*, 12 *res*, and 16 *res*.
+  - **Notable Renaissance Algebraic Notation**: Piero writes a short horizontal bar above numerals representing *res* (:math:`x`, e.g., ``9``, ``12``, ``16``, ``32``) and a miniature square glyph (``□``) above numerals representing *census* (:math:`x^2`, e.g., ``256``, ``81``, ``337``, ``144``, ``193``, ``44 639/1024``, ``64``, ``2855 15/16``).
+- **Diagrams**:
+  - Lower margin contains a red-ink scalene triangle diagram (``0014.g1.png``) with apex ``c``, base vertices ``A`` (left) and ``b`` (right), and perpendicular dropped from ``c`` to base ``A-b``.
+- **Editorial Status**:
+  - Full-folio transcription deferred (``transcription_blocked: true``) due to an automated recitation filter; diagram crop ``0014.g1.png`` is saved and verified.

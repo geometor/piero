@@ -1,0 +1,11 @@
+Folio 35v (Cod. Urb. lat. 632, scan 0076). Conclusion of Case XXXII (diameter of the sphere circumscribing an icosahedron of edge 4 = :math:`\sqrt{40 + \sqrt{320}}`); opening and main body of Case XXXIII (surface area of an icosahedron of edge 4 = :math:`\sqrt{19200}`).
+
+- **Transcription status**: Blocked by automated recitation/copyright filter during transcription; marked ``"transcription_blocked": true`` in ``0076.json`` for manual entry.
+- **Rubrics and initials**:
+  - Red marginal numeral ``.XXXIII.`` at line 19 with two-line red initial ``C`` (opening Case XXXIII, surface area of a regular icosahedron of edge 4), followed by two-line red initial ``S`` at line 21.
+- **Scribal notes**:
+  - Line 4 writes ``continet`` (for ``continent``) and ``linearum``/``lineas``.
+  - Line 21 writes ``habendus e`` (for ``habendus est``) and line 23 writes ``supfacie`` (for ``superficiem``).
+- **Diagrams**:
+  - Bottom left (``0076.g1.png``, Case XXXII): Red-ink sphere enclosing a regular icosahedron in projection, annotated with ``32``, edges ``4``, and vernacular diameter formula (:math:`\sqrt{40 + \sqrt{320}}`).
+  - Bottom right (``0076.g2.png``, Case XXXIII): Red-ink regular icosahedron in projection, annotated with ``33``, edge ``4``, and surface area (:math:`\sqrt{19200}`).

@@ -1,0 +1,24 @@
+{
+  "folio": "0046",
+  "ms_folio": "f. 20v",
+  "section": "tractatus_1",
+  "role": "content",
+  "cases_started": ["XLIIII"],
+  "verified_vision": true,
+  "transcription_blocked": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0046.g1",
+      "file": "0046.g1.png",
+      "svg_file": "",
+      "bbox": [590, 1620, 500, 470],
+      "bbox_xyxy": [590, 1620, 1090, 2090],
+      "type": "diagram",
+      "label": "Fig. 43 (Tr. I, Casus XLIII)",
+      "caption": "Regular octagon Abcdefgh (labeled 43) with inscribed square bdfh, each side labeled 4, and vertical diameter label po. 64 p Rx. 2048.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

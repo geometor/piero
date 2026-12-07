@@ -1,0 +1,24 @@
+{
+  "folio": "0011",
+  "ms_folio": "f. 3r",
+  "section": "tractatus_1",
+  "role": "content",
+  "cases_started": [],
+  "verified_vision": true,
+  "transcription_blocked": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0011.g1",
+      "file": "0011.g1.png",
+      "svg_file": "",
+      "bbox": [440, 1715, 560, 330],
+      "bbox_xyxy": [440, 1715, 1000, 2045],
+      "type": "diagram",
+      "label": "Preparatory Scalene Triangle Diagram (13-14-15, cathetus 12)",
+      "caption": "Faint preparatory ink/leadpoint diagram of the 13-14-15 scalene triangle with labels b, d, c, 12, and 13 in the lower margin of f. 3r.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "folio": "0035",
+  "ms_folio": "f. 15r",
+  "section": "tractatus_1",
+  "role": "content",
+  "cases_started": ["XXXI"],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0035.g1",
+      "file": "0035.g1.png",
+      "svg_file": "",
+      "bbox": [380, 1620, 535, 515],
+      "bbox_xyxy": [380, 1620, 915, 2135],
+      "type": "diagram",
+      "label": "Fig. 31 (Tr. I, Casus XXXI)",
+      "caption": "Regular pentagon AbcdE (labeled 31) of side 4 with vertical axis and horizontal chord Eb labeled Rx 20 p 2.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

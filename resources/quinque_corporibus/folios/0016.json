@@ -1,0 +1,23 @@
+{
+  "folio": "0016",
+  "ms_folio": "f. 5v",
+  "section": "tractatus_1",
+  "role": "content",
+  "cases_started": [],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0016.g1",
+      "file": "0016.g1.png",
+      "svg_file": "",
+      "bbox": [435, 1600, 624, 493],
+      "bbox_xyxy": [435, 1600, 1059, 2093],
+      "type": "diagram",
+      "label": "Scalene Triangle A-b-c with Medians and Altitudes",
+      "caption": "Red-ink scalene triangle A b c showing medians A d, b E, c f meeting at centroid g together with altitudes A h, b i, c k in the lower margin of f. 5v.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

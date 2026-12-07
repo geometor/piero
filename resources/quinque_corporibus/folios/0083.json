@@ -1,0 +1,24 @@
+{
+  "folio": "0083",
+  "ms_folio": "f. 39r",
+  "section": "tractatus_3",
+  "role": "content",
+  "cases_started": ["IIII"],
+  "verified_vision": true,
+  "transcription_blocked": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0083.g1",
+      "file": "0083.g1.png",
+      "svg_file": "",
+      "bbox": [265, 1612, 495, 488],
+      "bbox_xyxy": [265, 1612, 760, 2100],
+      "type": "diagram",
+      "label": "Case III — Octahedron Inscribed in Cube",
+      "caption": "Red-ink perspective drawing of cube ABCD FGHI containing an inscribed octahedron, annotated with edge 12 and radix 72.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

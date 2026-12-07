@@ -1,0 +1,1398 @@
+{
+  "edition": "quinque_corporibus",
+  "source": "Biblioteca Apostolica Vaticana: Cod. Urb. lat. 632 (IIIF)",
+  "manifest_url": "https://digi.vatlib.it/iiif/MSS_Urb.lat.632/manifest.json",
+  "viewer_url": "https://digi.vatlib.it/view/MSS_Urb.lat.632",
+  "title": "Libellus de Quinque Corporibus Regularibus (c. 1482–1492, Autograph Manuscript)",
+  "total_scans": 154,
+  "total_mb": 557.97,
+  "scans": [
+    {
+      "folio": "0001",
+      "leaf": 0,
+      "label": "piatto.anteriore",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0001_al_piatto.anteriore.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2313,
+      "bytes": 3580022
+    },
+    {
+      "folio": "0002",
+      "leaf": 1,
+      "label": "risguardia.anteriore",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0002_ba_risguardia.anteriore.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2342,
+      "bytes": 3580847
+    },
+    {
+      "folio": "0003",
+      "leaf": 2,
+      "label": "1r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0003_cy_0001r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2407,
+      "bytes": 3065551
+    },
+    {
+      "folio": "0004",
+      "leaf": 3,
+      "label": "1v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0004_cy_0001v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2391,
+      "bytes": 2792345
+    },
+    {
+      "folio": "0005",
+      "leaf": 4,
+      "label": "2r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0005_cy_0002r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 2619982
+    },
+    {
+      "folio": "0006",
+      "leaf": 5,
+      "label": "2v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0006_cy_0002v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2391,
+      "bytes": 2669865
+    },
+    {
+      "folio": "0007",
+      "leaf": 6,
+      "label": "1r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0007_fa_0001r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 3685190
+    },
+    {
+      "folio": "0008",
+      "leaf": 7,
+      "label": "1v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0008_fa_0001v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 3307173
+    },
+    {
+      "folio": "0009",
+      "leaf": 8,
+      "label": "2r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0009_fa_0002r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2358,
+      "bytes": 3973415
+    },
+    {
+      "folio": "0010",
+      "leaf": 9,
+      "label": "2v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0010_fa_0002v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 4509394
+    },
+    {
+      "folio": "0011",
+      "leaf": 10,
+      "label": "3r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0011_fa_0003r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2358,
+      "bytes": 4701295
+    },
+    {
+      "folio": "0012",
+      "leaf": 11,
+      "label": "3v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0012_fa_0003v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 3698304
+    },
+    {
+      "folio": "0013",
+      "leaf": 12,
+      "label": "4r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0013_fa_0004r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2358,
+      "bytes": 3703611
+    },
+    {
+      "folio": "0014",
+      "leaf": 13,
+      "label": "4v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0014_fa_0004v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 4473593
+    },
+    {
+      "folio": "0015",
+      "leaf": 14,
+      "label": "5r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0015_fa_0005r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2358,
+      "bytes": 3767844
+    },
+    {
+      "folio": "0016",
+      "leaf": 15,
+      "label": "5v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0016_fa_0005v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 3382553
+    },
+    {
+      "folio": "0017",
+      "leaf": 16,
+      "label": "6r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0017_fa_0006r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2358,
+      "bytes": 3332654
+    },
+    {
+      "folio": "0018",
+      "leaf": 17,
+      "label": "6v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0018_fa_0006v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 3812017
+    },
+    {
+      "folio": "0019",
+      "leaf": 18,
+      "label": "7r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0019_fa_0007r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2358,
+      "bytes": 3624835
+    },
+    {
+      "folio": "0020",
+      "leaf": 19,
+      "label": "7v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0020_fa_0007v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 3283217
+    },
+    {
+      "folio": "0021",
+      "leaf": 20,
+      "label": "8r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0021_fa_0008r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2358,
+      "bytes": 3220443
+    },
+    {
+      "folio": "0022",
+      "leaf": 21,
+      "label": "8v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0022_fa_0008v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 3877130
+    },
+    {
+      "folio": "0023",
+      "leaf": 22,
+      "label": "9r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0023_fa_0009r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2358,
+      "bytes": 4615891
+    },
+    {
+      "folio": "0024",
+      "leaf": 23,
+      "label": "9v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0024_fa_0009v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 3691818
+    },
+    {
+      "folio": "0025",
+      "leaf": 24,
+      "label": "10r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0025_fa_0010r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2358,
+      "bytes": 3641044
+    },
+    {
+      "folio": "0026",
+      "leaf": 25,
+      "label": "10v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0026_fa_0010v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 4749104
+    },
+    {
+      "folio": "0027",
+      "leaf": 26,
+      "label": "11r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0027_fa_0011r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2358,
+      "bytes": 4527363
+    },
+    {
+      "folio": "0028",
+      "leaf": 27,
+      "label": "11v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0028_fa_0011v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 3757011
+    },
+    {
+      "folio": "0029",
+      "leaf": 28,
+      "label": "12r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0029_fa_0012r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2358,
+      "bytes": 3482310
+    },
+    {
+      "folio": "0030",
+      "leaf": 29,
+      "label": "12v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0030_fa_0012v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 3838517
+    },
+    {
+      "folio": "0031",
+      "leaf": 30,
+      "label": "13r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0031_fa_0013r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2358,
+      "bytes": 4124830
+    },
+    {
+      "folio": "0032",
+      "leaf": 31,
+      "label": "13v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0032_fa_0013v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 3624490
+    },
+    {
+      "folio": "0033",
+      "leaf": 32,
+      "label": "14r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0033_fa_0014r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2358,
+      "bytes": 3711568
+    },
+    {
+      "folio": "0034",
+      "leaf": 33,
+      "label": "14v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0034_fa_0014v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 4652546
+    },
+    {
+      "folio": "0035",
+      "leaf": 34,
+      "label": "15r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0035_fa_0015r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2358,
+      "bytes": 4656528
+    },
+    {
+      "folio": "0036",
+      "leaf": 35,
+      "label": "15v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0036_fa_0015v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 3762276
+    },
+    {
+      "folio": "0037",
+      "leaf": 36,
+      "label": "16r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0037_fa_0016r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2358,
+      "bytes": 3593688
+    },
+    {
+      "folio": "0038",
+      "leaf": 37,
+      "label": "16v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0038_fa_0016v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 4308796
+    },
+    {
+      "folio": "0039",
+      "leaf": 38,
+      "label": "17r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0039_fa_0017r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2358,
+      "bytes": 4288354
+    },
+    {
+      "folio": "0040",
+      "leaf": 39,
+      "label": "17v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0040_fa_0017v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 3658263
+    },
+    {
+      "folio": "0041",
+      "leaf": 40,
+      "label": "18r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0041_fa_0018r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2358,
+      "bytes": 3743211
+    },
+    {
+      "folio": "0042",
+      "leaf": 41,
+      "label": "18v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0042_fa_0018v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 4726988
+    },
+    {
+      "folio": "0043",
+      "leaf": 42,
+      "label": "19r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0043_fa_0019r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2358,
+      "bytes": 4710339
+    },
+    {
+      "folio": "0044",
+      "leaf": 43,
+      "label": "19v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0044_fa_0019v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 3771620
+    },
+    {
+      "folio": "0045",
+      "leaf": 44,
+      "label": "20r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0045_fa_0020r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2358,
+      "bytes": 3486418
+    },
+    {
+      "folio": "0046",
+      "leaf": 45,
+      "label": "20v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0046_fa_0020v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 4080659
+    },
+    {
+      "folio": "0047",
+      "leaf": 46,
+      "label": "21r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0047_fa_0021r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2358,
+      "bytes": 3844116
+    },
+    {
+      "folio": "0048",
+      "leaf": 47,
+      "label": "21v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0048_fa_0021v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 3582204
+    },
+    {
+      "folio": "0049",
+      "leaf": 48,
+      "label": "22r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0049_fa_0022r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2358,
+      "bytes": 3599899
+    },
+    {
+      "folio": "0050",
+      "leaf": 49,
+      "label": "22v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0050_fa_0022v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 4484253
+    },
+    {
+      "folio": "0051",
+      "leaf": 50,
+      "label": "23r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0051_fa_0023r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2358,
+      "bytes": 4425421
+    },
+    {
+      "folio": "0052",
+      "leaf": 51,
+      "label": "23v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0052_fa_0023v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 3091663
+    },
+    {
+      "folio": "0053",
+      "leaf": 52,
+      "label": "24r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0053_fa_0024r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2358,
+      "bytes": 3588384
+    },
+    {
+      "folio": "0054",
+      "leaf": 53,
+      "label": "24v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0054_fa_0024v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 4321588
+    },
+    {
+      "folio": "0055",
+      "leaf": 54,
+      "label": "25r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0055_fa_0025r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2358,
+      "bytes": 4504900
+    },
+    {
+      "folio": "0056",
+      "leaf": 55,
+      "label": "25v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0056_fa_0025v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 3819219
+    },
+    {
+      "folio": "0057",
+      "leaf": 56,
+      "label": "26r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0057_fa_0026r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2358,
+      "bytes": 3767654
+    },
+    {
+      "folio": "0058",
+      "leaf": 57,
+      "label": "26v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0058_fa_0026v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 4505636
+    },
+    {
+      "folio": "0059",
+      "leaf": 58,
+      "label": "27r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0059_fa_0027r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2358,
+      "bytes": 4439512
+    },
+    {
+      "folio": "0060",
+      "leaf": 59,
+      "label": "27v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0060_fa_0027v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 3671378
+    },
+    {
+      "folio": "0061",
+      "leaf": 60,
+      "label": "28r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0061_fa_0028r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2358,
+      "bytes": 3702807
+    },
+    {
+      "folio": "0062",
+      "leaf": 61,
+      "label": "28v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0062_fa_0028v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 4391550
+    },
+    {
+      "folio": "0063",
+      "leaf": 62,
+      "label": "29r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0063_fa_0029r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2358,
+      "bytes": 4032670
+    },
+    {
+      "folio": "0064",
+      "leaf": 63,
+      "label": "29v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0064_fa_0029v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 3634846
+    },
+    {
+      "folio": "0065",
+      "leaf": 64,
+      "label": "30r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0065_fa_0030r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2358,
+      "bytes": 3690290
+    },
+    {
+      "folio": "0066",
+      "leaf": 65,
+      "label": "30v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0066_fa_0030v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 4349707
+    },
+    {
+      "folio": "0067",
+      "leaf": 66,
+      "label": "31r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0067_fa_0031r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2358,
+      "bytes": 4328789
+    },
+    {
+      "folio": "0068",
+      "leaf": 67,
+      "label": "31v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0068_fa_0031v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 3780298
+    },
+    {
+      "folio": "0069",
+      "leaf": 68,
+      "label": "32r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0069_fa_0032r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2358,
+      "bytes": 3757884
+    },
+    {
+      "folio": "0070",
+      "leaf": 69,
+      "label": "32v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0070_fa_0032v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 4285332
+    },
+    {
+      "folio": "0071",
+      "leaf": 70,
+      "label": "33r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0071_fa_0033r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2358,
+      "bytes": 4256533
+    },
+    {
+      "folio": "0072",
+      "leaf": 71,
+      "label": "33v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0072_fa_0033v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 3795572
+    },
+    {
+      "folio": "0073",
+      "leaf": 72,
+      "label": "34r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0073_fa_0034r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2358,
+      "bytes": 3814003
+    },
+    {
+      "folio": "0074",
+      "leaf": 73,
+      "label": "34v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0074_fa_0034v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 4415921
+    },
+    {
+      "folio": "0075",
+      "leaf": 74,
+      "label": "35r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0075_fa_0035r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2358,
+      "bytes": 4664415
+    },
+    {
+      "folio": "0076",
+      "leaf": 75,
+      "label": "35v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0076_fa_0035v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 3707004
+    },
+    {
+      "folio": "0077",
+      "leaf": 76,
+      "label": "36r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0077_fa_0036r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2358,
+      "bytes": 3782643
+    },
+    {
+      "folio": "0078",
+      "leaf": 77,
+      "label": "36v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0078_fa_0036v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 4695283
+    },
+    {
+      "folio": "0079",
+      "leaf": 78,
+      "label": "37r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0079_fa_0037r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2358,
+      "bytes": 4758592
+    },
+    {
+      "folio": "0080",
+      "leaf": 79,
+      "label": "37v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0080_fa_0037v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 3783417
+    },
+    {
+      "folio": "0081",
+      "leaf": 80,
+      "label": "38r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0081_fa_0038r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2358,
+      "bytes": 3786283
+    },
+    {
+      "folio": "0082",
+      "leaf": 81,
+      "label": "38v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0082_fa_0038v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 4653777
+    },
+    {
+      "folio": "0083",
+      "leaf": 82,
+      "label": "39r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0083_fa_0039r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2358,
+      "bytes": 4418479
+    },
+    {
+      "folio": "0084",
+      "leaf": 83,
+      "label": "39v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0084_fa_0039v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 3814229
+    },
+    {
+      "folio": "0085",
+      "leaf": 84,
+      "label": "40r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0085_fa_0040r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2358,
+      "bytes": 3433829
+    },
+    {
+      "folio": "0086",
+      "leaf": 85,
+      "label": "40v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0086_fa_0040v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 3495802
+    },
+    {
+      "folio": "0087",
+      "leaf": 86,
+      "label": "41r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0087_fa_0041r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2358,
+      "bytes": 3940749
+    },
+    {
+      "folio": "0088",
+      "leaf": 87,
+      "label": "41v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0088_fa_0041v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 3590910
+    },
+    {
+      "folio": "0089",
+      "leaf": 88,
+      "label": "42r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0089_fa_0042r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2358,
+      "bytes": 3743854
+    },
+    {
+      "folio": "0090",
+      "leaf": 89,
+      "label": "42v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0090_fa_0042v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 4425383
+    },
+    {
+      "folio": "0091",
+      "leaf": 90,
+      "label": "43r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0091_fa_0043r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2358,
+      "bytes": 4510401
+    },
+    {
+      "folio": "0092",
+      "leaf": 91,
+      "label": "43v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0092_fa_0043v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 3917130
+    },
+    {
+      "folio": "0093",
+      "leaf": 92,
+      "label": "44r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0093_fa_0044r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2358,
+      "bytes": 3888563
+    },
+    {
+      "folio": "0094",
+      "leaf": 93,
+      "label": "44v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0094_fa_0044v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 4476765
+    },
+    {
+      "folio": "0095",
+      "leaf": 94,
+      "label": "45r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0095_fa_0045r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2358,
+      "bytes": 3939447
+    },
+    {
+      "folio": "0096",
+      "leaf": 95,
+      "label": "45v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0096_fa_0045v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 3620755
+    },
+    {
+      "folio": "0097",
+      "leaf": 96,
+      "label": "46r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0097_fa_0046r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2358,
+      "bytes": 3718419
+    },
+    {
+      "folio": "0098",
+      "leaf": 97,
+      "label": "46v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0098_fa_0046v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 5000558
+    },
+    {
+      "folio": "0099",
+      "leaf": 98,
+      "label": "47r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0099_fa_0047r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2358,
+      "bytes": 4816563
+    },
+    {
+      "folio": "0100",
+      "leaf": 99,
+      "label": "47v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0100_fa_0047v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 3709701
+    },
+    {
+      "folio": "0101",
+      "leaf": 100,
+      "label": "48r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0101_fa_0048r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2358,
+      "bytes": 3445135
+    },
+    {
+      "folio": "0102",
+      "leaf": 101,
+      "label": "48v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0102_fa_0048v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 4007194
+    },
+    {
+      "folio": "0103",
+      "leaf": 102,
+      "label": "49r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0103_fa_0049r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2358,
+      "bytes": 4398747
+    },
+    {
+      "folio": "0104",
+      "leaf": 103,
+      "label": "49v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0104_fa_0049v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 3585092
+    },
+    {
+      "folio": "0105",
+      "leaf": 104,
+      "label": "50r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0105_fa_0050r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2358,
+      "bytes": 3590915
+    },
+    {
+      "folio": "0106",
+      "leaf": 105,
+      "label": "50v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0106_fa_0050v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 4396346
+    },
+    {
+      "folio": "0107",
+      "leaf": 106,
+      "label": "51r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0107_fa_0051r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2358,
+      "bytes": 4194042
+    },
+    {
+      "folio": "0108",
+      "leaf": 107,
+      "label": "51v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0108_fa_0051v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 3630891
+    },
+    {
+      "folio": "0109",
+      "leaf": 108,
+      "label": "52r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0109_fa_0052r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2358,
+      "bytes": 3437130
+    },
+    {
+      "folio": "0110",
+      "leaf": 109,
+      "label": "52v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0110_fa_0052v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 4034904
+    },
+    {
+      "folio": "0111",
+      "leaf": 110,
+      "label": "53r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0111_fa_0053r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2358,
+      "bytes": 3822573
+    },
+    {
+      "folio": "0112",
+      "leaf": 111,
+      "label": "53v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0112_fa_0053v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 3395221
+    },
+    {
+      "folio": "0113",
+      "leaf": 112,
+      "label": "54r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0113_fa_0054r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2358,
+      "bytes": 3534364
+    },
+    {
+      "folio": "0114",
+      "leaf": 113,
+      "label": "54v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0114_fa_0054v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 3979909
+    },
+    {
+      "folio": "0115",
+      "leaf": 114,
+      "label": "55r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0115_fa_0055r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2358,
+      "bytes": 4312238
+    },
+    {
+      "folio": "0116",
+      "leaf": 115,
+      "label": "55v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0116_fa_0055v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 3809565
+    },
+    {
+      "folio": "0117",
+      "leaf": 116,
+      "label": "56r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0117_fa_0056r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2358,
+      "bytes": 3600982
+    },
+    {
+      "folio": "0118",
+      "leaf": 117,
+      "label": "56v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0118_fa_0056v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 4092814
+    },
+    {
+      "folio": "0119",
+      "leaf": 118,
+      "label": "57r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0119_fa_0057r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2358,
+      "bytes": 3987716
+    },
+    {
+      "folio": "0120",
+      "leaf": 119,
+      "label": "57v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0120_fa_0057v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 3534379
+    },
+    {
+      "folio": "0121",
+      "leaf": 120,
+      "label": "58r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0121_fa_0058r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2358,
+      "bytes": 3762977
+    },
+    {
+      "folio": "0122",
+      "leaf": 121,
+      "label": "58v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0122_fa_0058v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 4279394
+    },
+    {
+      "folio": "0123",
+      "leaf": 122,
+      "label": "59r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0123_fa_0059r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2358,
+      "bytes": 4110919
+    },
+    {
+      "folio": "0124",
+      "leaf": 123,
+      "label": "59v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0124_fa_0059v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 3526234
+    },
+    {
+      "folio": "0125",
+      "leaf": 124,
+      "label": "60r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0125_fa_0060r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2358,
+      "bytes": 3350311
+    },
+    {
+      "folio": "0126",
+      "leaf": 125,
+      "label": "60v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0126_fa_0060v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 3974826
+    },
+    {
+      "folio": "0127",
+      "leaf": 126,
+      "label": "61r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0127_fa_0061r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2358,
+      "bytes": 4036284
+    },
+    {
+      "folio": "0128",
+      "leaf": 127,
+      "label": "61v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0128_fa_0061v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 3436972
+    },
+    {
+      "folio": "0129",
+      "leaf": 128,
+      "label": "62r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0129_fa_0062r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2358,
+      "bytes": 3689588
+    },
+    {
+      "folio": "0130",
+      "leaf": 129,
+      "label": "62v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0130_fa_0062v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 4214496
+    },
+    {
+      "folio": "0131",
+      "leaf": 130,
+      "label": "63r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0131_fa_0063r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2358,
+      "bytes": 4242284
+    },
+    {
+      "folio": "0132",
+      "leaf": 131,
+      "label": "63v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0132_fa_0063v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 3583347
+    },
+    {
+      "folio": "0133",
+      "leaf": 132,
+      "label": "64r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0133_fa_0064r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2358,
+      "bytes": 3475843
+    },
+    {
+      "folio": "0134",
+      "leaf": 133,
+      "label": "64v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0134_fa_0064v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 4115654
+    },
+    {
+      "folio": "0135",
+      "leaf": 134,
+      "label": "65r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0135_fa_0065r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2358,
+      "bytes": 4294718
+    },
+    {
+      "folio": "0136",
+      "leaf": 135,
+      "label": "65v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0136_fa_0065v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 3700479
+    },
+    {
+      "folio": "0137",
+      "leaf": 136,
+      "label": "66r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0137_fa_0066r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2358,
+      "bytes": 3618211
+    },
+    {
+      "folio": "0138",
+      "leaf": 137,
+      "label": "66v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0138_fa_0066v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 4307262
+    },
+    {
+      "folio": "0139",
+      "leaf": 138,
+      "label": "67r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0139_fa_0067r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2358,
+      "bytes": 4375514
+    },
+    {
+      "folio": "0140",
+      "leaf": 139,
+      "label": "67v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0140_fa_0067v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 3718936
+    },
+    {
+      "folio": "0141",
+      "leaf": 140,
+      "label": "68r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0141_fa_0068r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2358,
+      "bytes": 2759542
+    },
+    {
+      "folio": "0142",
+      "leaf": 141,
+      "label": "68v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0142_fa_0068v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 3676401
+    },
+    {
+      "folio": "0143",
+      "leaf": 142,
+      "label": "1r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0143_sy_0001r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2358,
+      "bytes": 2759543
+    },
+    {
+      "folio": "0144",
+      "leaf": 143,
+      "label": "1v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0144_sy_0001v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2375,
+      "bytes": 2792460
+    },
+    {
+      "folio": "0145",
+      "leaf": 144,
+      "label": "2r",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0145_sy_0002r.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2358,
+      "bytes": 2701395
+    },
+    {
+      "folio": "0146",
+      "leaf": 145,
+      "label": "2v",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0146_sy_0002v.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2420,
+      "bytes": 3009634
+    },
+    {
+      "folio": "0147",
+      "leaf": 146,
+      "label": "risguardia.posteriore",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0147_ye_risguardia.posteriore.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2342,
+      "bytes": 4036626
+    },
+    {
+      "folio": "0148",
+      "leaf": 147,
+      "label": "dorso",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0148_yh_dorso.jp2/full/1600,/0/default.jpg",
+      "width": 1068,
+      "height": 5000,
+      "bytes": 2531476
+    },
+    {
+      "folio": "0149",
+      "leaf": 148,
+      "label": "taglio.centrale",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0149_yl_taglio.centrale.jp2/full/1600,/0/default.jpg",
+      "width": 1068,
+      "height": 5000,
+      "bytes": 1816074
+    },
+    {
+      "folio": "0150",
+      "leaf": 149,
+      "label": "taglio.inferiore",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0150_yn_taglio.inferiore.jp2/full/1600,/0/default.jpg",
+      "width": 1455,
+      "height": 5000,
+      "bytes": 2180517
+    },
+    {
+      "folio": "0151",
+      "leaf": 150,
+      "label": "taglio.superiore",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0151_yp_taglio.superiore.jp2/full/1600,/0/default.jpg",
+      "width": 1455,
+      "height": 5000,
+      "bytes": 1871823
+    },
+    {
+      "folio": "0152",
+      "leaf": 151,
+      "label": "piatto.posteriore",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0152_za_piatto.posteriore.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 2313,
+      "bytes": 3626551
+    },
+    {
+      "folio": "0153",
+      "leaf": 152,
+      "label": "colorchecker",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0153_zx_colorchecker.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 1459,
+      "bytes": 1338240
+    },
+    {
+      "folio": "0154",
+      "leaf": 153,
+      "label": "scala.millimetrica",
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Urb.lat.632/Urb.lat.632_0154_zz_scala.millimetrica.jp2/full/1600,/0/default.jpg",
+      "width": 1600,
+      "height": 990,
+      "bytes": 1328364
+    }
+  ],
+  "skipped_leaves": []
+}

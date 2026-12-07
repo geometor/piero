@@ -1,0 +1,19 @@
+Editorial Notes — Folio 0050 (f. 22v)
+=====================================
+
+- **Manuscript foliation**: Verso of f. 22 (Cod. Urb. lat. 632, scan ``0050``, 1600 x 2375 px).
+- **Marginalia**:
+  - Rubricated Roman case numeral ``LIII.`` in the left margin beside the two-line red initial ``S`` (line 14).
+  - Rubricated Roman case numeral ``.LIIII.`` in the left margin beside the two-line red initial ``S`` (line 28).
+- **Scribal notes**:
+  - Line 6: MS omits the word ``radicem`` before ``18 97/128`` (supplied implicitly from the preceding division by 4 of :math:`\sqrt{75\frac{1}{32}}`; compare line 11 ``radicem 18 27/128`` and line 12 ``radice ipsius 18 97/128``).
+  - Line 7: MS writes ``BDEH`` (variant for the inscribed square ``BDFH`` of Cases XL–XLII).
+  - Line 8: MS cites ``p̄ XL. hui⁹`` for the circle area :math:`38\frac{1}{2}` (actually Case XLV).
+  - Line 9: Dittography/anticipation ``est circulus 24 1/2`` (preserving MS text verbatim).
+  - Line 11: Scribal slip ``18 27/128`` for ``18 97/128`` (corrected by Piero himself on the very next line).
+  - Line 16: Proof of Case LIII opens with red initial ``S`` (``Si linea que aufert...``).
+  - Line 23: MS names the equilateral triangle ``ABC`` (having labeled its center vertex ``G`` and sides ``AB, AG, BG`` on lines 18–19).
+  - Line 24: MS writes ``auferat`` (preserved verbatim).
+- **Diagrams**:
+  - ``0050.g1``: Left red-ink circle labeled ``52`` with vertical diameter ``7`` and an upper-left chord cutting off one-eighth of the circumference, annotated along the arc ``4 13/16 m Rx 18 97/128`` (Case LII).
+  - ``0050.g2``: Right red-ink circle labeled ``53`` with vertical diameter, center ``g``, and an upper horizontal chord ``A ... b`` cutting off one-sixth of the circumference, annotated ``6 5/12 m Rx 28 35/256`` (Case LIII).

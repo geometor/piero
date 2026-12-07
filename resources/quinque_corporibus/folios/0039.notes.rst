@@ -1,0 +1,13 @@
+Editorial Notes — Folio 0039 (f. 17r)
+=====================================
+
+- **Manuscript foliation**: ``17`` in dark ink at the upper right margin.
+- **Marginalia**:
+  - Rubricated Roman case numeral ``XXXVI`` in the left margin beside the rubricated initial ``S`` (line 13).
+  - Rubricated Roman case numeral ``XXXVII`` in the left margin beside the rubricated initial ``P`` (line 25).
+- **Scribal notes**:
+  - Lines 6–7: Dittography ``cum radice ipsius 20 additis 2`` repeated twice (with faint cancellation/underdotting strokes on the second occurrence).
+  - Line 27: MS reads ``in .viii.a .xiii.i`` (citing Campanus's Euclid Book XIII, prop. 9).
+- **Diagrams**: Two side-by-side red-ink regular pentagons inscribed in circles in the lower margin:
+  - ``0039.g1``: Pentagon ``A, E, b, c, d`` (labeled ``35``) with sides ``4`` and vertical perpendicular ``AF`` inscribed in Italian: ``Rx de la soma che fa Rx 320 posta sopra 20`` (Case XXXV).
+  - ``0039.g2``: Pentagon ``A, E, b, c, d`` (labeled ``36``) with sides ``4``, horizontal chord ``Eb`` labeled ``Rx de 20 p 2``, and perpendicular ``AF`` labeled ``Rx 10 m Rx 20`` (Case XXXVI).

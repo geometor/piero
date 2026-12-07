@@ -1,0 +1,14 @@
+Folio 0139 (MS f. 67r) — Tractatus Quartus (Unnumbered Case XVIII continued)
+=============================================================================
+
+- **Foliation**: Arabic numeral ``67`` in the upper-right margin.
+- **Structure**:
+  - Lines 1–3 finish the problem statement of the unnumbered final triangle-incircle case (begun on f. 66v: base ``BC = 14``, incircle diameter ``8``, contact point ``E`` with ``BE = 6``; find ``AB`` and ``AC``).
+  - Line 4 begins the solution (``Tu habes triangulum .ABC. ...``) with a two-line rubricated red initial ``T``.
+- **Scribal observations**:
+  - Line 14: MS writes ``chathetus`` immediately followed by ``cathetus``.
+  - Line 17: MS writes ``quanlibet`` (for ``quamlibet``).
+  - Lines 21–22: MS writes ``re-sta`` (for ``restat``, which appears in full on line 28).
+  - Line 27: MS writes ``5 55/105`` (scribal slip for :math:`5\frac{55}{169}`, computed accurately in the subtraction :math:`36 - 5\frac{55}{169} = 30\frac{114}{169}` on line 28).
+  - Faint circular ink show-through in the lower-left blank area from the Vatican Library ownership stamp on verso f. 67v (folio 0140).
+- **Diagrams**: None on this recto.

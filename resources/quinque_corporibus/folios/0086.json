@@ -1,0 +1,36 @@
+{
+  "folio": "0086",
+  "ms_folio": "f. 40v",
+  "section": "tractatus_3",
+  "role": "content",
+  "cases_started": [
+    "V"
+  ],
+  "verified_vision": true,
+  "transcription_blocked": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0086.g1",
+      "file": "0086.g1.png",
+      "svg_file": "",
+      "bbox": [
+        440,
+        625,
+        785,
+        737
+      ],
+      "bbox_xyxy": [
+        440,
+        625,
+        1225,
+        1362
+      ],
+      "type": "diagram",
+      "label": "Case IIII \u2014 Large Diagram of Icosahedron Inscribed in Cube",
+      "caption": "Large central red-ink perspective construction of the regular icosahedron inscribed in cube 1, 2, 3, 4 / 11, 12, 13, 14 with vertex and face-center annotations.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

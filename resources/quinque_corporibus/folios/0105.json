@@ -1,0 +1,33 @@
+{
+  "folio": "0105",
+  "ms_folio": "f. 50r",
+  "section": "tractatus_4",
+  "role": "content",
+  "cases_started": [],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0105.g1",
+      "file": "0105.g1.png",
+      "svg_file": "",
+      "bbox": [
+        625,
+        1635,
+        500,
+        480
+      ],
+      "bbox_xyxy": [
+        625,
+        1635,
+        1125,
+        2115
+      ],
+      "type": "diagram",
+      "label": "Meridian Chords EI, FH and Face Altitudes PQ, QR, GR",
+      "caption": "Red-ink construction of the circle chords EI, FH, EN and altitudes PQ, QR, GR for computing the surface area of the 72-faced polyhedron, f. 50r.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

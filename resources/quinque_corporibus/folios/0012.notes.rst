@@ -1,0 +1,18 @@
+Folio 3v — Triangle Area and Determining Sides from Area (Tractatus Primus)
+===========================================================================
+
+- **Manuscript**: Biblioteca Apostolica Vaticana, Cod. Urb. lat. 632, ``f. 3v`` (scan ``0012``, 1600 x 2375 px)
+- **Rubrication & Structure**:
+  - Lines 1–3 finish the general cathetus rule from ``f. 3r`` (``0011``).
+  - Line 4: two-line red initial ``S`` opens the theorem on triangle area (*Superficies trianguli habetur...*).
+  - Line 7: two-line red initial ``H`` opens the worked examples (equilateral side 4 with area :math:`\sqrt{48}` and 13–14–15 triangle with area 84, citing Euclid I.41).
+  - Line 24: two-line red initial ``E`` opens the converse theorem (*Ex notitia superficiei et lateris unius...*).
+  - Line 26: two-line red initial ``C`` opens the worked example (area 84, base 14), continuing onto ``f. 4r`` (``0013``). No marginal Roman case numerals appear.
+- **Diagrams**:
+  - Two red-ink geometric diagrams in the lower margin:
+
+    1. ``0012.g1.png`` (left): Equilateral triangle ``A b c`` with vertical cathetus ``A d`` and sides labeled ``4``, ``4``, ``4``.
+    2. ``0012.g2.png`` (right): Triangle ``A b c`` with vertical cathetus ``A d`` labeled ``12``, base ``b c`` labeled ``14``, and lateral sides labeled ``℞ 208`` (left) and ``℞ 180`` (right).
+- **Scribal Notes**:
+  - Lines 9–10 contain a line-break dittography (``mul- / multiplicatum``).
+  - Full-folio transcription deferred (``transcription_blocked: true``) due to an automated recitation filter on the folio output; both red-ink diagram crops (``0012.g1.png``, ``0012.g2.png``) are saved and verified.

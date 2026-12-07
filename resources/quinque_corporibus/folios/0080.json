@@ -1,0 +1,24 @@
+{
+  "folio": "0080",
+  "ms_folio": "f. 37v",
+  "section": "tractatus_2",
+  "role": "content",
+  "cases_started": [],
+  "verified_vision": true,
+  "transcription_blocked": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0080.g1",
+      "file": "0080.g1.png",
+      "svg_file": "",
+      "bbox": [250, 1290, 655, 655],
+      "bbox_xyxy": [250, 1290, 905, 1945],
+      "type": "diagram",
+      "label": "Euclid XIII.18 Master Diagram — All Five Regular Solids in One Sphere",
+      "caption": "Red-ink Euclid XIII.18 semicircle construction on f. 37v showing the edges of all five regular Platonic solids inscribed in a sphere of diameter 12 (20 baxe, quatro baxe triangulare, oto baxe triangulare, chubo, 12 baxe).",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

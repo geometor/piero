@@ -1,0 +1,9 @@
+et radix radicis ipsius :math:`1481\frac{13}{27}` est latus hexagoni quod querebatur.
+
+.. rubric:: De Ottagono.
+
+Ottagonus est superficies otto laterum equalium, que descripta in circulo contingit illum angulis suis omnibus, ac in otto triangulos resoluitur, per quos habetur superficies per cathetum et per latus eius quod fit basis unius otto ipsorum triangulorum. Exemplum.
+
+**XL.** Dato circulo cuius diameter sit 7, latus ottagoni ab eo contenti inquirendum est.
+
+Hec etiam superficies non necessaria ad quinque corpora regularia, attamen minus dimittenda. Aduerte itaque quantum sit latus maiores quadrati quod fieri possit maius in eiusmodi circulo qui ipsum ottagonum circumscribit. Scis enim quod uis diametri circuli est 49, cuius mediam partem capias, que est :math:`24\frac{1}{2}`, et radix :math:`24\frac{1}{2}` est quodlibet latus quadratare que maior fieri possit. Nam diameter suus est 7, qui est BF, et quadrangulus est BDFH. Et per penultimam primi Euclidis habes quod diameter BF potest quantum due linee BD et DF, que tenent angulum D qui rectus est, et inter se equales sunt; BF potest 49, et BD et DF eorum uires simul iuncte efficiunt 49, et cum sint equales, quelibet potest :math:`24\frac{1}{2}`, quia quelibet est latus quadrati. Nunc bipartito diuidas BD, quod est quadrati latus et est :math:`24\frac{1}{2}`, sicut radix in puncto I, que fit :math:`6\frac{1}{8}`. Nunc habes ottagonum ABCDEFGH, cuius centrum est K. Nunc trahe KA transeuntem per I, que linea erit medietas diametri et erit :math:`3\frac{1}{2}`. Et BI est radix :math:`6\frac{1}{8}`. Et tu uis AB, que potest quantum BI et AI. Igitur multiplica in se AK, que est :math:`3\frac{1}{2}`, dempta

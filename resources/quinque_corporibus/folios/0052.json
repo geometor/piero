@@ -1,0 +1,23 @@
+{
+  "folio": "0052",
+  "ms_folio": "f. 23v",
+  "section": "tractatus_1",
+  "role": "content",
+  "cases_started": [],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0052.g1",
+      "file": "0052.g1.png",
+      "svg_file": "",
+      "bbox": [640, 860, 450, 455],
+      "bbox_xyxy": [640, 860, 1090, 1315],
+      "type": "diagram",
+      "label": "Fig. 56 (Tr. I, Casus LVI / MS marg. LVII)",
+      "caption": "Red-ink circle with inscribed equilateral triangle, vertical diameter, upper chord A-b cutting off 1/3 of the circumference, and segment label 12 5/6 m Rx 28 59/2304.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

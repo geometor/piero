@@ -1,0 +1,13 @@
+Reliquum fuit :math:`\frac{2}{3}`, quod fuit 8, qui multiplicatus per 4 efficit 32. Igitur totus diameter fuit 12.
+
+**L.** Si de diametro circuli qui est ulnarum 10, linea ulnarum :math:`9\frac{1}{2}` resecant ulnas 3, in qua sui parte linea diuidat? querendum est.
+
+Sic age. Multiplica inuicem diametri partes, quarum una est 3, altera 7. Multiplica ter 7, erit 21. Nunc si dicas: Fac de :math:`9\frac{1}{2}` partes duas huiusmodi, quarum ad inuicem facta multiplicatio reddat 21. Ponamus partem unam esse 1 rem, et alteram :math:`9\frac{1}{2}` dempta 1 re. Multiplicata semel una res in :math:`9\frac{1}{2}` deducta 1 re, erint res :math:`9\frac{1}{2}` dempto 1 censu. Et tu uis 21. Instaura partes, hebebis :math:`9\frac{1}{2}` equantem censu 1 et 21 numerum. Dimidiando res, erunt :math:`4\frac{3}{4}`; multiplicate in se fiet :math:`22\frac{9}{16}`. Deduc numerum qui est 21, remanet :math:`1\frac{9}{16}`, cuius radix deductis rebus dimidiatis ualet res, que fuit de partibus linee. Et altera fuit :math:`4\frac{3}{4}` addita radice ipsius :math:`1\frac{9}{16}`. Itaque habes quod pars una est :math:`4\frac{3}{4}` remota radice ipsius :math:`1\frac{9}{16}`, et alia :math:`4\frac{3}{4}` addita radice ipsius :math:`1\frac{9}{16}`, id est una :math:`3\frac{1}{2}`, alia 6.
+
+**LI.** Circuli superficies est 28. Quot erit sua circunferentia?
+
+Circunferentia circuli est multiplicatio diametri per :math:`3\frac{1}{7}`. Et quia quadrangulus latera quatuor habet, multiplica quater :math:`3\frac{1}{7}`, fiet :math:`12\frac{4}{7}`. Multiplica uigesies otties :math:`12\frac{4}{7}`, erit 352, et radix 352 est eius circunferentia.
+
+**LII.** Si sit circulus cuius diameter sit 7, et linea auferat ottauam partem sue circunferentie, quid auferet de superficie? inueniendum est.
+
+Per quatragesimam huius habes quod quatuor trianguli

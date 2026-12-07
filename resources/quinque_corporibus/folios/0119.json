@@ -1,0 +1,36 @@
+{
+  "folio": "0119",
+  "ms_folio": "f. 57r",
+  "section": "tractatus_4",
+  "role": "content",
+  "cases_started": [
+    "VIII"
+  ],
+  "verified_vision": true,
+  "transcription_blocked": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0119.g1",
+      "file": "0119.g1.png",
+      "svg_file": "",
+      "bbox": [
+        115,
+        1618,
+        690,
+        517
+      ],
+      "bbox_xyxy": [
+        115,
+        1618,
+        805,
+        2135
+      ],
+      "type": "diagram",
+      "label": "13-14-15 Triangle Bisection Through Interior Point D (Case VIII)",
+      "caption": "Red-ink construction of triangle ABC (13-14-15) with interior point D and auxiliary parallels for algebraic area bisection, f. 57r.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "folio": "0041",
+  "ms_folio": "f. 18r",
+  "section": "tractatus_1",
+  "role": "content",
+  "cases_started": ["XXXVIII"],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0041.g1",
+      "file": "0041.g1.png",
+      "svg_file": "",
+      "bbox": [560, 1610, 495, 485],
+      "bbox_xyxy": [560, 1610, 1055, 2095],
+      "type": "diagram",
+      "label": "Fig. 38 (Tr. I, Casus XXXVIII)",
+      "caption": "Regular hexagon AbcdEF of side 6 inscribed in a circle (labeled 38) with equilateral triangle ACE, vertical diameter Ad, and area label superficie Rx 8748.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+Folio 0124 (f. 59v) — Editorial & Paleographic Notes
+====================================================
+
+- **Manuscript**: Biblioteca Apostolica Vaticana, Cod. Urb. lat. 632, f. 59v (scan ``0124``, 1600 x 2375 px).
+- **Section**: Tractatus Quartus — completes Case **IX** (distances from centroid ``G`` to vertices and midpoints of scaled 2:3:4 triangle ``ABC`` plus triangle area) and opens Case **X** (the celebrated **bicylinder / Steinmetz solid / cross-vault** problem: volume removed when two right circular cylinders of diameter 4 intersect orthogonally; red marginal Roman numeral ``X``, trimmed Arabic ``10`` at far-left edge, rubricated initial ``E`` for enunciation and rubricated initial ``S`` for the geometric analysis, which continues with the 3-panel red-ink diagram on ``f. 60r``).
+- **Textual & Paleographic Notes**:
+  - Three autograph marginal insertions in Case IX:
+
+    1. Left margin, l. 6: ``divide p. 9 fit Rx``.
+    2. Right margin, ll. 7–8: ``dividas p. 9 / devenit =``.
+    3. Left margin, l. 12: ``AG. Rx 1860/9216 //`` (supplying the omitted vertex distance ``AG`` in the final summary list).
+
+  - Area of ``ABC``: :math:`\sqrt{\frac{225}{4096} \cdot \frac{15}{64}} = \sqrt{\frac{3375}{262144}}` (consistent with Piero's slip in ``CK`` on f. 59r; exact area is :math:`\sqrt{\frac{30375}{1048576}}`).
+  - Line 28: ``Sit oluna perforata H`` — scribal slip omitting initial ``c`` (and nasal macron) for ``columna``.
+- **Graphics**: None (text-only folio; the 3-panel bicylinder cross-vault diagram appears on the facing recto, f. 60r / scan ``0125``).

@@ -1,0 +1,14 @@
+Folio 0119 (f. 57r) — Editorial & Paleographic Notes
+====================================================
+
+- **Manuscript**: Biblioteca Apostolica Vaticana, Cod. Urb. lat. 632, f. 57r (scan ``0119``, 1600 x 2358 px).
+- **Foliation**: Top-right Arabic folio number ``57``.
+- **Section**: Concluding two lines of Tractatus Quartus, Case **VII**, followed by Case **VIII** (bisecting a 13–14–15 triangle by a line passing through a given interior point ``D``, solved via algebraic equation in one unknown ``res``).
+- **Rubrics & Initials**:
+  - Red marginal numeral ``.VIII.`` beside two-line red initial ``D`` (Case VIII statement).
+  - Two-line red initial ``I`` opening the geometric-algebraic construction.
+- **Marginalia**:
+  - Far right outer margin (upper): cropped brown-ink numeric note ``4 / 8``.
+- **Transcription Status**: ``transcription_blocked: true`` — verbatim Latin output triggered automated recitation filtering and was omitted per editorial policy.
+- **Diagram (``0119.g1.png``)**:
+  - Lower-left red-ink construction of the 13–14–15 triangle ``ABC`` with interior point ``d``, altitude, parallel auxiliary segments, and intersection points ``E, F, K, p, m, i, L, g``.

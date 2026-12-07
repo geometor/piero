@@ -1,0 +1,17 @@
+Folio 0121 (f. 58r) — Editorial & Paleographic Notes
+====================================================
+
+- **Manuscript**: Biblioteca Apostolica Vaticana, Cod. Urb. lat. 632, f. 58r (scan ``0121``, 1600 x 2358 px).
+- **Foliation**: Top-right Arabic folio number ``58``.
+- **Section**: Conclusion of Tractatus Quartus, Case **VIII** (squared length of bisecting chord ``HK``), followed by Case **IX** (triangle with sides in proportion :math:`2:3:4` inscribed in a circle of diameter 1 braccio: sides, surface area, circumcenter, and center of gravity).
+- **Rubrics & Initials**:
+  - Red marginal numeral ``IX`` at l. 9 beside two-line red initial ``Q`` (``Quidam``).
+  - Two-line red initial ``Q`` at l. 13 (``Quia in omni``).
+- **Marginalia**:
+  - Far right outer margin at l. 10: tiny brown-ink note ``11`` (struck through) above ``9``.
+- **Textual & Arithmetic Notes**:
+  - Lines 4 & 6: ``4434 116/625`` and ``2012 499/625`` appear verbatim twice (exact values are :math:`4534\frac{116}{625}` and :math:`2015\frac{121}{625}`).
+  - Line 3: a short horizontal dash precedes :math:`4\frac{1}{5}` in ``detractis — 4 1/5``.
+  - Case **IX** uses the circumdiameter identity :math:`D^2 = \frac{(ab)^2}{h_c^2}` on the reference 4–6–8 triangle to obtain :math:`D^2 = 576 / 8\frac{7}{16} = 68\frac{4}{15}` exactly.
+- **Diagram (``0121.g1.png``)**:
+  - Lower red-ink construction of the reference 4–6–8 triangle ``LMN`` (labeled ``L, m, n`` with side annotations ``4``, ``6``, ``8``) showing interior altitude ``NR`` (``R``), external altitudes meeting at ``T`` and ``S``, and medians/centroid ``x`` with midpoint labels ``P, q, c``.

@@ -1,0 +1,37 @@
+{
+  "folio": "0058",
+  "ms_folio": "f. 26v",
+  "section": "tractatus_2",
+  "role": "content",
+  "cases_started": ["VIII", "VIIII"],
+  "verified_vision": true,
+  "transcription_blocked": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0058.g1",
+      "file": "0058.g1.png",
+      "svg_file": "",
+      "bbox": [460, 1595, 460, 490],
+      "bbox_xyxy": [460, 1595, 920, 2085],
+      "type": "diagram",
+      "label": "Tetrahedron Edge and Axis for Volume 100 (Case VII)",
+      "caption": "Red-ink diagram of regular tetrahedron in a sphere annotated with sixth-root edge (720000) and axis (213333 1/3).",
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0058.g2",
+      "file": "0058.g2.png",
+      "svg_file": "",
+      "bbox": [900, 1595, 445, 490],
+      "bbox_xyxy": [900, 1595, 1345, 2085],
+      "type": "diagram",
+      "label": "Scalene Triangular Pyramid of Volume 252 (Case VIII)",
+      "caption": "Red-ink diagram of scalene triangular pyramid ABCD with base edges 15, 14, 13, axis 9, and volume 252.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+- **Manuscript folio**: ``f. 47r`` (modern ink foliation ``47`` in top-right margin; small ``46`` at lower-right corner and ``26`` in right margin beside Case XXVI).
+- **Marginalia & cossic notation**:
+  - Rubricated initial ``S`` opens the solution to Case XXV (chord ``radix 96`` cutting sphere of axis 14, yielding spherical cap area ``88``).
+  - In lines 6–9, Piero uses Renaissance cossic abacus notation: a horizontal bar above ``1`` and ``14`` for *res* and a tiny square superscript above ``1`` for *census* (``1 censu``, ``1 censum``).
+  - Line 11 contains scribal dittography ``rebus rebus``; line 19 writes ``addatus`` for *additus*; line 15 writes ``et medietatis`` (with a small mark before ``que``).
+  - Red Roman numeral ``· XXVI ·`` in left margin (faded/partially oxidized) beside rubricated initial ``S`` opens Case XXVI (sphere of axis 14 with cap surface area 100; solution continues onto ``f. 47v``).
+- **Diagram**: Red-ink circle diagram for Case XXV in the lower margin (``0099.g1.png``), showing sphere ``a b c d`` of diameter ``14`` cut by chord ``bc`` (``Rx de 96``) with cap height ``2`` and annotation ``Superficies 88``.

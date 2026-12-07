@@ -1,0 +1,23 @@
+{
+  "folio": "0018",
+  "ms_folio": "f. 6v",
+  "section": "tractatus_1",
+  "role": "content",
+  "cases_started": [],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0018.g1",
+      "file": "0018.g1.png",
+      "svg_file": "",
+      "bbox": [690, 1600, 648, 524],
+      "bbox_xyxy": [690, 1600, 1338, 2124],
+      "type": "diagram",
+      "label": "Triangle A-b-c (15, 13, 14) Bisected by Parallel Line F-G",
+      "caption": "Red-ink triangle A b c with sides 15, 13, 14, vertical altitude A d, and parallel line F G cutting off area 42 in the lower margin of f. 6v.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

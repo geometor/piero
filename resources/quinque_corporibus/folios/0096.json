@@ -1,0 +1,88 @@
+{
+  "folio": "0096",
+  "ms_folio": "f. 45v",
+  "section": "tractatus_3",
+  "role": "content",
+  "cases_started": ["XX", "XXI"],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0096.g1",
+      "file": "0096.g1.png",
+      "svg_file": "",
+      "bbox": [160, 165, 265, 260],
+      "bbox_xyxy": [160, 165, 425, 425],
+      "type": "diagram",
+      "label": "Case XIX — Sphere Volume Circle (179 2/3, Diameter 7)",
+      "caption": "Pale red-ink top-left marginal circle for Case XIX labeled 19, 'quadrato 179 2/3', and 7.",
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0096.g2",
+      "file": "0096.g2.png",
+      "svg_file": "",
+      "bbox": [185, 430, 270, 285],
+      "bbox_xyxy": [185, 430, 455, 715],
+      "type": "diagram",
+      "label": "Case XIX — Equivalent-Volume Cube Square",
+      "caption": "Pale red-ink upper-left marginal square for Case XIX labeled 19 and 'Rx cuba de 179 2/3'.",
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g3",
+      "graphic_id": "0096.g3",
+      "file": "0096.g3.png",
+      "svg_file": "",
+      "bbox": [165, 1245, 300, 315],
+      "bbox_xyxy": [165, 1245, 465, 1560],
+      "type": "diagram",
+      "label": "Case XX — Given Cube of Volume 64",
+      "caption": "Pale red-ink lower-left marginal square for Case XX labeled 20, edge 4, and 'quadrato 64'.",
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g4",
+      "graphic_id": "0096.g4",
+      "file": "0096.g4.png",
+      "svg_file": "",
+      "bbox": [160, 1575, 375, 410],
+      "bbox_xyxy": [160, 1575, 535, 1985],
+      "type": "diagram",
+      "label": "Case XX — Equivalent-Volume Sphere Circle",
+      "caption": "Pale red-ink lower-left circle for Case XX labeled 20 with vertical diameter 'Rx cuba de 122 2/11'.",
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g5",
+      "graphic_id": "0096.g5",
+      "file": "0096.g5.png",
+      "svg_file": "",
+      "bbox": [595, 1620, 400, 345],
+      "bbox_xyxy": [595, 1620, 995, 1965],
+      "type": "diagram",
+      "label": "Case XXI — Given Sphere Circle (Volume 179 2/3, Diameter 7)",
+      "caption": "Pale red-ink lower-center circle for Case XXI labeled 21, 'quadrato 179 2/3', and 7.",
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g6",
+      "graphic_id": "0096.g6",
+      "file": "0096.g6.png",
+      "svg_file": "",
+      "bbox": [995, 1665, 320, 300],
+      "bbox_xyxy": [995, 1665, 1315, 1965],
+      "type": "diagram",
+      "label": "Case XXI — Equivalent-Volume Equilateral Cone",
+      "caption": "Pale red-ink lower-right equilateral triangle/cone for Case XXI labeled 21 with vertical axis 'Rx cuba de 514 1/2'.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

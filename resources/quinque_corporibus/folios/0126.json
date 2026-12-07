@@ -1,0 +1,34 @@
+{
+  "folio": "0126",
+  "ms_folio": "f. 60v",
+  "section": "tractatus_4",
+  "role": "content",
+  "cases_started": [],
+  "verified_vision": true,
+  "transcription_blocked": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0126.g1",
+      "file": "0126.g1.png",
+      "svg_file": "",
+      "bbox": [
+        315,
+        1616,
+        1005,
+        524
+      ],
+      "bbox_xyxy": [
+        315,
+        1616,
+        1320,
+        2140
+      ],
+      "type": "diagram",
+      "label": "Case X — Sphere-with-Cone vs. Bicylinder-with-Pyramid Comparison",
+      "caption": "Paired red-ink 3D comparison diagram for Case X showing (left) sphere EKMF with equatorial circle KLMI and inscribed cone KEM alongside (right) the intersecting-cylinder bicylinder TRXS/VRYS with its inscribed square pyramid, f. 60v.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+Folio 0127 (f. 61r) — Editorial & Paleographic Notes
+====================================================
+
+- **Manuscript**: Biblioteca Apostolica Vaticana, Cod. Urb. lat. 632, f. 61r (scan ``0127``, 1600 x 2358 px; modern ink foliation ``61`` in top-right margin; small marginal Arabic ``11`` below a crossed-out ``14`` in right margin beside Case XI).
+- **Section**: Tractatus Quartus — completes Case **X** (bicylinder volume :math:`42\frac{2}{3}` cubic braccia, l. 1) and opens Case **XI** (red marginal Roman numeral ``XI``, rubricated 2-line initial ``E`` for enunciation and rubricated 2-line initial ``S`` for the geometric proof): computing the concave surface area of a **groin cross-vault** (``testudo seu volta per modum crucis``) of 8-braccia square plan and height 4 by subtracting the four triangular groin spandrels (``4 scachetti``) from the full :math:`8 \times 8` barrel-vault surface (:math:`\frac{22}{7} \cdot 8 \cdot 8 = 201\frac{1}{7}`).
+- **Textual & Paleographic Notes**:
+  - Line 12: Piero added ``AEC et`` in the right margin with an insertion caret after ``cruceria`` so both diagonal crossing arches (``AEC`` and ``BED``) are named.
+  - Line 14: ``BHG`` — scribal slip for ``BHC`` (named ``secundus BHC`` in l. 11).
+  - Line 23: cites ``per XXXIIIam Ii Spere et Coni Archimedis`` (cf. ``XXXIIIIam`` on ``f. 60v``), followed by line-break dittography ``cuius / cuius`` across ll. 23–24.
+- **Diagram (``0127.g1.png``)**:
+  - Lower-margin fine red-ink perspective architectural drawing of the groin cross-vault over square base ``A B C D`` with center ``F``, intersecting semicircular/elliptical vault arches, and central vault crown ``E``.

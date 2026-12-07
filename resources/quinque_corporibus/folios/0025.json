@@ -1,0 +1,24 @@
+{
+  "folio": "0025",
+  "ms_folio": "f. 10r",
+  "section": "tractatus_1",
+  "role": "content",
+  "cases_started": [],
+  "verified_vision": true,
+  "transcription_blocked": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0025.g1",
+      "file": "0025.g1.png",
+      "svg_file": "",
+      "bbox": [316, 1600, 538, 493],
+      "bbox_xyxy": [316, 1600, 854, 2093],
+      "type": "diagram",
+      "label": "Square (side 3, area 9)",
+      "caption": "Red-ink square with sides labeled 3 and interior area 9 in the lower-left margin of f. 10r.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

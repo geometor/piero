@@ -1,0 +1,36 @@
+{
+  "folio": "0069",
+  "ms_folio": "f. 32r",
+  "section": "tractatus_2",
+  "role": "content",
+  "cases_started": ["XXVII"],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0069.g1",
+      "file": "0069.g1.png",
+      "svg_file": "",
+      "bbox": [315, 475, 180, 160],
+      "bbox_xyxy": [315, 475, 495, 635],
+      "type": "plate",
+      "label": "Illuminated Initial C (De Corpore Duodecim Basium)",
+      "caption": "Gold-and-white-vine illuminated initial C opening the section De corpore duodecim basium penthagonalium on f. 32r.",
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0069.g2",
+      "file": "0069.g2.png",
+      "svg_file": "",
+      "bbox": [890, 1620, 525, 515],
+      "bbox_xyxy": [890, 1620, 1415, 2135],
+      "type": "diagram",
+      "label": "Dodecahedron of Edge 4 in a Sphere (Case XXVII)",
+      "caption": "Red-ink diagram of regular dodecahedron of edge 4 inscribed in a sphere for Case XXVII, with diameter radix(72 + radix 2880).",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

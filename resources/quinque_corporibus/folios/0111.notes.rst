@@ -1,0 +1,13 @@
+Folio 0111 (f. 53r) — Editorial & Paleographic Notes
+====================================================
+
+- **Manuscript**: Biblioteca Apostolica Vaticana, Cod. Urb. lat. 632, f. 53r (scan ``0111``, 1600 x 2358 px).
+- **Foliation**: Top-right Arabic folio number ``53``.
+- **Section**: Continuation of Tractatus Quartus, Case **III** (32-faced truncated dodecahedron): exact cancellation of the 8 radical terms yielding the rational squared edge :math:`KL^2 = 3\frac{1}{5}`, circumsphere diameter :math:`\sqrt{59\frac{1}{5} + \sqrt{2880}}`, triangular surface area :math:`\sqrt{768}`, and setup for the 12 decagonal faces.
+- **Textual & Orthographic Notes**:
+  - ``per que habebis`` (l. 5): manuscript omits the numeral ``2`` after ``per`` (mathematically dividing :math:`\sqrt{20}-2` by 2 to obtain :math:`\sqrt{5}-1`).
+  - ``ex / ex vi HF`` (ll. 6–7): verbatim line-break dittography of ``ex``.
+  - ``est est radix 2 2/5`` (l. 23): verbatim scribal dittography of ``est``.
+  - All eight intermediate terms in ll. 12–14 (:math:`12 + \sqrt{115\frac{1}{5}} + \sqrt{16} + \sqrt{12\frac{4}{5}} - \sqrt{28\frac{4}{5}} - \sqrt{23\frac{1}{25}} - \sqrt{80} - \sqrt{64}`) simplify exactly to :math:`\frac{16}{5} = 3\frac{1}{5}`.
+- **Diagram (``0111.g1.png``)**:
+  - Lower-right red-ink circle with center ``A`` and inscribed pentagonal/decagonal subdivision triangle ``ABC`` showing points ``B``, ``K``, ``D``, ``L``, ``C`` along the outer tangent/secant side of the truncated pentagonal face.

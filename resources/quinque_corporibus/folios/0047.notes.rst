@@ -1,0 +1,19 @@
+Editorial Notes — Folio 0047 (f. 21r)
+=====================================
+
+- **Manuscript foliation**: ``21`` in dark ink at the upper right margin.
+- **Marginalia**:
+  - Rubricated Roman case numeral ``XLV.`` in the left margin beside the rubricated initial ``S`` (line 8).
+  - Rubricated Roman case numeral ``XLVI.`` in the left margin beside the rubricated initial ``C`` (line 16).
+  - Rubricated Roman case numeral ``XLVII.`` in the left margin beside the rubricated initial ``S`` (line 21).
+- **Scribal notes**:
+  - Line 2: ``circūferētia`` shows an ink correction/macron over the middle syllables.
+  - Line 5: MS reads ``settima`` and ``ottaua`` (Italianate geminate orthography; Piero states the Archimedean bounds as between :math:`3\frac{1}{8}` and :math:`3\frac{1}{7}`).
+  - Line 12: Slight blank space left before ``Alia uia fieri potest.`` (unfilled pilcrow space).
+  - Line 16: MS writes ``repiri`` (syncopation for ``reperiri``), normalized to ``reperiri``.
+  - Line 24: MS reads ``p̄ .xxx.am .iii.ii Euclidis`` (Euclid Book III, intersecting-chords theorem, III.35 / Campanus III.34).
+  - Line 25: MS writes ``pā-te`` (expanded to ``parte``).
+- **Diagrams**:
+  - ``0047.g1``: Left red-ink circle labeled ``44`` with vertical diameter ``7`` and upper-left circumference annotation ``22`` (Case XLIIII).
+  - ``0047.g2``: Middle red-ink circle labeled ``45`` with vertical diameter ``7`` and upper interior label ``Superficies . 38 1/2`` (Cases XLV–XLVI).
+  - ``0047.g3``: Right red-ink circle labeled ``46`` (illustrating Case XLVII) with vertical diameter ``10`` divided into upper ``2`` and lower ``8`` by a horizontal chord labeled ``4`` and ``4``.

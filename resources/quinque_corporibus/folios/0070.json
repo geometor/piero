@@ -1,0 +1,24 @@
+{
+  "folio": "0070",
+  "ms_folio": "f. 32v",
+  "section": "tractatus_2",
+  "role": "content",
+  "cases_started": ["XXVIII"],
+  "verified_vision": true,
+  "transcription_blocked": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0070.g1",
+      "file": "0070.g1.png",
+      "svg_file": "",
+      "bbox": [225, 1615, 570, 515],
+      "bbox_xyxy": [225, 1615, 795, 2130],
+      "type": "diagram",
+      "label": "Dodecahedron Inscribed in a Sphere (Case XXVIII)",
+      "caption": "Red-ink diagram of regular dodecahedron inscribed in a sphere for Case XXVIII, annotated with diameter radix 48 and generalized edge expression.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

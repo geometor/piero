@@ -1,0 +1,37 @@
+{
+  "folio": "0076",
+  "ms_folio": "f. 35v",
+  "section": "tractatus_2",
+  "role": "content",
+  "cases_started": ["XXXIII"],
+  "verified_vision": true,
+  "transcription_blocked": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0076.g1",
+      "file": "0076.g1.png",
+      "svg_file": "",
+      "bbox": [245, 1620, 510, 500],
+      "bbox_xyxy": [245, 1620, 755, 2120],
+      "type": "diagram",
+      "label": "Icosahedron of Edge 4 in a Sphere (Case XXXII)",
+      "caption": "Red-ink diagram of regular icosahedron of edge 4 inscribed in a sphere for Case XXXII on f. 35v, annotated with 32, edges 4, and sphere diameter radix(40 + radix 320).",
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0076.g2",
+      "file": "0076.g2.png",
+      "svg_file": "",
+      "bbox": [780, 1620, 520, 515],
+      "bbox_xyxy": [780, 1620, 1300, 2135],
+      "type": "diagram",
+      "label": "Icosahedron of Edge 4 — Surface Area (Case XXXIII)",
+      "caption": "Red-ink diagram of regular icosahedron of edge 4 for Case XXXIII on f. 35v, annotated with 33, edge 4, and surface area radix 19200.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

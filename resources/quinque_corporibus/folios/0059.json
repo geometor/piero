@@ -1,0 +1,36 @@
+{
+  "folio": "0059",
+  "ms_folio": "f. 27r",
+  "section": "tractatus_2",
+  "role": "content",
+  "cases_started": ["X"],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0059.g1",
+      "file": "0059.g1.png",
+      "svg_file": "",
+      "bbox": [310, 1600, 595, 490],
+      "bbox_xyxy": [310, 1600, 905, 2090],
+      "type": "diagram",
+      "label": "Scalene Triangular Pyramid Base Distance DG (Case VIIII)",
+      "caption": "Red-ink diagram of scalene pyramid ABCD in a sphere for Case VIIII with diagonal radical annotation for DG.",
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0059.g2",
+      "file": "0059.g2.png",
+      "svg_file": "",
+      "bbox": [765, 1615, 450, 430],
+      "bbox_xyxy": [765, 1615, 1215, 2045],
+      "type": "diagram",
+      "label": "Scalene Triangular Pyramid Lateral Edges (Case X)",
+      "caption": "Red-ink diagram of scalene pyramid ABCD for Case X annotated with lateral edges AB (radix 164), AC (radix 145), and AD.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+Tu scis quod BE. est .6. quod potest .36. et FE. est .4. et potest 16, quod
+iunctum cum .36. facit .52. Tanta est vis BF. que iuncta cum
+potentia .AF. que est 256. facit .308. et radix .308. est .AB. Et
+latus .AC. potest quantum potest .FC. et AF. CF. potest quantum potest CE
+et EF. CE est .8. potest .64. et EF est .4. potest .16. quod iunctum
+cum 64. facit .80. Tantum .FC. iunctum cum potentia de AF.
+que est 256, fit 336. et radix [#f0135_1]_ 336 est .AC. Nunc pro latere .AD. quod
+potest quantum potest .AF. et FD. et FD. potest quantum potest .DG. et GF.
+et GF est .4. potest .16. et DG. est .7. potest .49. quod iunctum cum 16.
+facit 65. tantum potest .DF. quod iunctum cum potentia AF. que est
+256. facit .321. et radix de 321. est AD. quod est illud de quo queritur.
+
+**XV.** Quoddam est corpus spericum, cuius axis est .10. brachi-
+orum, quod corpus, ab uno latere ad aliud, terebello per
+medium perforatur, cuius foraminis dyameter est duorum
+brachiorum. Queritur Quid dematur per tale foramen, a
+quadratura eiusdem sperici corporis.
+
+Ponas corpus spericum ABCDEF. et axis AD. qui est .10.
+et eius centrum est G et foramen confectum est .BC. EF. et
+linea .BE. ab uno latere est dyameter foraminis. et CF. est dya-
+meter ab alio latere. et est quelibet linea .2. brachiorum. et axis AD.
+secat .BE. in puncto H. et lineam .CF. in puncto K. Et ex lineis
+que se in circulis intersecant, tantum facit una pars unius linee
+in alia sua parte, quantum facit una pars alterius linee in alia sua
+parte. Igitur tantum facit CK. in KF. quantum facit DK in KA
+Tu scis quod CK. est 1. et KF. est 1. si multiplices .1. per .1. facit 1. Ideo facias ex
+AD. quod est 10, duas partes, que multiplicata altera per alteram facit .1. id
+est. ponas quod una pars .KD. sit .1. res. et AK. 10. detracta .1. re. et
+Multiplica .1. rem cum .10. detracta .1. re. facit .10. res detracto .1. censu.
+
+.. [#f0135_1] Authorial marginal insertion ``& Rx`` (marked with a double-stroke caret) in the left margin of line 7, keyed before ``336``.

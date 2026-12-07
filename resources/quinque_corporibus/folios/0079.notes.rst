@@ -1,0 +1,9 @@
+Folio 37r (Cod. Urb. lat. 632, scan 0079). Conclusion of Case XXXVI; complete Case XXXVII (edge of a regular icosahedron of volume 400 = :math:`\sqrt[6]{806400 - \sqrt{597196800000}}`).
+
+- **Foliation and marginalia**: Ink numeral ``37`` in the upper right margin; trimmed earlier ink numeral ``36`` at the bottom right corner; small ink ``3`` at the extreme right edge opposite line 4.
+- **Rubrics and initials**:
+  - Red marginal numeral ``.XXXVII.`` at line 4 with two-line red initial ``D`` (*Dato corpore vigintibasium*), followed by two-line red initial ``H`` (*Habes, ut in precedenti*) at line 7.
+- **Marginalia and scribal notes**:
+  - Line 14 writes masculine ``binomius`` (for ``binomium``); line 25 writes ``quadratum`` (for ``quadratura``), both preserved verbatim.
+  - Line 24 (right margin): autograph marginal insertion ``eueniet .597196800000`` keyed into line 24 immediately before ``Igitur`` (completing the 30-digit exact integer division :math:`256494072527585280000000000000 / 429496729600000000 = 597196800000`).
+- **Diagram**: Faint red-ink sphere enclosing a regular icosahedron in projection at bottom right (``0079.g1.png``, Case XXXVII), annotated along the upper edge with ``lato e Rx de Rx c de lo rimane / de 806400 tractone Rx 597196800000`` (:math:`\sqrt[6]{806400 - \sqrt{597196800000}}`).

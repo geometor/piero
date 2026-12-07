@@ -1,0 +1,21 @@
+Editorial Notes — Folio 0046 (f. 20v)
+=====================================
+
+- **Transcription status**: Blocked by automated recitation/copyright filter during transcription; marked ``"transcription_blocked": true`` in ``0046.json`` for manual editorial entry from ``0046.png``.
+- **Manuscript foliation**: Verso of f. 20 (Cod. Urb. lat. 632, scan ``0046``, 1600 x 2375 px).
+- **Content overview**:
+  - Lines 1–19: Conclusion of Case XLIII (finding the circumdiameter of a regular octagon of side 4 via the reference diameter 2, square side :math:`\sqrt{2}`, half-side :math:`\sqrt{\frac{1}{2}}`, octagon side squared :math:`2 - \sqrt{2}`, rationalizing binomial denominator ``partiens`` = 2, yielding circumdiameter :math:`\sqrt{64 + \sqrt{2048}}`).
+  - Line 20: Red rubric introducing the circle section (*De Circulo et Circunferentia.*).
+  - Lines 21–27: Illuminated blue-and-gold initial ``C`` opening the definition of the circle, circumference, diameter, center, equal radii, and mutual determination of diameter, circumference, and area.
+  - Line 28: Opening enunciation of Case XLIIII (finding the circumference of a circle of diameter 7), whose demonstration continues on f. 21r (``0047``).
+- **Marginalia & rubrics**:
+  - Rubricated Roman case numeral ``.XLIIII.`` in the left margin beside the large two-line red initial ``C`` at line 28.
+  - Illuminated gold-leaf initial ``C`` on a blue-and-crimson square panel with white vine penwork at lines 21–22, below the red rubric ``De Circulo & Circunferentia.``.
+- **Scribal notes**:
+  - Lines 6 and 10 spell ``ottogoni`` (cf. ``ottagoni`` on ff. 19r–20r).
+  - Line 7 writes ``AE est 1/2`` (referring to the square/power of ``AE``, since line 5 defines ``AE`` as :math:`\sqrt{\frac{1}{2}}` and line 9 adds ``ui AE que est 1/2``).
+  - Line 12 uses Piero's verb form ``estat`` (matching f. 11v).
+  - Line 19 closes Case XLIII with a decorative scribal punctus/flourish after ``64.``.
+  - Line 28 spells ``circunferentiam`` with ``n``; line 20 rubric similarly reads ``Circunferentia.``.
+- **Diagrams**:
+  - ``0046.g1``: Red-ink regular octagon ``A, b, c, d, e, f, g, h`` with inscribed square ``bdfh``, figure numeral ``43``, all eight sides labeled ``4``, and rotated vertical diameter annotation ``po. 64 p Rx. 2048`` (Case XLIII).

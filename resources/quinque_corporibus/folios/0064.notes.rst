@@ -1,0 +1,12 @@
+Folio 29v (Cod. Urb. lat. 632, scan 0064). Completion of Case XV; complete Case XVI; opening of Case XVII.
+
+- **Rubrics and initials**:
+  - Red marginal numeral ``.XVI.`` at line 14 with two-line red initial ``S`` (*Sit spera*), followed by two-line red initial ``H`` (*Hec contrario*) at line 16.
+  - Red marginal numeral ``.XVII.`` at line 23 with two-line red initial ``C`` (*Cum sit cubus*), followed by two-line red initial ``V`` (*Vide prius*) at line 25.
+- **Scribal notes**:
+  - Line 2: manuscript writes ``diametri spere est radix 48`` (genitive slip for ``diameter``).
+  - Line 24: scribal dittography ``quanta sit sit eius cubi superficies`` preserved verbatim.
+  - Line 25: manuscript writes ``eam continentis`` (feminine pronoun for ``cubus``); line 27 omits ``ad vim`` between ``vis diametri spere`` and ``lateris cubi``; both preserved verbatim.
+- **Diagrams**: Two red-ink spheres enclosing cubes in hexagonal isometric projection in the lower margin:
+  - Left (``0064.g1.png``, Case XV): cube ``AbcdFgh`` in a sphere annotated with edge ``4``, face diagonal ``radix de 32``, space diagonal ``diametro radix de 48``, and case label ``15``.
+  - Right (``0064.g2.png``, Case XVI): cube ``EbcdFgh`` in a sphere of diameter ``7`` annotated with edge ``radix de 16 1/3`` and label ``16`` (or ``15``).

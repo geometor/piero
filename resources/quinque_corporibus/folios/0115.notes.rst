@@ -1,0 +1,12 @@
+Folio 0115 (f. 55r) — Editorial & Paleographic Notes
+====================================================
+
+- **Manuscript**: Biblioteca Apostolica Vaticana, Cod. Urb. lat. 632, f. 55r (scan ``0115``, 1600 x 2358 px).
+- **Foliation**: Top-right Arabic folio number ``55``.
+- **Section**: Continuation of Tractatus Quartus, Case **V** (14-faced truncated cube in sphere of diameter 10): exact surface area of the 6 octagonal faces and 8 equilateral triangular faces over :math:`\mathbb{Q}(\sqrt{2})` with denominators :math:`17, 289, 83521 = 17^4`, transitioning to the volume calculation.
+- **Textual & Arithmetic Notes**:
+  - Line 9 & 12: Piero's cross-term :math:`5517175\frac{26825}{83521}` is :math:`4 \times 1379293\frac{69347}{83521}` (an extra factor of 2 inside the square root), consistently propagated to :math:`7150259216\frac{40564}{83521}` when multiplied by :math:`36^2 = 1296`. All triangular-face calculations down to :math:`1081366362\frac{79398}{83521}` are exact.
+  - Line 24: ``ex 89688 est radix ...`` omits the fraction :math:`\frac{168}{289}` and reads ``est`` (slip for ``et``).
+  - Line 28: ``276 336/289`` is written verbatim (scribal slip for :math:`276\frac{236}{289}`).
+- **Diagram (``0115.g1.png``)**:
+  - Paired bottom-margin red-ink figures for Case **V**: left panel shows the reference square ``k, m, o, n`` enclosing the regular octagon ``a, b, c, d, e, f, g, h`` and its circumcircle (``prima figura``); right panel shows the scaled cube face square ``1, 2, 3, 4`` enclosing the octagonal face with circumcircle and diagonal/chord points ``P, Q, T`` (``secunda figura``).

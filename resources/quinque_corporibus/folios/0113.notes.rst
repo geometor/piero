@@ -1,0 +1,10 @@
+Folio 0113 (f. 54r) — Editorial & Paleographic Notes
+====================================================
+
+- **Manuscript**: Biblioteca Apostolica Vaticana, Cod. Urb. lat. 632, f. 54r (scan ``0113``, 1600 x 2358 px).
+- **Foliation**: Top-right Arabic folio number ``54``.
+- **Section**: Complete calculation of Tractatus Quartus, Case **IIII** (14-faced **truncated octahedron** of edge 2, constructed by trisecting the edges of an octahedron of edge 6): volume :math:`\sqrt{8192}`, surface area :math:`24 + \sqrt{6912}`, and circumsphere diameter :math:`\sqrt{40}`.
+- **Textual & Orthographic Notes**:
+  - ``ottobasium`` (ll. 7, 26): Piero's characteristic Italianate Latin spelling preserved verbatim.
+  - All symbolic results are exact: octahedron of edge 6 has volume :math:`\sqrt{10368} = 72\sqrt{2}`; six corner square pyramids of edge 2 total :math:`\sqrt{128} = 8\sqrt{2}`; difference is :math:`64\sqrt{2} = \sqrt{8192}`; surface area is :math:`6(4) + 8(6\sqrt{3}) = 24 + \sqrt{6912}`; circumradius squared is :math:`3^2 + 1^2 = 10`, giving diameter :math:`\sqrt{40}`.
+- **Graphics**: None (text-only folio; the truncated octahedron diagram appears on f. 54v, ``0114``).

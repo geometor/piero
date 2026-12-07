@@ -1,0 +1,13 @@
+Editorial Notes — Folio 0030 (f. 12v)
+=====================================
+
+- **Manuscript foliation**: Verso of leaf 12 (unnumbered; ``12`` on recto ``0029``).
+- **Transcription status**: Verbatim Latin transcription triggered an automated content/recitation filter and was recorded as ``"transcription_blocked": true`` in ``0030.json``.
+- **Marginalia**: Rubricated Roman case numeral ``XXV`` in the left margin beside the rubricated initial ``C`` (line 14).
+- **Structure & content**:
+  - Lines 1–13 conclude Case XXIIII (finding the length of the dividing line ``EF = Rx 40`` and the point ``F`` on ``CD`` with ``CF = 3``; includes a rubricated pilcrow mark at line 5).
+  - Lines 14–17 (Case ``XXV``, large red initial ``C``) state the problem of cutting one-third from a square ``ABCD`` (side ``6``) by a line parallel to the diagonal ``AD``.
+  - Lines 18–26 (large red initial ``H``) compute the altitude ``Rx 12`` and cutting line ``Rx 48`` via proportion of similar right triangles; continues onto ``f. 13r`` (folio ``0031``).
+- **Diagrams**: Two side-by-side red-ink square diagrams in the lower margin:
+  - ``0030.g1``: Square ``ABCD`` illustrating Case XXIIII (labeled ``24``, ``Rx 40``, intersection ``K``).
+  - ``0030.g2``: Square ``ABCD`` illustrating Case XXV (labeled ``25``, parallel cut ``Rx 48``, perpendicular ``Rx 12``, diagonals meeting at ``K``).

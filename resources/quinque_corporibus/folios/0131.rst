@@ -1,0 +1,31 @@
+per .4. brachia, et desinit in puncto .C. et in puncto .D. que sunt
+latera basis. Queritur de eius partibus, cum eius axis sit .12.
+brachiorum.
+
+Facias sic. Fabrica pyramidem AB. AC. AD. AE et AF. ca-
+thetus, et in cesura intersecet AB. in puncto .G. AE. in puncto
+H. et terminet in puncto .C. et D. Et GC. intersecet axem .AF. in
+puncto .T. et GH. sit per .4. brachia supra basem. Tu habes quod basis in quo-
+libet suo latere est .6. et catetus .AF. 12. Igitur. Si trahatur linea a pun-
+cto .G. equidistanter a base, intersecabit AC. in puncto .K. et erit
+GK. 4. Et si cadat linea perpendicularis a puncto .G. cadet procul
+a linea .EB. per unum brachium, et intra lineam BC. etiam per unum brachi-
+um, que erit .GL. et si cadat alia a puncto .H. erit eodem modo
+et erit .HM. Postea lineas LM. intersecantem .BC. in puncto .N.
+et ED in puncto .O. Postea trahas lineam equidistantem a linea
+BC. transeuntem per .L. que dividat .EB. in puncto .P. et lineam
+CD. in puncto .Q. Et aliam equidistantem .DE. secantem .BE.
+in puncto .R. et CD. in puncto .S. pro ut vides in prima figura
+que est basis. in qua sunt due pyramides, altera est EB [#f0131_1]_. GP. GL.
+GN. cuius basis est .BPLN. et altera pyramis est .HE. HO. HM. HR.
+et eius basis est .EOMR. et quelibet est unum brachium per quolibet
+latere. et axis eius est .4. Que due pyramides quadrate sunt :math:`2\frac{2}{3}`
+et LP. est .1. et PR. est .4. et similiter est LM. et LG. est .4. multiplica LP.
+per PR. fit .4. et 4. que est basa, multiplicata cum LG. que est altitudo
+et est .4. et fit .16. Capias medietatem que est .8. iuncta cum :math:`2\frac{2}{3}`.
+fit :math:`10\frac{2}{3}`. Tantum est quadratum BE. NO. GH. Nunc quadra LNQC.
+que faciunt unam pyramidem, que est GL. GN. GQ. GC. Multi-
+plica itaque LN. quod est .1. cum .NC. quod est .5. fit .5. et hoc multiplica cum
+LG. quod est .4. fit .20. Et quia est pyramis. Capias :math:`\frac{1}{3}` quod est :math:`6\frac{2}{3}`
+
+.. [#f0131_1] So MS (`EB`), a scribal slip for `GB` (the slant edge from apex `G` to corner `B` of base `BPLN`).

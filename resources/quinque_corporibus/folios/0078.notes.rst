@@ -1,0 +1,9 @@
+Folio 36v (Cod. Urb. lat. 632, scan 0078). Conclusion of Case XXXV; opening and main calculation of Case XXXVI (volume of a regular icosahedron of edge 4 = :math:`\sqrt{9955\frac{5}{9} + \sqrt{91022222\frac{2}{9}}}`).
+
+- **Rubrics and initials**:
+  - Red marginal numeral ``.XXXVI.`` at line 8 with two-line red initial ``C`` (*Corporis vigintibasium*), followed by two-line red initial ``H`` (*Habes per XXXIIam secundi*) at line 10.
+- **Scribal notes**:
+  - Lines 2–3 repeat the division clause ``partire per 256 reductum ad radicem``, first giving ``2223958 1/3`` (followed by a closing stroke) and then ``2223958 256/758`` (the latter carried forward into lines 4 and 6, and reduced to ``128/379`` in the diagram ``0077.g2.png``).
+  - Line 9 writes ``insistendum`` (taking the dative ``Quadrature``); line 10 inserts superscript ``am`` above ``XXXII``.
+  - Line 17 spells ``catetum`` without ``h`` (whereas line 18 spells ``cathetus`` with ``h``), both preserved verbatim.
+- **Diagram**: Red-ink sphere enclosing a regular icosahedron in projection at bottom left (``0078.g1.png``, Case XXXVI), annotated with ``36``, edges ``4``, and vernacular volume formula ``qdrato e Rx de la soma ch fa Rx 91022222 2/9 posta sopra .9955 5/9`` (:math:`\sqrt{9955\frac{5}{9} + \sqrt{91022222\frac{2}{9}}}`).

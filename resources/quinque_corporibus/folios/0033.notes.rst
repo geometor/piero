@@ -1,0 +1,13 @@
+Editorial Notes — Folio 0033 (f. 14r)
+=====================================
+
+- **Manuscript foliation**: ``14`` in dark ink at the upper right margin.
+- **Transcription status**: Verbatim Latin transcription triggered an automated content/recitation filter and was recorded as ``"transcription_blocked": true`` in ``0033.json``.
+- **Marginalia**: Rubricated Roman case numeral ``XXVIIII`` in the left margin beside the rubricated initial ``D`` (line 16).
+- **Structure & content**:
+  - Lines 1–15 conclude Case XXVIII (finding the diameter of the circle circumscribing a regular pentagon of side ``4`` by rationalizing the denominator ``10 - Rx 20``, yielding ``Rx(32 + Rx(204 4/5))``).
+  - Lines 16–17 (Case ``XXVIIII``, large red initial ``D``) state the inverse problem: given the diameter of a circle containing a regular pentagon, find the side of the pentagon.
+  - Lines 18–28 (large red initial ``S``) set up pentagon ``ABCDE`` in a circle of diameter ``AF = 12``, citing Euclid XIII.9 and XIII.10 (written ``viii. xiiii`` / ``viiii. xiii``) on the hexagon-decagon extreme-and-mean ratio and the sum of their squares equaling the pentagon side squared; continues onto ``f. 14v`` (folio ``0034``).
+- **Diagrams**: Two side-by-side red-ink regular pentagons inscribed in circles in the lower margin:
+  - ``0033.g1``: Pentagon in circle labeled ``29`` with vertical diameter ``AF = 12`` and an Italian inscription along the upper-left side giving the side length :math:`\sqrt{90 - \sqrt{1620}}` (illustrating Case XXVIIII).
+  - ``0033.g2``: Pentagon in circle with upper-left side ``4`` and vertical Italian inscription along the diameter giving :math:`\sqrt{32 + \sqrt{204\frac{4}{5}}}` (illustrating Case XXVIII).

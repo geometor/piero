@@ -1,0 +1,13 @@
+Folio 6v — Bisecting a Triangle Area by a Parallel Line (Tractatus Primus)
+==========================================================================
+
+- **Manuscript**: Biblioteca Apostolica Vaticana, Cod. Urb. lat. 632, ``f. 6v`` (scan ``0018``, 1600 x 2375 px)
+- **Rubrication & Structure**:
+  - Lines 1–15 conclude the similarity proof begun on ``f. 6r`` (``0017``), verifying :math:`49 \times 84 / 196 = 21`.
+  - Line 16: two-line red initial ``D`` introduces the area-bisection problem (*Dati trianguli A.B.C.... a qua linea equidistans B.C. aufert 42. Eius linee quantitatem perquirere.*).
+  - Line 20: two-line red initial ``H`` opens the worked solution yielding dividing line :math:`F.G. = \sqrt{98}`.
+- **Diagrams**:
+  - Lower margin contains a red-ink triangle ``A b c`` (``0018.g1.png``) with sides ``15``, ``13``, ``14``, vertical cathetus ``A d``, and parallel area-bisecting line ``F G``.
+- **Scribal Notes**:
+  - Line 10: ``ottuagesies quater`` (preserved diplomatically).
+  - Line 27: ``quatragesies bis`` (preserved diplomatically); the ``per`` abbreviation before ``84`` has a faint descender.

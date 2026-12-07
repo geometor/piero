@@ -1,0 +1,13 @@
+Folio 4r — Algebraic Triangle Solution & Sesquitertian Triangle Problem
+=======================================================================
+
+- **Manuscript**: Biblioteca Apostolica Vaticana, Cod. Urb. lat. 632, ``f. 4r`` (scan ``0013``, 1600 x 2358 px)
+- **Foliation & Structure**:
+  - Faint ink foliation numeral ``4`` in the upper-right margin.
+  - Lines 1–13 complete the previous triangle side problem (area 84, base 14), demonstrating an algebraic method (*per Algebram*) setting the cathetus to 1 *res* (*una res*), yielding cathetus 12 and sides :math:`\sqrt{208}` and :math:`\sqrt{180}`.
+  - Line 14: two-line red initial ``D`` introduces the new proposition: given a triangle of area 100 whose sides are in sesquitertian (4:3) continued proportion, find its sides.
+  - Line 17: two-line red initial ``I`` opens the worked solution using the reference triangle ``A.B.C.`` with sides ``A.B. = 16``, ``B.C. = 12``, ``A.C. = 9``, cathetus :math:`\sqrt{44\frac{639}{1024}}`, and squared area :math:`2855\frac{15}{16}`, setting up the rule of three (continuing onto ``f. 4v``). No marginal Roman case numeral appears.
+- **Diagrams**:
+  - Lower margin contains a red-ink scalene triangle diagram (``0013.g1.png``) with apex ``A``, base vertices ``c`` (left) and ``b`` (right), and perpendicular foot ``d``.
+- **Editorial Status**:
+  - Full-folio transcription deferred (``transcription_blocked: true``) due to an automated recitation filter; diagram crop ``0013.g1.png`` is saved and verified.

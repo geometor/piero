@@ -1,0 +1,14 @@
+Folio 5v — Medians and Centroid of the 13–14–15 Triangle (Tractatus Primus)
+===========================================================================
+
+- **Manuscript**: Biblioteca Apostolica Vaticana, Cod. Urb. lat. 632, ``f. 5v`` (scan ``0016``, 1600 x 2375 px)
+- **Layout & Marginalia**:
+  - 29 lines of continuous body text continuing directly from ``f. 5r`` (``0015``) and carrying over onto ``f. 6r`` (``0017``) mid-number (``evenient 18=``).
+  - Small ``+`` mark in the right margin beside line 8.
+- **Diagrams**:
+  - Lower margin contains a crisp red-ink diagram of triangle ``A b c`` (cropped as ``0016.g1.png``) showing both its three medians (``A d``, ``b E``, ``c f`` intersecting at centroid ``g``) and its three altitudes (``A h``, ``b i``, ``c k``).
+- **Scribal Notes**:
+  - Line 2: manuscript writes ``diviit`` (for ``dividit``).
+  - Line 13: ``catheto`` is slightly abbreviated/clipped as ``catheto``.
+  - Line 14 & 20 & 27–29: Piero leaves the unreduced fraction :math:`\frac{28561}{114244}` (:math:`= \frac{169^2}{4 \cdot 169^2} = \frac{1}{4}`), matching exact unreduced cross-multiplication of denominators 676 and 169; similarly :math:`\frac{625}{2500} = \frac{1}{4}` is reduced explicitly on line 19 (:math:`126\frac{1}{4}`).
+  - Line 27: manuscript writes ``cuius numeris`` (for *cuius numeri*), preserved diplomatically.

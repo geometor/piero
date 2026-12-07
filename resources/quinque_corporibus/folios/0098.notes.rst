@@ -1,0 +1,7 @@
+- **Manuscript folio**: ``f. 46v``.
+- **Marginalia & cossic notation**:
+  - Completes Case XXIII (lines 1–10, citing Archimedes *De sphaera et cylindro* I.41).
+  - Red Roman numerals ``· XXIIII ·`` and ``· XXV ·`` in left margin (with a faint small Arabic ``4`` beside ``XXIIII``) open Cases XXIIII (chord of length 9 cutting sphere of diameter 14) and XXV (chord of length ``radix 96`` cutting sphere of diameter 14; solution continues onto ``f. 47r``); rubricated initials ``S``, ``H``, ``S``.
+  - In Case XXIIII (lines 17–20), Piero employs Renaissance cossic abacus notation: a horizontal bar over ``1`` and ``14`` denoting *res* and a tiny square superscript over ``1`` denoting *census* (``1 censu``, ``1 censum``).
+  - Partial red numeral ``XX...`` visible beyond the right gutter belongs to facing ``f. 47r`` (folio ``0099``).
+- **Diagram**: Red-ink circle diagram for Case XXIIII in the lower margin (``0098.g1.png``), showing sphere of diameter ``14`` cut by a chord of length ``9`` (labeled ``24``, ``14``, ``9``, and ``7 m Rx 28 3/4`` at top).

@@ -1,0 +1,34 @@
+{
+  "folio": "0107",
+  "ms_folio": "f. 51r",
+  "section": "tractatus_4",
+  "role": "content",
+  "cases_started": [],
+  "verified_vision": true,
+  "transcription_blocked": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0107.g1",
+      "file": "0107.g1.png",
+      "svg_file": "",
+      "bbox": [
+        845,
+        1622,
+        565,
+        488
+      ],
+      "bbox_xyxy": [
+        845,
+        1622,
+        1410,
+        2110
+      ],
+      "type": "diagram",
+      "label": "Third Figure (Meridian Pyramid Cross-Section for 72-Faced Polyhedron)",
+      "caption": "Red-ink meridian section showing center-to-face pyramid triangles for computing the volume of the 72-faced polyhedron, f. 51r.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

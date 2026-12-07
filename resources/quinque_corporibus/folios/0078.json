@@ -1,0 +1,23 @@
+{
+  "folio": "0078",
+  "ms_folio": "f. 36v",
+  "section": "tractatus_2",
+  "role": "content",
+  "cases_started": ["XXXVI"],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0078.g1",
+      "file": "0078.g1.png",
+      "svg_file": "",
+      "bbox": [300, 1615, 485, 495],
+      "bbox_xyxy": [300, 1615, 785, 2110],
+      "type": "diagram",
+      "label": "Icosahedron of Edge 4 — Volume (Case XXXVI)",
+      "caption": "Red-ink diagram of regular icosahedron of edge 4 in a sphere for Case XXXVI on f. 36v, annotated with 36, edges 4, and volume radix(9955 5/9 + radix 91022222 2/9).",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

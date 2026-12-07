@@ -1,0 +1,13 @@
+Folio 0128 (f. 61v) — Editorial & Paleographic Notes
+====================================================
+
+- **Manuscript**: Biblioteca Apostolica Vaticana, Cod. Urb. lat. 632, f. 61v (scan ``0128``, 1600 x 2375 px).
+- **Section**: Tractatus Quartus — completes Case **XI** (groin cross-vault concave surface area: four spandrel cells ``4 schachetti`` have surface :math:`3 \cdot 170\frac{2}{3} \div 4 = 128`, subtracted from barrel surface :math:`201\frac{1}{7}` to yield :math:`73\frac{1}{7}` square braccia) and opens Case **XII** (red marginal Roman numeral ``XII.``, small marginal ``2`` below crossed ``45``/``15`` in left edge, rubricated 2-line initial ``E`` for enunciation and rubricated 2-line initial ``T`` for solution): triangular pyramid ``ABCD`` on 13–14–15 base ``BCD`` circumscribing a sphere of diameter 6 resting at incenter ``E`` (inradius 4); solution continues seamlessly onto ``f. 62r`` (scan ``0129``, beginning ``O figas pedem circini...``).
+- **Textual & Paleographic Notes**:
+  - Line 3: ``schachettorum`` (spelled with ``sch-``, vs. ``scachettorum`` on ``f. 61r``).
+  - Line 5: ``de superficie canoni que 201 1/7`` (elliptical omission of ``est``).
+  - Line 16: ``īpsa base`` (scribal haplology for ``in ipsa base``).
+  - Line 18: ``EN`` — scribal slip for ``EH`` (which Piero writes consistently in ll. 25, 27 and on ``f. 62r``).
+  - Line 25: ``eiusdemet`` (single ``m`` for ``eiusdemmet``).
+  - Note on numbering: The manuscript explicitly labels this problem ``XII.`` in red ink in the left margin (cf. editorial label "Case XIII" on ``0129.json``, which reflects counting the unnumbered opening 72-faced polyhedron problem as Case I).
+- **Graphics**: None (text-only folio; the base circle diagram ``BCD`` and vertical cross-section ``EKI`` appear on the facing recto, f. 62r / scan ``0129``).

@@ -1,0 +1,20 @@
+Folio 10v — Square with Perimeter = 2/9 Area, Diameter = Side + 6, and Product = sqrt(32)
+=========================================================================================
+
+- **Manuscript**: Biblioteca Apostolica Vaticana, Cod. Urb. lat. 632, ``f. 10v`` (scan ``0026``, 1600 x 2375 px)
+- **Rubrication & Structure**:
+  - Line 1 finishes the problem statement from ``f. 10r`` (``0025``).
+  - Line 2: two-line red initial ``H`` solves :math:`\frac{2}{9} x^2 = 4x \Rightarrow x = 18` (area 324, perimeter 72).
+  - Line 9: two-line red initial ``E`` introduces the square whose diagonal exceeds its side by 6 (:math:`d = x + 6`).
+  - Line 11: two-line red initial ``P`` solves :math:`(x + 6)^2 = 2x^2 \Rightarrow x^2 = 12x + 36 \Rightarrow x = 6 + \sqrt{72}`, diagonal :math:`12 + \sqrt{72}`.
+  - Line 24: two-line red initial ``S`` introduces the problem where side times diagonal equals :math:`\sqrt{32}`.
+  - Line 27: medium red initial ``S`` begins the solution, continuing onto ``f. 11r`` (``0027``).
+- **Diagrams**:
+  - Lower margin contains two side-by-side red-ink squares:
+
+    1. ``0026.g1.png`` (left): Square with sides labeled ``18`` and interior area ``324``.
+    2. ``0026.g2.png`` (right): Square with diagonal drawn, top and right sides labeled ``6 p̄ ℞ 72`` (:math:`6 + \sqrt{72}`), and diagonal labeled ``12 p̄ ℞ 72`` (:math:`12 + \sqrt{72}`).
+- **Scribal Notes**:
+  - Algebraic overbars mark *res* (`4`, `18`, `1`, `12`) and miniature squares ``□`` mark *census* (`1`, `2`).
+  - Lines 15–16: manuscript writes ``equantes unum censum`` (scribal slip for ``duos census``, as confirmed by the next sentence subtracting 1 *census* from both sides to leave 1 *census* equal to ``12 res et 36 numerum``).
+  - Authentic orthography preserved: ``silicet`` (line 22); manuscript writes ``equilatery`` (line 9) and ``numery`` (line 22).

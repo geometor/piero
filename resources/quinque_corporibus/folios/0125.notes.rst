@@ -1,0 +1,11 @@
+Folio 0125 (f. 60r) — Editorial & Paleographic Notes
+====================================================
+
+- **Manuscript**: Biblioteca Apostolica Vaticana, Cod. Urb. lat. 632, f. 60r (scan ``0125``, 1600 x 2358 px; modern ink foliation ``60`` in top-right margin; quire mark ``5`` in bottom-right corner).
+- **Section**: Tractatus Quartus — continuation of Case **X** (the celebrated **bicylinder / Steinmetz solid / cross-vault** proof: volume :math:`42\frac{2}{3}` cubic braccia for intersecting orthogonal cylinders of diameter 4, proved by affine proportion between the inscribed ellipse ``OPQR`` in :math:`\sqrt{2}:1` rectangle ``TVXY`` and the inscribed circle ``IKLM`` in square ``ABCD``, explicitly citing Archimedes, *De conoidalibus* Prop. 5).
+- **Textual & Paleographic Notes**:
+  - Line 13: ``quoodlibet`` (scribal dittography of ``o`` for ``quodlibet``).
+  - Line 15: ``circulum proportionabilem`` — Piero's characteristic term for an ellipse.
+  - Lines 17–19: small marginal ``+`` beside l. 18 marking the slightly compressed proportion clause (stated cleanly at the bottom of the folio and top of ``f. 60v``).
+  - Line 20: ``per quintam tertii Archimedis de conoidalibus`` (referring to Prop. 5 of Archimedes' *On Conoids and Spheroids* in Jacob of Cremona's Latin corpus).
+- **Diagram**: Famous 3-panel red-ink bicylinder / cross-vault diagram in the lower margin (``0125.g1.png``), showing from left to right: (1) the inscribed ellipse ``O P q R`` (center ``S``/``r``) inside the :math:`4\sqrt{2} \times 4` rectangle ``T V X Y``; (2) the inscribed circle ``I K L M`` inside the :math:`4 \times 4` square ``A b c d``; and (3) the plan/elevation of the two orthogonally intersecting cylinders ``g`` and ``h`` showing the diagonal cross-vault ridges meeting at ``E`` and ``F``.

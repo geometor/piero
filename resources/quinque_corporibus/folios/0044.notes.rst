@@ -1,0 +1,10 @@
+Editorial Notes — Folio 0044 (f. 19v)
+=====================================
+
+- **Manuscript foliation**: Verso of leaf 19 (unnumbered; ``19`` on recto ``0043``).
+- **Marginalia**: Rubricated Roman case numeral ``XLI`` in the left margin beside the rubricated initial ``D`` (line 7).
+- **Scribal notes**:
+  - Line 22: MS reads ``in .ii.a triangulorum`` (expanded to ``in secunda triangulorum``).
+  - Line 25: MS reads ``quatuor angulorum`` (scribal slip for ``quatuor triangulorum``).
+- **Diagrams**:
+  - ``0044.g1``: Red-ink regular octagon ``A, b, c, d, E, F, g, h`` with inscribed square ``bdFh``, vertical diameter ``AE`` labeled ``7`` (meeting ``Fd`` at ``L``), figure number ``41`` (below a crossed-out ``48``), and area label ``superficie Rx de 1200 1/2`` (Case XLI).

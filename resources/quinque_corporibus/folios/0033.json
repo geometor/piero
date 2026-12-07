@@ -1,0 +1,37 @@
+{
+  "folio": "0033",
+  "ms_folio": "f. 14r",
+  "section": "tractatus_1",
+  "role": "content",
+  "cases_started": ["XXVIIII"],
+  "verified_vision": true,
+  "transcription_blocked": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0033.g1",
+      "file": "0033.g1.png",
+      "svg_file": "",
+      "bbox": [270, 1580, 540, 535],
+      "bbox_xyxy": [270, 1580, 810, 2115],
+      "type": "diagram",
+      "label": "Fig. 29 (Tr. I, Casus XXVIIII)",
+      "caption": "Regular pentagon inscribed in a circle of diameter AF = 12 (labeled 29), with Italian note along the upper-left side giving Rx(90 - Rx 1620).",
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0033.g2",
+      "file": "0033.g2.png",
+      "svg_file": "",
+      "bbox": [805, 1585, 475, 530],
+      "bbox_xyxy": [805, 1585, 1280, 2115],
+      "type": "diagram",
+      "label": "Fig. 28b (Tr. I, Casus XXVIII)",
+      "caption": "Regular pentagon of side 4 inscribed in a circle, with vertical Italian note along the diameter giving Rx(32 + Rx(204 4/5)).",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

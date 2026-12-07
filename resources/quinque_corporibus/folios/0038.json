@@ -1,0 +1,23 @@
+{
+  "folio": "0038",
+  "ms_folio": "f. 16v",
+  "section": "tractatus_1",
+  "role": "content",
+  "cases_started": ["XXXV"],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0038.g1",
+      "file": "0038.g1.png",
+      "svg_file": "",
+      "bbox": [675, 1615, 515, 555],
+      "bbox_xyxy": [675, 1615, 1190, 2170],
+      "type": "diagram",
+      "label": "Fig. 34 (Tr. I, Casus XXXIIII)",
+      "caption": "Regular pentagon AEbcd inscribed in a circle (labeled 34) with side AE = Rx(11 1/9 - Rx(24 56/81)) and chord Eb = Rx(11 1/9 + Rx(24 56/81)).",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

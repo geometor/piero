@@ -1,0 +1,12 @@
+Folio 31v (Cod. Urb. lat. 632, scan 0068). Completion of Case XXIIII; complete Case XXV; opening of Case XXVI.
+
+- **Rubrics and initials**:
+  - Red marginal numeral ``.XXV.`` at line 5 with two-line red initial ``D`` (*Dati ottobasis*), followed by two-line red initial ``A`` (*Age sic*) at line 7.
+  - Red marginal numeral ``XXVI.`` at line 22 with two-line red initial ``Q`` (*Quando ottobasis*), followed by two-line red initial ``A`` (*Age sic*) at line 24.
+- **Scribal notes**:
+  - Line 6: small ink smudge/cancellation at the right end after ``est.``.
+  - Lines 10–16: Piero employs cossic algebraic symbols above the numerals and fractions—a horizontal bar over ``1`` for *res* (:math:`x`), a small square symbol ``□`` above ``1/4``, ``1``, ``3/4`` for *census* (:math:`x^2`), and a double square ``□□`` above ``3/16`` for *census census* (:math:`x^4`).
+  - Line 25: manuscript cites ``.XIIII^am. huius`` (scribal slip for ``XXIIII^am``, Case XXIIII) and writes ``de quadratum ottobasis``; line 27 spells ``dyametro`` with ``y``.
+- **Diagrams**: Two red-ink octahedral diagrams in the lower margin:
+  - Left (``0068.g1.png``, Case XXV): diamond projection of octahedron ``Abcd`` annotated with ``25``, ``superficies 100``, and vertical diameter ``radix de radix 3333 1/3``.
+  - Right (``0068.g2.png``, Case XXVI): octahedron ``Abcd`` inscribed in a sphere, annotated with ``26``, ``quadratura 400``, and vertical diameter ``radix cuba de 2400``.

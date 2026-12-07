@@ -1,0 +1,23 @@
+{
+  "folio": "0061",
+  "ms_folio": "f. 28r",
+  "section": "tractatus_2",
+  "role": "content",
+  "cases_started": ["XII"],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0061.g1",
+      "file": "0061.g1.png",
+      "svg_file": "",
+      "bbox": [545, 1615, 565, 455],
+      "bbox_xyxy": [545, 1615, 1110, 2070],
+      "type": "diagram",
+      "label": "Scalene Triangular Pyramid Axis Proof (Case XI)",
+      "caption": "Red-ink diagram of scalene pyramid ABCD annotated with edges 20, 18, 16, 15, 14, 13, face altitude radix 305 31/49, and axis radix 240 271215/1382976.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

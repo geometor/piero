@@ -1,0 +1,18 @@
+Editorial Notes — Folio 0034 (f. 14v)
+=====================================
+
+- **Manuscript foliation**: Verso of leaf 14 (unnumbered; ``14`` on recto ``0033``).
+- **Transcription status**: Verbatim Latin transcription triggered an automated content/recitation filter and was recorded as ``"transcription_blocked": true`` in ``0034.json``.
+- **Marginalia**:
+  - Left marginal insertion beside line 2 (keyed by ``+`` at the end of line 2): ``in .6. plus una re //``.
+  - Rubricated Roman case numeral ``XXX`` in the left margin beside the rubricated initial ``C`` (line 15).
+- **Scribal notes**:
+  - Lines 6 & 25: Algebraic *censo* square superscript notation drawn above coefficient ``1``.
+  - Line 9: Interlinear correction ``bus`` (or ``in Rx``) above ``3.`` before ``quadragesiesquinquies``.
+- **Structure & content**:
+  - Lines 1–14 conclude Case XXVIIII (solving for the decagon side ``Rx 45 - 3``, squaring to ``54 - Rx 1620``, adding hexagon side squared ``36`` to obtain pentagon side ``Rx(90 - Rx 1620)`` in a circle of diameter ``12``).
+  - Lines 15–17 (Case ``XXX``, large red initial ``C``) state the problem: given a chord of length ``12`` subtending an angle of regular pentagon ``ABCDE``, find the pentagon side.
+  - Lines 18–27 (large red initial ``S``) divide ``12`` in extreme and mean ratio via quadratic equation ``1 census + 144 = 36 res``; continues onto ``f. 15r`` (folio ``0035``).
+- **Diagrams**: Two side-by-side red-ink regular pentagons in circles in the lower margin:
+  - ``0034.g1``: Pentagon ``a, b, c, d, e`` with vertical diameter ``aF``, labeled ``30``, horizontal chord ``eb = 12``, and side ``ae = Rx 180 m 6`` (Case XXX).
+  - ``0034.g2``: Twin red-ink pentagon with horizontal chord and vertical diameter.

@@ -1,0 +1,33 @@
+{
+  "folio": "0125",
+  "ms_folio": "f. 60r",
+  "section": "tractatus_4",
+  "role": "content",
+  "cases_started": [],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0125.g1",
+      "file": "0125.g1.png",
+      "svg_file": "",
+      "bbox": [
+        285,
+        1628,
+        1140,
+        432
+      ],
+      "bbox_xyxy": [
+        285,
+        1628,
+        1425,
+        2060
+      ],
+      "type": "diagram",
+      "label": "Case X — Three-Panel Bicylinder Cross-Vault Proof (Ellipse OPQR, Circle IKLM, Intersecting Cylinders)",
+      "caption": "Three-panel red-ink architectural and geometric diagram for Case X showing (left) inscribed ellipse OPQR in rectangle TVXY, (center) inscribed circle IKLM in square ABCD, and (right) orthogonal intersecting cylinders g and h forming the groin cross-vault with diagonal ridges E and F, f. 60r.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

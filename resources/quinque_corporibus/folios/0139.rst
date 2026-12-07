@@ -1,0 +1,32 @@
+est .E. distans ab .B. per .6. brachia. Queritur de aliis
+duobus lateribus trianguli id est .AB. et AC. que contin-
+gunt dictum circulum .AB. in puncto .F. et AC. in puncto .G.
+
+Tu habes triangulum .ABC. in quo descriptus est cir-
+culus .EFG. et centrum est .D. cuius dyameter est .8.
+brachiorum collocatus in base .BC. in puncto .E. Et .BE. est .6.
+Trahas a centro .D. DB. DC. DE. DF. DG. Tu habes per penul-
+timam primi Euclidis. quod BD. potest quantum .BE et ED. Tu
+scis quod BE. est .6. quod potest .36. et DE. est semidyameter qui
+est .4. et potest .16. iunctum cum .36. facit .52. et radix de .52. est BD.
+Tu habes duos triangulos .BDE. et BDF. qui sunt similes
+et equales. In quibus si trahatur linea .EF. secans lineam
+BD. in puncto .H. eam intersecabit orthogonaliter et erit
+FH. chathetus trianguli .BDF. et EH. erit cathetus trian-
+guli BDE. modo invenienda est quantitas horum cathetorum
+hoc modo. Tu habes .BD. quod est radix de .52. et FD. radix 16.
+multiplica quanlibet in se, et simul iungas, fit .68. ex quibus de-
+trahe potentiam de BF. que est 36. remanet .32. quod re-
+ducas ad radicem fit .1024. dividas per duplum basis .BD. quod
+est radix .52. duplica ut radicem, fit 208. per quod dividas .1024. pro-
+venit :math:`4\frac{12}{13}`. detrahe hoc de potentia de .FD. que est .16. re-
+sta [#f0139_1]_ :math:`11\frac{1}{13}`. et radix de :math:`11\frac{1}{13}`. est .FH. quod duplica ut radicem facit :math:`44\frac{4}{13}`.
+et radix :math:`44\frac{4}{13}` est .FE. Nunc habemus triangulum, cuius volumus
+cathetum .FI. Tu habes latus .FE. quod est radix de :math:`44\frac{4}{13}`. et BE.
+et BF. sunt equales. detrahe unum ex alio, remanet nihil.
+Divide igitur :math:`44\frac{4}{13}` per duplum de .BE. quod erit .12. provenit
+:math:`3\frac{9}{13}` detrahe ex .6. remanet :math:`2\frac{4}{13}`. multiplica in se fit :math:`5\frac{55}{105}` [#f0139_2]_ de-
+trahe de potentia de .BF. que est .36. restat :math:`30\frac{114}{169}`. et radix
+
+.. [#f0139_1] So MS (`re-sta`), Italianate form for `restat` (written `restat` on line 28).
+.. [#f0139_2] Scribal slip in MS (`5 55/105`) for :math:`(2\frac{4}{13})^2 = 5\frac{55}{169}`; the true denominator `169` is used on line 28 (:math:`36 - 5\frac{55}{169} = 30\frac{114}{169}`).

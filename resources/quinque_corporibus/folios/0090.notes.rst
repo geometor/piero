@@ -1,0 +1,4 @@
+- **Manuscript folio**: ``f. 42v``.
+- **Marginalia**: Red Roman case numeral ``· X ·`` in the left margin (with a faint tiny Arabic ``10``/``0`` further left) beside rubricated red initial ``D`` (*De latere corporis 20 basium...*); rubricated red initial ``O`` (*Omnium corporum regularium...*) opens the solution to Case X. (Red numeral ``· XI ·`` visible beyond the right gutter belongs to facing ``f. 43r`` / folio ``0091``.)
+- **Orthography**: Piero writes ``seduxeris`` (line 14, for *subduxeris*), ``penthagonalium`` (line 25), ``pethagonicarum`` (line 22, macron omitted over ``e``), and ``Y`` with two dots above (``ÿ``).
+- **Diagram**: Red-ink circular diagram in the lower margin (``0090.g1.png``) illustrating the inscribed octahedron/dodecahedron relationship (edge ``4`` and vernacular annotation ``Rx de la soma che fa Rx 720 posta sopra 28`` — final digits slightly smudged, reading ``28`` or ``48``).

@@ -1,0 +1,36 @@
+{
+  "folio": "0129",
+  "ms_folio": "f. 62r",
+  "section": "tractatus_4",
+  "role": "content",
+  "cases_started": [],
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0129.g1",
+      "file": "0129.g1.png",
+      "svg_file": "",
+      "bbox": [315, 1605, 690, 540],
+      "bbox_xyxy": [315, 1605, 1005, 2145],
+      "type": "diagram",
+      "label": "Triangular Base BCD with Inscribed Circle (Tr. IV, Case XIII, f. 62r)",
+      "caption": "Red-ink diagram of triangular pyramid base BCD (sides 13, 14, 15) with inscribed circle tangent at F, G, H, incenter E, and projected apex A.",
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0129.g2",
+      "file": "0129.g2.png",
+      "svg_file": "",
+      "bbox": [1120, 1760, 345, 385],
+      "bbox_xyxy": [1120, 1760, 1465, 2145],
+      "type": "diagram",
+      "label": "Vertical Cross-Section with Semicircle EKI (Tr. IV, Case XIII, f. 62r)",
+      "caption": "Red-ink vertical cross-section showing semicircle EKI (center O, radius EO = 3), horizontal base HE = 4, tangent HK, hypotenuse HO = 5, and altitude KM.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+Front Flyleaf II Verso (``cy_0002v``)
+=====================================
+
+- **Manuscript**: Biblioteca Apostolica Vaticana, Cod. Urb. lat. 632
+- **Scan**: ``0006`` (front paper flyleaf ``II v``, manifest label ``2v`` / ``cy_0002v``, 1600 x 2391 px)
+- **Description**: Blank verso of the second front paper flyleaf, facing ``f. 1r``. A faint circular offset impression of the Vatican Library stamp from the facing recto appears near the lower-left edge; across the gutter at top-right, the upper-left corner of ``f. 1r`` is partially visible with an old ink shelfmark beginning ``48...``.
+- **Editorial Status**: Blank flyleaf verso (``skip: true``).
