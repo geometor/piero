@@ -1,0 +1,155 @@
+src.geometor.piero.assemble
+===========================
+
+.. py:module:: src.geometor.piero.assemble
+
+.. autoapi-nested-parse::
+
+   Deterministic source-first Book Codex assembler for Piero della Francesca's *Libellus*.
+
+   Compiles 100% of ``docsrc/quinque_corporibus/`` strictly from
+   ``resources/quinque_corporibus/`` on every ``publish assemble`` invocation:
+
+   - All 5 declarative ``.. collection::`` container pages (Book Root + Treatises I–IV)
+     from ``structure_map.json["collections"]`` via ``photon_platform.publish.folio_assemble``
+   - Native Latin title page (``title-la.rst``) from ``resources/quinque_corporibus/apparatus/``
+   - Book Root summary (``docsrc/quinque_corporibus/summary.rst``) and all 4 Treatise container
+     summaries (``docsrc/quinque_corporibus/tractatus_{1..4}/summary.rst``) from ``summaries/``
+   - All 15 manuscript divisions/parts across 4 synchronized tracks:
+
+     - ``index.rst``: Direct-voice English translation wrapped from
+       ``resources/quinque_corporibus/en/``
+     - ``la.rst``: Diplomatic Vatican ``Cod. Urb. lat. 632`` Latin compiled directly from visually
+       vetted ``resources/quinque_corporibus/folios/<NNNN>.rst`` transcriptions (99 transcribed
+       body folios), healing cross-folio word and sentence breaks, emitting dignified Vatican
+       archival folio notices for the 36 honestly flagged ``transcription_blocked: true`` folios,
+       and embedding all cropped full-color parchment diagrams & gold-leaf illuminations as
+       ``.. picture::`` directives without dark-inversion (``invert_png: false``)
+     - ``summary.rst``: Analytical synopsis wrapped from ``resources/quinque_corporibus/summaries/``
+     - ``notes.rst``: Codicological and mathematical notes wrapped from
+       ``resources/quinque_corporibus/notes/`` plus a compact ``.. container:: provenance-colophon``
+       rendered via ``photon_platform.publish.folio_assemble.render_provenance_colophon``
+
+   - All 179 cropped full-color Renaissance manuscript plates (1 Urbino morocco binding plate at
+     Book Root + 178 body diagrams and gold-leaf illuminations across the 14 treatise parts)
+     copied byte-for-byte without inversion.
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   src.geometor.piero.assemble.EDITION_SLUG
+   src.geometor.piero.assemble.BOOK_DOCSRC
+   src.geometor.piero.assemble.GITHUB_BLOB_BASE
+   src.geometor.piero.assemble.DIGIVATLIB_BASE
+   src.geometor.piero.assemble.UNIT_TRACKS
+   src.geometor.piero.assemble.ROOT_TRACKS
+   src.geometor.piero.assemble.PART_TRACKS
+   src.geometor.piero.assemble.PROVENANCE_MARKER
+   src.geometor.piero.assemble.KNOWN_BLOCKED_FOLIOS
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.geometor.piero.assemble.default_repo_root
+   src.geometor.piero.assemble.compile_unit_la_rst
+   src.geometor.piero.assemble.audit_quinque_corporibus_structure
+   src.geometor.piero.assemble.assemble_edition
+   src.geometor.piero.assemble.assemble_all
+   src.geometor.piero.assemble.main
+
+
+Module Contents
+---------------
+
+.. py:data:: EDITION_SLUG
+   :value: 'quinque_corporibus'
+
+
+.. py:data:: BOOK_DOCSRC
+   :value: 'quinque_corporibus'
+
+
+.. py:data:: GITHUB_BLOB_BASE
+   :value: 'https://github.com/geometor/piero/blob/main/resources/quinque_corporibus/folios'
+
+
+.. py:data:: DIGIVATLIB_BASE
+   :value: 'https://digi.vatlib.it/view/MSS_Urb.lat.632'
+
+
+.. py:data:: UNIT_TRACKS
+   :value: 'English: index | Latin: la | Summary: summary | Notes: notes'
+
+
+.. py:data:: ROOT_TRACKS
+   :value: 'English: index | Latin: title-la | Summary: summary'
+
+
+.. py:data:: PART_TRACKS
+   :value: 'English: index | Summary: summary'
+
+
+.. py:data:: PROVENANCE_MARKER
+   :value: '.. container:: provenance-colophon'
+
+
+.. py:data:: KNOWN_BLOCKED_FOLIOS
+   :type:  tuple[str, ...]
+   :value: ('0009', '0011', '0012', '0013', '0014', '0023', '0025', '0027', '0028', '0030', '0033', '0034',...
+
+
+.. py:function:: default_repo_root() -> pathlib.Path
+
+   Return the root directory of the ``geometor/piero`` repository.
+
+
+.. py:function:: compile_unit_la_rst(unit: dict[str, Any], folios_dir: pathlib.Path, smap_folios: dict[str, Any] | None = None) -> tuple[str, list[str]]
+
+   Deterministically compile ``la.rst`` for one unit directly from ``folios/<NNNN>.rst``.
+
+   :param unit: Unit metadata dictionary from ``structure_map.json["units"]``.
+   :param folios_dir: Path to ``resources/quinque_corporibus/folios/``.
+   :param smap_folios: Optional ``structure_map.json["folios"]`` mapping.
+
+   :returns: Tuple of ``(rendered_rst, referenced_plate_filenames)`` in canonical folio order.
+
+
+.. py:function:: audit_quinque_corporibus_structure(ed_dir: pathlib.Path, smap: dict[str, Any] | None = None) -> dict[str, Any]
+
+   Audit all 154 Vatican scans, 99 transcriptions, 36 honest blocked folios, and 179 crops.
+
+   :param ed_dir: Path to ``resources/quinque_corporibus/``.
+   :param smap: Optional pre-loaded ``structure_map.json`` dictionary.
+
+   :returns: Structured audit summary dictionary.
+
+
+.. py:function:: assemble_edition(repo_root: pathlib.Path | str | None = None, *, write: bool = True, check: bool = False, notes_only: bool = False) -> dict[str, Any]
+
+   Deterministically assemble ``docsrc/quinque_corporibus/`` from ``resources/``.
+
+   :param repo_root: Repository root directory (defaults to package checkout root).
+   :param write: When ``True`` (and ``check`` is ``False``), write synchronized files to disk.
+   :param check: When ``True``, run non-mutating verification mode and report any diffs.
+   :param notes_only: When ``True``, regenerate/verify only unit ``notes.rst`` files.
+
+   :returns: Structured JSON-safe summary dictionary conforming to ``photon_platform.publish``.
+
+
+.. py:function:: assemble_all(repo_root: pathlib.Path | str | None = None, *, write: bool = True, check: bool = False, notes_only: bool = False) -> dict[str, Any]
+
+   Assemble all source-backed editions in ``geometor/piero``.
+
+
+.. py:function:: main(argv: list[str] | None = None) -> int
+
+   CLI entrypoint for ``python -m geometor.piero.assemble``.
+
+

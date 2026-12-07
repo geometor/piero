@@ -17,6 +17,7 @@ Submodules
 
    /modules/api/src/geometor/piero/__main__/index
    /modules/api/src/geometor/piero/app/index
+   /modules/api/src/geometor/piero/assemble/index
 
 
 Attributes
@@ -54,6 +55,6 @@ Package Contents
 
 
 .. py:data:: __version__
-   :value: '0.1.0'
+   :value: '0.2.0'
 
 

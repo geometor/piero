@@ -69,7 +69,7 @@
       "title": "changelog",
       "url": "https://geometor.github.io/piero/changelog.html",
       "kicker": "GEOMETOR • piero",
-      "description": "Initialize geometor.piero (codex archetype): Folio-verified Digital Scriptorium codex of Libellus de Quinque Corporibus Regularibus by Piero della Francesca.",
+      "description": "Complete Vatican Cod. Urb. lat. 632 Archival Corpus & Deterministic Assembly (geometor.piero.assemble): Ingested all 154 full-color Vatican manuscript scans of Piero della Francesca’s Libellus de Quinque Corporibus Regularibus (c.…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
       "image_alt": "changelog"
@@ -196,6 +196,18 @@
       "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
       "image_alt": "src.geometor.piero.app"
     },
+    "modules/api/src/geometor/piero/assemble/index": {
+      "id": "modules/api/src/geometor/piero/assemble/index",
+      "docname": "modules/api/src/geometor/piero/assemble/index",
+      "type": "article",
+      "title": "src.geometor.piero.assemble",
+      "url": "https://geometor.github.io/piero/modules/api/src/geometor/piero/assemble/",
+      "kicker": "GEOMETOR • piero",
+      "description": "Deterministic source-first Book Codex assembler for Piero della Francesca’s Libellus.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image_alt": "src.geometor.piero.assemble"
+    },
     "modules/api/src/geometor/piero/index": {
       "id": "modules/api/src/geometor/piero/index",
       "docname": "modules/api/src/geometor/piero/index",
@@ -254,25 +266,110 @@
         "person-piero"
       ]
     },
+    "quinque_corporibus/epistola/index": {
+      "id": "quinque_corporibus/epistola/index",
+      "docname": "quinque_corporibus/epistola/index",
+      "type": "section",
+      "title": "Preface",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/epistola/",
+      "kicker": "GEOMETOR • piero",
+      "description": "Piero della Francesca dedicates his late-life mathematical treatise on the five regular bodies to Duke Guidobaldo da Montefeltro, placing it alongside De prospectiva pingendi in the Ducal Library of Urbino.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image_alt": "Preface",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
+      "labels": [
+        "quinque_corporibus-epistola-en"
+      ]
+    },
+    "quinque_corporibus/epistola/la": {
+      "id": "quinque_corporibus/epistola/la",
+      "docname": "quinque_corporibus/epistola/la",
+      "type": "la",
+      "title": "Prohemium",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/epistola/la.html",
+      "kicker": "GEOMETOR • piero",
+      "description": "Inter antiquos Pictores et Statuarios, GUIDO, princeps insignis, Policretum, Phidiam, Mironem, Praxitelem, Apellem, Lisippum, ceterosque qui nobilitatem ex arte sunt consecuti, non ob aliud digniores fuisse, et apud suos maiorem gratiam…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image_alt": "Prohemium",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
+      "labels": [
+        "quinque_corporibus-epistola-la"
+      ]
+    },
+    "quinque_corporibus/epistola/notes": {
+      "id": "quinque_corporibus/epistola/notes",
+      "docname": "quinque_corporibus/epistola/notes",
+      "type": "notes",
+      "title": "Notes — Preface",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/epistola/notes.html",
+      "kicker": "GEOMETOR • piero",
+      "description": "Piero della Francesca dedicates his late-life mathematical treatise on the five regular bodies to Duke Guidobaldo da Montefeltro, placing it alongside De prospectiva pingendi in the Ducal Library of Urbino.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image_alt": "Notes — Preface",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
+      "labels": [
+        "quinque_corporibus-epistola-notes"
+      ]
+    },
+    "quinque_corporibus/epistola/summary": {
+      "id": "quinque_corporibus/epistola/summary",
+      "docname": "quinque_corporibus/epistola/summary",
+      "type": "summary",
+      "title": "Summary — Preface",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/epistola/summary.html",
+      "kicker": "GEOMETOR • piero",
+      "description": "Piero della Francesca dedicates his late-life mathematical treatise on the five regular bodies to Duke Guidobaldo da Montefeltro, placing it alongside De prospectiva pingendi in the Ducal Library of Urbino.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image_alt": "Summary — Preface",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
+      "labels": [
+        "quinque_corporibus-epistola-summary"
+      ]
+    },
     "quinque_corporibus/index": {
       "id": "quinque_corporibus/index",
       "docname": "quinque_corporibus/index",
       "type": "book",
       "title": "On the Five Regular Bodies",
       "url": "https://geometor.github.io/piero/quinque_corporibus/",
-      "subtitle": "Libellus de Quinque Corporibus Regularibus — Critical Latin, 1509 Vernacular & First Complete English Edition",
+      "subtitle": "Libellus de Quinque Corporibus Regularibus — Cod. Urb. lat. 632 (c. 1482–1492)",
       "kicker": "GEOMETOR • piero",
-      "hero_kicker": "Cod. Urb. lat. 632 · Mancini 1915 · Venice 1509 · 4 Treatises (~140 Cases)",
-      "description": "Dedicated to Guidobaldo da Montefeltro, Duke of Urbino, uniting plane polygon chords, the five Platonic solids inscribed in a sphere, mutual polyhedral inscriptions (including the icosahedron…",
+      "hero_kicker": "Urbino · c. 1482–1492 · Cod. Urb. lat. 632 · 4 Treatises · 154 Folios · 179 Plates",
+      "description": "Dedicated to Guidobaldo da Montefeltro, Duke of Urbino, uniting plane polygon chords, the five regular bodies inscribed in a sphere, mutual polyhedral inscriptions, five truncated Archimedean solids, and the bicylinder cross-vault.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image": "https://geometor.github.io/piero/quinque_corporibus/tractatus_1/pars_01/0009.g1.png",
       "image_alt": "On the Five Regular Bodies",
       "facets": {
         "author": "Piero della Francesca",
         "year": "1482",
         "year_sort": 1482,
-        "year_label": "ca. 1482–1492",
-        "year_display": "ca. 1482–1492",
+        "year_label": "c. 1482–1492",
+        "year_display": "c. 1482–1492",
         "languages": [
           "English",
           "Latin"
@@ -282,20 +379,43 @@
         "quinque_corporibus-index"
       ]
     },
+    "quinque_corporibus/summary": {
+      "id": "quinque_corporibus/summary",
+      "docname": "quinque_corporibus/summary",
+      "type": "summary",
+      "title": "Summary — On the Five Regular Bodies",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/summary.html",
+      "kicker": "GEOMETOR • piero",
+      "description": "Composed in the final decade of Piero della Francesca’s life (c. 1482–1492) and dedicated to Guidobaldo da Montefeltro, Duke of Urbino, the Libellus de quinque corporibus regularibus transforms the classical synthetic stereometry of…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image": "https://geometor.github.io/piero/quinque_corporibus/0001.g1_300w_03c8a4bb.webp",
+      "image_alt": "Vatican Cod. Urb. lat. 632 crimson morocco leather front binding",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
+      "labels": [
+        "quinque_corporibus-summary"
+      ]
+    },
     "quinque_corporibus/title-la": {
       "id": "quinque_corporibus/title-la",
       "docname": "quinque_corporibus/title-la",
       "type": "book_title",
       "title": "Libellus de Quinque Corporibus Regularibus",
       "url": "https://geometor.github.io/piero/quinque_corporibus/title-la.html",
-      "subtitle": "Petrus Burgensis (c. 1482–1492) · Cod. Urb. lat. 632",
+      "subtitle": "Petri Pictoris Burgensis (c. 1482–1492) · Cod. Urb. lat. 632",
       "kicker": "GEOMETOR • piero",
-      "description": "Epistola Nuncupatoria (f. 1r–1v) — Dedicatio ad Guidobaldum Montefeltrinum Ducem Urbini.",
+      "description": "Prohemium (ff. 1r–1v) — Ad illustrissimum et excelsum principem Guidonem Ubaldinum Urbini Ducem, Petri Burgensis pictoris Prohemium.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
-      "image_alt": "Libellus de Quinque Corporibus Regularibus",
+      "image": "https://geometor.github.io/piero/quinque_corporibus/0001.g1_300w_03c8a4bb.webp",
+      "image_alt": "Vatican Cod. Urb. lat. 632 crimson morocco leather front binding",
       "facets": {
-        "author": "Petrus Burgensis (Piero della Francesca)",
+        "author": "Petrus Pictor Burgensis (Piero della Francesca)",
         "languages": [
           "English",
           "Latin"
@@ -303,6 +423,1406 @@
       },
       "labels": [
         "quinque_corporibus-title-la"
+      ]
+    },
+    "quinque_corporibus/tractatus_1/index": {
+      "id": "quinque_corporibus/tractatus_1/index",
+      "docname": "quinque_corporibus/tractatus_1/index",
+      "type": "part",
+      "title": "First Treatise",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/tractatus_1/",
+      "kicker": "GEOMETOR • piero",
+      "description": "Plane figures and polygonal bases: exact radical mensuration of triangles, squares, regular pentagons, hexagons, octagons, and inscribed circle segments (Cod. Urb. lat. 632, ff. 2r–23v).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image": "https://geometor.github.io/piero/quinque_corporibus/tractatus_1/pars_01/0009.g1.png",
+      "image_alt": "First Treatise",
+      "featured": 1,
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
+      "labels": [
+        "quinque_corporibus-tractatus_1"
+      ]
+    },
+    "quinque_corporibus/tractatus_1/pars_01/index": {
+      "id": "quinque_corporibus/tractatus_1/pars_01/index",
+      "docname": "quinque_corporibus/tractatus_1/pars_01/index",
+      "type": "section",
+      "title": "Part I — Folios 2r–8v",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/tractatus_1/pars_01/",
+      "kicker": "GEOMETOR • piero",
+      "description": "Programmatic opening of the Libellus with illuminated initial M, followed by equilateral and scalene triangle altitudes, areas, medians, parallel subdivisions, and diagonal cevians.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image": "https://geometor.github.io/piero/quinque_corporibus/tractatus_1/pars_01/0009.g1.png",
+      "image_alt": "Illuminated Initial M (Tractatus Primus)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
+      "labels": [
+        "quinque_corporibus-tractatus_1-pars_01-en"
+      ]
+    },
+    "quinque_corporibus/tractatus_1/pars_01/la": {
+      "id": "quinque_corporibus/tractatus_1/pars_01/la",
+      "docname": "quinque_corporibus/tractatus_1/pars_01/la",
+      "type": "la",
+      "title": "Pars I — Folia 2r–8v",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/tractatus_1/pars_01/la.html",
+      "kicker": "GEOMETOR • piero",
+      "description": "aliquid preterea deo volente, de ratione spere ad hanc tertiam partem, pro mea virili addetur.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image": "https://geometor.github.io/piero/quinque_corporibus/tractatus_1/pars_01/0009.g1_300w_a20b8108.webp",
+      "image_alt": "Illuminated Initial M (Tractatus Primus)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
+      "labels": [
+        "quinque_corporibus-tractatus_1-pars_01-la"
+      ]
+    },
+    "quinque_corporibus/tractatus_1/pars_01/notes": {
+      "id": "quinque_corporibus/tractatus_1/pars_01/notes",
+      "docname": "quinque_corporibus/tractatus_1/pars_01/notes",
+      "type": "notes",
+      "title": "Notes — Part I — Folios 2r–8v",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/tractatus_1/pars_01/notes.html",
+      "kicker": "GEOMETOR • piero",
+      "description": "Programmatic opening of the Libellus with illuminated initial M, followed by equilateral and scalene triangle altitudes, areas, medians, parallel subdivisions, and diagonal cevians.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image": "https://geometor.github.io/piero/quinque_corporibus/tractatus_1/pars_01/0009.g1_300w_a20b8108.webp",
+      "image_alt": "Illuminated Initial M (Tractatus Primus)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
+      "labels": [
+        "quinque_corporibus-tractatus_1-pars_01-notes"
+      ]
+    },
+    "quinque_corporibus/tractatus_1/pars_01/summary": {
+      "id": "quinque_corporibus/tractatus_1/pars_01/summary",
+      "docname": "quinque_corporibus/tractatus_1/pars_01/summary",
+      "type": "summary",
+      "title": "Summary — Part I — Folios 2r–8v",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/tractatus_1/pars_01/summary.html",
+      "kicker": "GEOMETOR • piero",
+      "description": "Programmatic opening of the Libellus with illuminated initial M, followed by equilateral and scalene triangle altitudes, areas, medians, parallel subdivisions, and diagonal cevians.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image": "https://geometor.github.io/piero/quinque_corporibus/tractatus_1/pars_01/0009.g1_300w_a20b8108.webp",
+      "image_alt": "Illuminated Initial M (Tractatus Primus)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
+      "labels": [
+        "quinque_corporibus-tractatus_1-pars_01-summary"
+      ]
+    },
+    "quinque_corporibus/tractatus_1/pars_02/index": {
+      "id": "quinque_corporibus/tractatus_1/pars_02/index",
+      "docname": "quinque_corporibus/tractatus_1/pars_02/index",
+      "type": "section",
+      "title": "Part II — Folios 9r–13r",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/tractatus_1/pars_02/",
+      "kicker": "GEOMETOR • piero",
+      "description": "Square diagonals, cossist quadratic relations between sides and areas, inscribed rectangles, and oblique area-dividing secants through specified boundary points (Cases XXIV–XXVI).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image": "https://geometor.github.io/piero/quinque_corporibus/tractatus_1/pars_02/0023.g1.png",
+      "image_alt": "Illuminated Initial S (De Superficiebus Quadrilateris)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
+      "labels": [
+        "quinque_corporibus-tractatus_1-pars_02-en"
+      ]
+    },
+    "quinque_corporibus/tractatus_1/pars_02/la": {
+      "id": "quinque_corporibus/tractatus_1/pars_02/la",
+      "docname": "quinque_corporibus/tractatus_1/pars_02/la",
+      "type": "la",
+      "title": "Pars II — Folia 9r–13r",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/tractatus_1/pars_02/la.html",
+      "kicker": "GEOMETOR • piero",
+      "description": "Igitur linea A.C., qui est diameter quadrati A.B.C.D., cuius latus quodlibet est 6, continentis angulum rectum oppositum diametro A.C., potest quantum duo latera. Igitur multiplices sex in se bis, duplicetur simul reddet 72, et radix 72…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image": "https://geometor.github.io/piero/quinque_corporibus/tractatus_1/pars_02/0023.g1_300w_2976285d.webp",
+      "image_alt": "Illuminated Initial S (De Superficiebus Quadrilateris)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
+      "labels": [
+        "quinque_corporibus-tractatus_1-pars_02-la"
+      ]
+    },
+    "quinque_corporibus/tractatus_1/pars_02/notes": {
+      "id": "quinque_corporibus/tractatus_1/pars_02/notes",
+      "docname": "quinque_corporibus/tractatus_1/pars_02/notes",
+      "type": "notes",
+      "title": "Notes — Part II — Folios 9r–13r",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/tractatus_1/pars_02/notes.html",
+      "kicker": "GEOMETOR • piero",
+      "description": "Square diagonals, cossist quadratic relations between sides and areas, inscribed rectangles, and oblique area-dividing secants through specified boundary points (Cases XXIV–XXVI).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image": "https://geometor.github.io/piero/quinque_corporibus/tractatus_1/pars_02/0023.g1_300w_2976285d.webp",
+      "image_alt": "Illuminated Initial S (De Superficiebus Quadrilateris)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
+      "labels": [
+        "quinque_corporibus-tractatus_1-pars_02-notes"
+      ]
+    },
+    "quinque_corporibus/tractatus_1/pars_02/summary": {
+      "id": "quinque_corporibus/tractatus_1/pars_02/summary",
+      "docname": "quinque_corporibus/tractatus_1/pars_02/summary",
+      "type": "summary",
+      "title": "Summary — Part II — Folios 9r–13r",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/tractatus_1/pars_02/summary.html",
+      "kicker": "GEOMETOR • piero",
+      "description": "Square diagonals, cossist quadratic relations between sides and areas, inscribed rectangles, and oblique area-dividing secants through specified boundary points (Cases XXIV–XXVI).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image": "https://geometor.github.io/piero/quinque_corporibus/tractatus_1/pars_02/0023.g1_300w_2976285d.webp",
+      "image_alt": "Illuminated Initial S (De Superficiebus Quadrilateris)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
+      "labels": [
+        "quinque_corporibus-tractatus_1-pars_02-summary"
+      ]
+    },
+    "quinque_corporibus/tractatus_1/pars_03/index": {
+      "id": "quinque_corporibus/tractatus_1/pars_03/index",
+      "docname": "quinque_corporibus/tractatus_1/pars_03/index",
+      "type": "section",
+      "title": "Part III — Folios 13v–17v",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/tractatus_1/pars_03/",
+      "kicker": "GEOMETOR • piero",
+      "description": "Final square division (Case XXVII) and Piero’s radical arithmetic of the regular pentagon: circumdiameters, pentagonal chords, perpendiculars, and pentagonal area via extreme and mean ratio (Cases XXVIII–XXXVII).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image": "https://geometor.github.io/piero/quinque_corporibus/tractatus_1/pars_03/0035.g1.png",
+      "image_alt": "Fig. 27 (Tr. I, Casus XXVII)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
+      "labels": [
+        "quinque_corporibus-tractatus_1-pars_03-en"
+      ]
+    },
+    "quinque_corporibus/tractatus_1/pars_03/la": {
+      "id": "quinque_corporibus/tractatus_1/pars_03/la",
+      "docname": "quinque_corporibus/tractatus_1/pars_03/la",
+      "type": "la",
+      "title": "Pars III — Folia 13v–17v",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/tractatus_1/pars_03/la.html",
+      "kicker": "GEOMETOR • piero",
+      "description": "XXVII. Linea que recedit a puncto E lateris AB quadranguli ABCD, cuius latus est 6, iuxta A per ulnam, et linea est 6, et terminum habet in puncto F in linea BD: quid aufert de superficie ABCD, et qua in parte secat BD?",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image": "https://geometor.github.io/piero/quinque_corporibus/tractatus_1/pars_03/0032.g1_300w_21af1462.webp",
+      "image_alt": "Fig. 27 (Tr. I, Casus XXVII)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
+      "labels": [
+        "quinque_corporibus-tractatus_1-pars_03-la"
+      ]
+    },
+    "quinque_corporibus/tractatus_1/pars_03/notes": {
+      "id": "quinque_corporibus/tractatus_1/pars_03/notes",
+      "docname": "quinque_corporibus/tractatus_1/pars_03/notes",
+      "type": "notes",
+      "title": "Notes — Part III — Folios 13v–17v",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/tractatus_1/pars_03/notes.html",
+      "kicker": "GEOMETOR • piero",
+      "description": "Final square division (Case XXVII) and Piero’s radical arithmetic of the regular pentagon: circumdiameters, pentagonal chords, perpendiculars, and pentagonal area via extreme and mean ratio (Cases XXVIII–XXXVII).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image": "https://geometor.github.io/piero/quinque_corporibus/tractatus_1/pars_03/0032.g1_300w_21af1462.webp",
+      "image_alt": "Fig. 27 (Tr. I, Casus XXVII)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
+      "labels": [
+        "quinque_corporibus-tractatus_1-pars_03-notes"
+      ]
+    },
+    "quinque_corporibus/tractatus_1/pars_03/summary": {
+      "id": "quinque_corporibus/tractatus_1/pars_03/summary",
+      "docname": "quinque_corporibus/tractatus_1/pars_03/summary",
+      "type": "summary",
+      "title": "Summary — Part III — Folios 13v–17v",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/tractatus_1/pars_03/summary.html",
+      "kicker": "GEOMETOR • piero",
+      "description": "Final square division (Case XXVII) and Piero’s radical arithmetic of the regular pentagon: circumdiameters, pentagonal chords, perpendiculars, and pentagonal area via extreme and mean ratio (Cases XXVIII–XXXVII).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image": "https://geometor.github.io/piero/quinque_corporibus/tractatus_1/pars_03/0032.g1_300w_21af1462.webp",
+      "image_alt": "Fig. 27 (Tr. I, Casus XXVII)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
+      "labels": [
+        "quinque_corporibus-tractatus_1-pars_03-summary"
+      ]
+    },
+    "quinque_corporibus/tractatus_1/pars_04/index": {
+      "id": "quinque_corporibus/tractatus_1/pars_04/index",
+      "docname": "quinque_corporibus/tractatus_1/pars_04/index",
+      "type": "section",
+      "title": "Part IV — Folios 18r–23v",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/tractatus_1/pars_04/",
+      "kicker": "GEOMETOR • piero",
+      "description": "Regular hexagon and octagon mensuration, Archimedes’s 22/7 circle area and circumference, intersecting chords, and circular segments cut by regular polygon sides (Cases XXXVIII–LVI).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image": "https://geometor.github.io/piero/quinque_corporibus/tractatus_1/pars_04/0041.g1.png",
+      "image_alt": "Fig. 38 (Tr. I, Casus XXXVIII)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
+      "labels": [
+        "quinque_corporibus-tractatus_1-pars_04-en"
+      ]
+    },
+    "quinque_corporibus/tractatus_1/pars_04/la": {
+      "id": "quinque_corporibus/tractatus_1/pars_04/la",
+      "docname": "quinque_corporibus/tractatus_1/pars_04/la",
+      "type": "la",
+      "title": "Pars IV — Folia 18r–23v",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/tractatus_1/pars_04/la.html",
+      "kicker": "GEOMETOR • piero",
+      "description": "Nunc reducas ad radicem 56\\frac{1}{2}, erit 3164\\frac{1}{16}, qui multiplicatus per 1620 dat 5125681\\frac{1}{4}, et radix sume que facit radix ipsius 5125681\\frac{1}{4} posita super 5042\\frac{1}{2} est superficies penthagoni quem…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image": "https://geometor.github.io/piero/quinque_corporibus/tractatus_1/pars_04/0041.g1_300w_e74942f7.webp",
+      "image_alt": "Fig. 38 (Tr. I, Casus XXXVIII)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
+      "labels": [
+        "quinque_corporibus-tractatus_1-pars_04-la"
+      ]
+    },
+    "quinque_corporibus/tractatus_1/pars_04/notes": {
+      "id": "quinque_corporibus/tractatus_1/pars_04/notes",
+      "docname": "quinque_corporibus/tractatus_1/pars_04/notes",
+      "type": "notes",
+      "title": "Notes — Part IV — Folios 18r–23v",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/tractatus_1/pars_04/notes.html",
+      "kicker": "GEOMETOR • piero",
+      "description": "Regular hexagon and octagon mensuration, Archimedes’s 22/7 circle area and circumference, intersecting chords, and circular segments cut by regular polygon sides (Cases XXXVIII–LVI).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image": "https://geometor.github.io/piero/quinque_corporibus/tractatus_1/pars_04/0041.g1_300w_e74942f7.webp",
+      "image_alt": "Fig. 38 (Tr. I, Casus XXXVIII)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
+      "labels": [
+        "quinque_corporibus-tractatus_1-pars_04-notes"
+      ]
+    },
+    "quinque_corporibus/tractatus_1/pars_04/summary": {
+      "id": "quinque_corporibus/tractatus_1/pars_04/summary",
+      "docname": "quinque_corporibus/tractatus_1/pars_04/summary",
+      "type": "summary",
+      "title": "Summary — Part IV — Folios 18r–23v",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/tractatus_1/pars_04/summary.html",
+      "kicker": "GEOMETOR • piero",
+      "description": "Regular hexagon and octagon mensuration, Archimedes’s 22/7 circle area and circumference, intersecting chords, and circular segments cut by regular polygon sides (Cases XXXVIII–LVI).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image": "https://geometor.github.io/piero/quinque_corporibus/tractatus_1/pars_04/0041.g1_300w_e74942f7.webp",
+      "image_alt": "Fig. 38 (Tr. I, Casus XXXVIII)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
+      "labels": [
+        "quinque_corporibus-tractatus_1-pars_04-summary"
+      ]
+    },
+    "quinque_corporibus/tractatus_1/summary": {
+      "id": "quinque_corporibus/tractatus_1/summary",
+      "docname": "quinque_corporibus/tractatus_1/summary",
+      "type": "summary",
+      "title": "Summary — First Treatise",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/tractatus_1/summary.html",
+      "kicker": "GEOMETOR • piero",
+      "description": "The First Treatise (Tractatus Primus, ff. 2r–23v; scans 0009–0052; 56 cases and 64 full-color parchment illuminations and geometric diagrams) lays the complete plane-metric and algebraic foundation for Piero della Francesca’s Libellus de…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image_alt": "Summary — First Treatise",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
+      "labels": [
+        "quinque_corporibus-tractatus_1-summary"
+      ]
+    },
+    "quinque_corporibus/tractatus_2/index": {
+      "id": "quinque_corporibus/tractatus_2/index",
+      "docname": "quinque_corporibus/tractatus_2/index",
+      "type": "part",
+      "title": "Second Treatise",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/tractatus_2/",
+      "kicker": "GEOMETOR • piero",
+      "description": "The five regular bodies inscribed in a sphere: edges, axes, surface areas, circumspheres, and volumes of the tetrahedron, cube, octahedron, dodecahedron, and icosahedron (Cod. Urb. lat. 632, ff. 24r–37v).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image": "https://geometor.github.io/piero/quinque_corporibus/tractatus_2/pars_01/0053.g1.png",
+      "image_alt": "Second Treatise",
+      "featured": 2,
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
+      "labels": [
+        "quinque_corporibus-tractatus_2"
+      ]
+    },
+    "quinque_corporibus/tractatus_2/pars_01/index": {
+      "id": "quinque_corporibus/tractatus_2/pars_01/index",
+      "docname": "quinque_corporibus/tractatus_2/pars_01/index",
+      "type": "section",
+      "title": "Part I — Folios 24r–28v",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/tractatus_2/pars_01/",
+      "kicker": "GEOMETOR • piero",
+      "description": "Opening of the Second Treatise with illuminated initial C, sphere-sectioning chord theorem, and complete mensuration of regular and scalene triangular pyramids (Cases I–XIII).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image": "https://geometor.github.io/piero/quinque_corporibus/tractatus_2/pars_01/0053.g1.png",
+      "image_alt": "Illuminated Initial C (Tractatus II)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
+      "labels": [
+        "quinque_corporibus-tractatus_2-pars_01-en"
+      ]
+    },
+    "quinque_corporibus/tractatus_2/pars_01/la": {
+      "id": "quinque_corporibus/tractatus_2/pars_01/la",
+      "docname": "quinque_corporibus/tractatus_2/pars_01/la",
+      "type": "la",
+      "title": "Pars I — Folia 24r–28v",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/tractatus_2/pars_01/la.html",
+      "kicker": "GEOMETOR • piero",
+      "description": "Corpora tres habent dimensiones videlicet latitudinem, longitudinem, profunditatem. Et multa sunt corporum genera, de quibus non sum dicturus preter quinque regularia, ea nuncupantur, ut dictum est, in principio libri primi. Itaque…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image": "https://geometor.github.io/piero/quinque_corporibus/tractatus_2/pars_01/0053.g1_300w_63de004f.webp",
+      "image_alt": "Illuminated Initial C (Tractatus II)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
+      "labels": [
+        "quinque_corporibus-tractatus_2-pars_01-la"
+      ]
+    },
+    "quinque_corporibus/tractatus_2/pars_01/notes": {
+      "id": "quinque_corporibus/tractatus_2/pars_01/notes",
+      "docname": "quinque_corporibus/tractatus_2/pars_01/notes",
+      "type": "notes",
+      "title": "Notes — Part I — Folios 24r–28v",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/tractatus_2/pars_01/notes.html",
+      "kicker": "GEOMETOR • piero",
+      "description": "Opening of the Second Treatise with illuminated initial C, sphere-sectioning chord theorem, and complete mensuration of regular and scalene triangular pyramids (Cases I–XIII).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image": "https://geometor.github.io/piero/quinque_corporibus/tractatus_2/pars_01/0053.g1_300w_63de004f.webp",
+      "image_alt": "Illuminated Initial C (Tractatus II)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
+      "labels": [
+        "quinque_corporibus-tractatus_2-pars_01-notes"
+      ]
+    },
+    "quinque_corporibus/tractatus_2/pars_01/summary": {
+      "id": "quinque_corporibus/tractatus_2/pars_01/summary",
+      "docname": "quinque_corporibus/tractatus_2/pars_01/summary",
+      "type": "summary",
+      "title": "Summary — Part I — Folios 24r–28v",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/tractatus_2/pars_01/summary.html",
+      "kicker": "GEOMETOR • piero",
+      "description": "Opening of the Second Treatise with illuminated initial C, sphere-sectioning chord theorem, and complete mensuration of regular and scalene triangular pyramids (Cases I–XIII).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image": "https://geometor.github.io/piero/quinque_corporibus/tractatus_2/pars_01/0053.g1_300w_63de004f.webp",
+      "image_alt": "Illuminated Initial C (Tractatus II)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
+      "labels": [
+        "quinque_corporibus-tractatus_2-pars_01-summary"
+      ]
+    },
+    "quinque_corporibus/tractatus_2/pars_02/index": {
+      "id": "quinque_corporibus/tractatus_2/pars_02/index",
+      "docname": "quinque_corporibus/tractatus_2/pars_02/index",
+      "type": "section",
+      "title": "Part II — Folios 29r–32r",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/tractatus_2/pars_02/",
+      "kicker": "GEOMETOR • piero",
+      "description": "Tetrahedral frusta, cube edges, surfaces, and volumes in a sphere (Cases XV–XX), octahedron circumsphere and volume (Cases XXI–XXVI), and the opening circumsphere of the regular dodecahedron (Case XXVII).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image": "https://geometor.github.io/piero/quinque_corporibus/tractatus_2/pars_02/0063.g2.png",
+      "image_alt": "Triangular Pyramid Sliced to Remove Volume 40 (Case XIIII)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
+      "labels": [
+        "quinque_corporibus-tractatus_2-pars_02-en"
+      ]
+    },
+    "quinque_corporibus/tractatus_2/pars_02/la": {
+      "id": "quinque_corporibus/tractatus_2/pars_02/la",
+      "docname": "quinque_corporibus/tractatus_2/pars_02/la",
+      "type": "la",
+      "title": "Pars II — Folia 29r–32r",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/tractatus_2/pars_02/la.html",
+      "kicker": "GEOMETOR • piero",
+      "description": "XIIII. Sit quadribasis triangularis ABCD, cuius as AG est 10, et eius quadratura est 280. Et linea plana equidistans cum basi tollat de quadratura 40. Quo in loco secet assem AG, reperiendum.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image": "https://geometor.github.io/piero/quinque_corporibus/tractatus_2/pars_02/0063.g1_300w_f7802518.webp",
+      "image_alt": "Illuminated Initial S (De Corpore Cubo)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
+      "labels": [
+        "quinque_corporibus-tractatus_2-pars_02-la"
+      ]
+    },
+    "quinque_corporibus/tractatus_2/pars_02/notes": {
+      "id": "quinque_corporibus/tractatus_2/pars_02/notes",
+      "docname": "quinque_corporibus/tractatus_2/pars_02/notes",
+      "type": "notes",
+      "title": "Notes — Part II — Folios 29r–32r",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/tractatus_2/pars_02/notes.html",
+      "kicker": "GEOMETOR • piero",
+      "description": "Tetrahedral frusta, cube edges, surfaces, and volumes in a sphere (Cases XV–XX), octahedron circumsphere and volume (Cases XXI–XXVI), and the opening circumsphere of the regular dodecahedron (Case XXVII).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image": "https://geometor.github.io/piero/quinque_corporibus/tractatus_2/pars_02/0063.g2_300w_11d5bc44.webp",
+      "image_alt": "Triangular Pyramid Sliced to Remove Volume 40 (Case XIIII)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
+      "labels": [
+        "quinque_corporibus-tractatus_2-pars_02-notes"
+      ]
+    },
+    "quinque_corporibus/tractatus_2/pars_02/summary": {
+      "id": "quinque_corporibus/tractatus_2/pars_02/summary",
+      "docname": "quinque_corporibus/tractatus_2/pars_02/summary",
+      "type": "summary",
+      "title": "Summary — Part II — Folios 29r–32r",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/tractatus_2/pars_02/summary.html",
+      "kicker": "GEOMETOR • piero",
+      "description": "Tetrahedral frusta, cube edges, surfaces, and volumes in a sphere (Cases XV–XX), octahedron circumsphere and volume (Cases XXI–XXVI), and the opening circumsphere of the regular dodecahedron (Case XXVII).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image": "https://geometor.github.io/piero/quinque_corporibus/tractatus_2/pars_02/0063.g2_300w_11d5bc44.webp",
+      "image_alt": "Triangular Pyramid Sliced to Remove Volume 40 (Case XIIII)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
+      "labels": [
+        "quinque_corporibus-tractatus_2-pars_02-summary"
+      ]
+    },
+    "quinque_corporibus/tractatus_2/pars_03/index": {
+      "id": "quinque_corporibus/tractatus_2/pars_03/index",
+      "docname": "quinque_corporibus/tractatus_2/pars_03/index",
+      "type": "section",
+      "title": "Part III — Folios 32v–37v",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/tractatus_2/pars_03/",
+      "kicker": "GEOMETOR • piero",
+      "description": "Dodecahedron surface and volume (Cases XXVIII–XXX), regular icosahedron edge, circumsphere, surface, and volume (Cases XXXI–XXXVII), culminating in Euclid XIII.18 comparison of all five regular bodies.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image": "https://geometor.github.io/piero/quinque_corporibus/tractatus_2/pars_03/0080.g1.png",
+      "image_alt": "Dodecahedron Inscribed in a Sphere (Case XXVIII)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
+      "labels": [
+        "quinque_corporibus-tractatus_2-pars_03-en"
+      ]
+    },
+    "quinque_corporibus/tractatus_2/pars_03/la": {
+      "id": "quinque_corporibus/tractatus_2/pars_03/la",
+      "docname": "quinque_corporibus/tractatus_2/pars_03/la",
+      "type": "la",
+      "title": "Pars III — Folia 32v–37v",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/tractatus_2/pars_03/la.html",
+      "kicker": "GEOMETOR • piero",
+      "description": "det 92480. Et hunc partire per 16 reductum ad radicem, que est 256, eveniet minus radice 361\\frac{1}{4}. Itaque dices quod latus duodecim basium penthagonicarum inscriptum in spera, cuius vis diametri est radix 51, sit 25\\frac{1}{2}…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image": "https://geometor.github.io/piero/quinque_corporibus/tractatus_2/pars_03/0070.g1_300w_a3ac6b45.webp",
+      "image_alt": "Dodecahedron Inscribed in a Sphere (Case XXVIII)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
+      "labels": [
+        "quinque_corporibus-tractatus_2-pars_03-la"
+      ]
+    },
+    "quinque_corporibus/tractatus_2/pars_03/notes": {
+      "id": "quinque_corporibus/tractatus_2/pars_03/notes",
+      "docname": "quinque_corporibus/tractatus_2/pars_03/notes",
+      "type": "notes",
+      "title": "Notes — Part III — Folios 32v–37v",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/tractatus_2/pars_03/notes.html",
+      "kicker": "GEOMETOR • piero",
+      "description": "Dodecahedron surface and volume (Cases XXVIII–XXX), regular icosahedron edge, circumsphere, surface, and volume (Cases XXXI–XXXVII), culminating in Euclid XIII.18 comparison of all five regular bodies.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image": "https://geometor.github.io/piero/quinque_corporibus/tractatus_2/pars_03/0070.g1_300w_a3ac6b45.webp",
+      "image_alt": "Dodecahedron Inscribed in a Sphere (Case XXVIII)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
+      "labels": [
+        "quinque_corporibus-tractatus_2-pars_03-notes"
+      ]
+    },
+    "quinque_corporibus/tractatus_2/pars_03/summary": {
+      "id": "quinque_corporibus/tractatus_2/pars_03/summary",
+      "docname": "quinque_corporibus/tractatus_2/pars_03/summary",
+      "type": "summary",
+      "title": "Summary — Part III — Folios 32v–37v",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/tractatus_2/pars_03/summary.html",
+      "kicker": "GEOMETOR • piero",
+      "description": "Dodecahedron surface and volume (Cases XXVIII–XXX), regular icosahedron edge, circumsphere, surface, and volume (Cases XXXI–XXXVII), culminating in Euclid XIII.18 comparison of all five regular bodies.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image": "https://geometor.github.io/piero/quinque_corporibus/tractatus_2/pars_03/0070.g1_300w_a3ac6b45.webp",
+      "image_alt": "Dodecahedron Inscribed in a Sphere (Case XXVIII)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
+      "labels": [
+        "quinque_corporibus-tractatus_2-pars_03-summary"
+      ]
+    },
+    "quinque_corporibus/tractatus_2/summary": {
+      "id": "quinque_corporibus/tractatus_2/summary",
+      "docname": "quinque_corporibus/tractatus_2/summary",
+      "type": "summary",
+      "title": "Summary — Second Treatise",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/tractatus_2/summary.html",
+      "kicker": "GEOMETOR • piero",
+      "description": "The Second Treatise (Tractatus Secundus, ff. 24r–37v, scans 0053–0080, 37 numbered cases plus an opening sphere-section lemma and a closing comparative epilogue) marks the passage from plane polygon mensuration (Tractatus Primus) into…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image_alt": "Summary — Second Treatise",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
+      "labels": [
+        "quinque_corporibus-tractatus_2-summary"
+      ]
+    },
+    "quinque_corporibus/tractatus_3/index": {
+      "id": "quinque_corporibus/tractatus_3/index",
+      "docname": "quinque_corporibus/tractatus_3/index",
+      "type": "part",
+      "title": "Third Treatise",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/tractatus_3/",
+      "kicker": "GEOMETOR • piero",
+      "description": "Mutual inscriptions of the five regular bodies, spherical surfaces, cones, cylinders, and equisurface or equivolume transmutations between spheres, cubes, and cones (Cod. Urb. lat. 632, ff. 38r–49r).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image": "https://geometor.github.io/piero/quinque_corporibus/tractatus_3/pars_01/0081.g1.png",
+      "image_alt": "Third Treatise",
+      "featured": 3,
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
+      "labels": [
+        "quinque_corporibus-tractatus_3"
+      ]
+    },
+    "quinque_corporibus/tractatus_3/pars_01/index": {
+      "id": "quinque_corporibus/tractatus_3/pars_01/index",
+      "docname": "quinque_corporibus/tractatus_3/pars_01/index",
+      "type": "section",
+      "title": "Part I — Folios 38r–41v",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/tractatus_3/pars_01/",
+      "kicker": "GEOMETOR • piero",
+      "description": "Opening of the Third Treatise with illuminated initial N: octahedron in tetrahedron, tetrahedron and octahedron in cube, Piero’s celebrated icosahedron inscribed in a cube (Case IV), and octahedron/dodecahedron inscriptions (Cases V–VIII).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image": "https://geometor.github.io/piero/quinque_corporibus/tractatus_3/pars_01/0081.g1.png",
+      "image_alt": "Illuminated Initial N (Tractatus III)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
+      "labels": [
+        "quinque_corporibus-tractatus_3-pars_01-en"
+      ]
+    },
+    "quinque_corporibus/tractatus_3/pars_01/la": {
+      "id": "quinque_corporibus/tractatus_3/pars_01/la",
+      "docname": "quinque_corporibus/tractatus_3/pars_01/la",
+      "type": "la",
+      "title": "Pars I — Folia 38r–41v",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/tractatus_3/pars_01/la.html",
+      "kicker": "GEOMETOR • piero",
+      "description": "Nunc in hac tertia parte volumus, sicut in principio dixi, exponam quanta sint latera corporum unius ab altero contentorum. Et quot contineantur in uno, et quot in altero. Deinde dicam de superficie spere, atque quadratura, et de…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image": "https://geometor.github.io/piero/quinque_corporibus/tractatus_3/pars_01/0081.g1_300w_4543c9fe.webp",
+      "image_alt": "Illuminated Initial N (Tractatus III)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
+      "labels": [
+        "quinque_corporibus-tractatus_3-pars_01-la"
+      ]
+    },
+    "quinque_corporibus/tractatus_3/pars_01/notes": {
+      "id": "quinque_corporibus/tractatus_3/pars_01/notes",
+      "docname": "quinque_corporibus/tractatus_3/pars_01/notes",
+      "type": "notes",
+      "title": "Notes — Part I — Folios 38r–41v",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/tractatus_3/pars_01/notes.html",
+      "kicker": "GEOMETOR • piero",
+      "description": "Opening of the Third Treatise with illuminated initial N: octahedron in tetrahedron, tetrahedron and octahedron in cube, Piero’s celebrated icosahedron inscribed in a cube (Case IV), and octahedron/dodecahedron inscriptions (Cases V–VIII).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image": "https://geometor.github.io/piero/quinque_corporibus/tractatus_3/pars_01/0081.g1_300w_4543c9fe.webp",
+      "image_alt": "Illuminated Initial N (Tractatus III)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
+      "labels": [
+        "quinque_corporibus-tractatus_3-pars_01-notes"
+      ]
+    },
+    "quinque_corporibus/tractatus_3/pars_01/summary": {
+      "id": "quinque_corporibus/tractatus_3/pars_01/summary",
+      "docname": "quinque_corporibus/tractatus_3/pars_01/summary",
+      "type": "summary",
+      "title": "Summary — Part I — Folios 38r–41v",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/tractatus_3/pars_01/summary.html",
+      "kicker": "GEOMETOR • piero",
+      "description": "Opening of the Third Treatise with illuminated initial N: octahedron in tetrahedron, tetrahedron and octahedron in cube, Piero’s celebrated icosahedron inscribed in a cube (Case IV), and octahedron/dodecahedron inscriptions (Cases V–VIII).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image": "https://geometor.github.io/piero/quinque_corporibus/tractatus_3/pars_01/0081.g1_300w_4543c9fe.webp",
+      "image_alt": "Illuminated Initial N (Tractatus III)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
+      "labels": [
+        "quinque_corporibus-tractatus_3-pars_01-summary"
+      ]
+    },
+    "quinque_corporibus/tractatus_3/pars_02/index": {
+      "id": "quinque_corporibus/tractatus_3/pars_02/index",
+      "docname": "quinque_corporibus/tractatus_3/pars_02/index",
+      "type": "section",
+      "title": "Part II — Folios 42r–44v",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/tractatus_3/pars_02/",
+      "kicker": "GEOMETOR • piero",
+      "description": "Icosahedron inscribed in octahedron and dodecahedron, dodecahedron inscribed in icosahedron, and the transition from regular polyhedra to the surface area of the sphere (Cases IX–XV).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image": "https://geometor.github.io/piero/quinque_corporibus/tractatus_3/pars_02/0089.g1.png",
+      "image_alt": "Case VIII — Tetrahedron Inscribed in Dodecahedron",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
+      "labels": [
+        "quinque_corporibus-tractatus_3-pars_02-en"
+      ]
+    },
+    "quinque_corporibus/tractatus_3/pars_02/la": {
+      "id": "quinque_corporibus/tractatus_3/pars_02/la",
+      "docname": "quinque_corporibus/tractatus_3/pars_02/la",
+      "type": "la",
+      "title": "Pars II — Folia 42r–44v",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/tractatus_3/pars_02/la.html",
+      "kicker": "GEOMETOR • piero",
+      "description": "Eius igitur latus reperiendum proponitur.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image": "https://geometor.github.io/piero/quinque_corporibus/tractatus_3/pars_02/0089.g1_300w_79de8165.webp",
+      "image_alt": "Case VIII — Tetrahedron Inscribed in Dodecahedron",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
+      "labels": [
+        "quinque_corporibus-tractatus_3-pars_02-la"
+      ]
+    },
+    "quinque_corporibus/tractatus_3/pars_02/notes": {
+      "id": "quinque_corporibus/tractatus_3/pars_02/notes",
+      "docname": "quinque_corporibus/tractatus_3/pars_02/notes",
+      "type": "notes",
+      "title": "Notes — Part II — Folios 42r–44v",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/tractatus_3/pars_02/notes.html",
+      "kicker": "GEOMETOR • piero",
+      "description": "Icosahedron inscribed in octahedron and dodecahedron, dodecahedron inscribed in icosahedron, and the transition from regular polyhedra to the surface area of the sphere (Cases IX–XV).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image": "https://geometor.github.io/piero/quinque_corporibus/tractatus_3/pars_02/0089.g1_300w_79de8165.webp",
+      "image_alt": "Case VIII — Tetrahedron Inscribed in Dodecahedron",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
+      "labels": [
+        "quinque_corporibus-tractatus_3-pars_02-notes"
+      ]
+    },
+    "quinque_corporibus/tractatus_3/pars_02/summary": {
+      "id": "quinque_corporibus/tractatus_3/pars_02/summary",
+      "docname": "quinque_corporibus/tractatus_3/pars_02/summary",
+      "type": "summary",
+      "title": "Summary — Part II — Folios 42r–44v",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/tractatus_3/pars_02/summary.html",
+      "kicker": "GEOMETOR • piero",
+      "description": "Icosahedron inscribed in octahedron and dodecahedron, dodecahedron inscribed in icosahedron, and the transition from regular polyhedra to the surface area of the sphere (Cases IX–XV).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image": "https://geometor.github.io/piero/quinque_corporibus/tractatus_3/pars_02/0089.g1_300w_79de8165.webp",
+      "image_alt": "Case VIII — Tetrahedron Inscribed in Dodecahedron",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
+      "labels": [
+        "quinque_corporibus-tractatus_3-pars_02-summary"
+      ]
+    },
+    "quinque_corporibus/tractatus_3/pars_03/index": {
+      "id": "quinque_corporibus/tractatus_3/pars_03/index",
+      "docname": "quinque_corporibus/tractatus_3/pars_03/index",
+      "type": "section",
+      "title": "Part III — Folios 45r–49r",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/tractatus_3/pars_03/",
+      "kicker": "GEOMETOR • piero",
+      "description": "Sphere volume and cube-sphere equisurface and equivolume transmutations, spherical segments and frusta, inscribed cones and cylinders, and the closing synthesis of the Third Treatise (Cases XVI–XXIX).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image": "https://geometor.github.io/piero/quinque_corporibus/tractatus_3/pars_03/0096.g1.png",
+      "image_alt": "Case XVII — Sphere Surface Circle (Superficies 154)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
+      "labels": [
+        "quinque_corporibus-tractatus_3-pars_03-en"
+      ]
+    },
+    "quinque_corporibus/tractatus_3/pars_03/la": {
+      "id": "quinque_corporibus/tractatus_3/pars_03/la",
+      "docname": "quinque_corporibus/tractatus_3/pars_03/la",
+      "type": "la",
+      "title": "Pars III — Folia 45r–49r",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/tractatus_3/pars_03/la.html",
+      "kicker": "GEOMETOR • piero",
+      "description": "Reducas speram in quadrum cuius assis est 7. Et per XVIam huius habes quod eiusmodi spere quadratura est 179\\frac{2}{3}. Igitur erit cubi latus radix cuba 179\\frac{2}{3}. Alia ratione potest demonstrari, videlicet cum proportione. Ea enim…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image": "https://geometor.github.io/piero/quinque_corporibus/tractatus_3/pars_03/0095.g1_300w_37cc5caf.webp",
+      "image_alt": "Case XVII — Sphere Surface Circle (Superficies 154)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
+      "labels": [
+        "quinque_corporibus-tractatus_3-pars_03-la"
+      ]
+    },
+    "quinque_corporibus/tractatus_3/pars_03/notes": {
+      "id": "quinque_corporibus/tractatus_3/pars_03/notes",
+      "docname": "quinque_corporibus/tractatus_3/pars_03/notes",
+      "type": "notes",
+      "title": "Notes — Part III — Folios 45r–49r",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/tractatus_3/pars_03/notes.html",
+      "kicker": "GEOMETOR • piero",
+      "description": "Sphere volume and cube-sphere equisurface and equivolume transmutations, spherical segments and frusta, inscribed cones and cylinders, and the closing synthesis of the Third Treatise (Cases XVI–XXIX).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image": "https://geometor.github.io/piero/quinque_corporibus/tractatus_3/pars_03/0095.g1_300w_37cc5caf.webp",
+      "image_alt": "Case XVII — Sphere Surface Circle (Superficies 154)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
+      "labels": [
+        "quinque_corporibus-tractatus_3-pars_03-notes"
+      ]
+    },
+    "quinque_corporibus/tractatus_3/pars_03/summary": {
+      "id": "quinque_corporibus/tractatus_3/pars_03/summary",
+      "docname": "quinque_corporibus/tractatus_3/pars_03/summary",
+      "type": "summary",
+      "title": "Summary — Part III — Folios 45r–49r",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/tractatus_3/pars_03/summary.html",
+      "kicker": "GEOMETOR • piero",
+      "description": "Sphere volume and cube-sphere equisurface and equivolume transmutations, spherical segments and frusta, inscribed cones and cylinders, and the closing synthesis of the Third Treatise (Cases XVI–XXIX).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image": "https://geometor.github.io/piero/quinque_corporibus/tractatus_3/pars_03/0095.g1_300w_37cc5caf.webp",
+      "image_alt": "Case XVII — Sphere Surface Circle (Superficies 154)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
+      "labels": [
+        "quinque_corporibus-tractatus_3-pars_03-summary"
+      ]
+    },
+    "quinque_corporibus/tractatus_3/summary": {
+      "id": "quinque_corporibus/tractatus_3/summary",
+      "docname": "quinque_corporibus/tractatus_3/summary",
+      "type": "summary",
+      "title": "Summary — Third Treatise",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/tractatus_3/summary.html",
+      "kicker": "GEOMETOR • piero",
+      "description": "In the Third Treatise (Tractatus Tertius, ff. 38r–49r, scans 0081–0103, 29 Cases), Piero della Francesca advances beyond inscribing the five regular bodies individually in a sphere (Treatise II) to two deeply interconnected problems…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image_alt": "Summary — Third Treatise",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
+      "labels": [
+        "quinque_corporibus-tractatus_3-summary"
+      ]
+    },
+    "quinque_corporibus/tractatus_4/index": {
+      "id": "quinque_corporibus/tractatus_4/index",
+      "docname": "quinque_corporibus/tractatus_4/index",
+      "type": "part",
+      "title": "Fourth Treatise",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/tractatus_4/",
+      "kicker": "GEOMETOR • piero",
+      "description": "Irregular bodies inscribed in a sphere: the 72-faced sphere, five truncated Archimedean solids, groin cross-vault volume and surface, inscribed spheres in pyramids, bored sphere, barrel frusta, and hydrostatic displacement (Cod. Urb. lat.…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image": "https://geometor.github.io/piero/quinque_corporibus/tractatus_4/pars_01/0104.g1.png",
+      "image_alt": "Fourth Treatise",
+      "featured": 4,
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
+      "labels": [
+        "quinque_corporibus-tractatus_4"
+      ]
+    },
+    "quinque_corporibus/tractatus_4/pars_01/index": {
+      "id": "quinque_corporibus/tractatus_4/pars_01/index",
+      "docname": "quinque_corporibus/tractatus_4/pars_01/index",
+      "type": "section",
+      "title": "Part I — Folios 49v–56r",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/tractatus_4/pars_01/",
+      "kicker": "GEOMETOR • piero",
+      "description": "Opening of the Fourth Treatise with illuminated initial C: the 72-faced polygonal sphere (mazzocchio) and Piero’s pioneering mensuration of five truncated Archimedean solids (truncated icosahedron, dodecahedron, octahedron, cube, and…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image": "https://geometor.github.io/piero/quinque_corporibus/tractatus_4/pars_01/0104.g1.png",
+      "image_alt": "Illuminated Initial C (Tractatus IV)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
+      "labels": [
+        "quinque_corporibus-tractatus_4-pars_01-en"
+      ]
+    },
+    "quinque_corporibus/tractatus_4/pars_01/la": {
+      "id": "quinque_corporibus/tractatus_4/pars_01/la",
+      "docname": "quinque_corporibus/tractatus_4/pars_01/la",
+      "type": "la",
+      "title": "Pars I — Folia 49v–56r",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/tractatus_4/pars_01/la.html",
+      "kicker": "GEOMETOR • piero",
+      "description": "Cum de corporibus regularibus que in sperico corpore locari possunt, et de eorum lateribus, superficiebus et quadraturis et de his que in aliis corporibus locantur dixerimus. Convenire videtur, ut de aliquibus corporibus irregularibus que…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image": "https://geometor.github.io/piero/quinque_corporibus/tractatus_4/pars_01/0104.g1_300w_ab42bcca.webp",
+      "image_alt": "Illuminated Initial C (Tractatus IV)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
+      "labels": [
+        "quinque_corporibus-tractatus_4-pars_01-la"
+      ]
+    },
+    "quinque_corporibus/tractatus_4/pars_01/notes": {
+      "id": "quinque_corporibus/tractatus_4/pars_01/notes",
+      "docname": "quinque_corporibus/tractatus_4/pars_01/notes",
+      "type": "notes",
+      "title": "Notes — Part I — Folios 49v–56r",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/tractatus_4/pars_01/notes.html",
+      "kicker": "GEOMETOR • piero",
+      "description": "Opening of the Fourth Treatise with illuminated initial C: the 72-faced polygonal sphere (mazzocchio) and Piero’s pioneering mensuration of five truncated Archimedean solids (truncated icosahedron, dodecahedron, octahedron, cube, and…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image": "https://geometor.github.io/piero/quinque_corporibus/tractatus_4/pars_01/0104.g1_300w_ab42bcca.webp",
+      "image_alt": "Illuminated Initial C (Tractatus IV)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
+      "labels": [
+        "quinque_corporibus-tractatus_4-pars_01-notes"
+      ]
+    },
+    "quinque_corporibus/tractatus_4/pars_01/summary": {
+      "id": "quinque_corporibus/tractatus_4/pars_01/summary",
+      "docname": "quinque_corporibus/tractatus_4/pars_01/summary",
+      "type": "summary",
+      "title": "Summary — Part I — Folios 49v–56r",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/tractatus_4/pars_01/summary.html",
+      "kicker": "GEOMETOR • piero",
+      "description": "Opening of the Fourth Treatise with illuminated initial C: the 72-faced polygonal sphere (mazzocchio) and Piero’s pioneering mensuration of five truncated Archimedean solids (truncated icosahedron, dodecahedron, octahedron, cube, and…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image": "https://geometor.github.io/piero/quinque_corporibus/tractatus_4/pars_01/0104.g1_300w_ab42bcca.webp",
+      "image_alt": "Illuminated Initial C (Tractatus IV)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
+      "labels": [
+        "quinque_corporibus-tractatus_4-pars_01-summary"
+      ]
+    },
+    "quinque_corporibus/tractatus_4/pars_02/index": {
+      "id": "quinque_corporibus/tractatus_4/pars_02/index",
+      "docname": "quinque_corporibus/tractatus_4/pars_02/index",
+      "type": "section",
+      "title": "Part II — Folios 56v–60v",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/tractatus_4/pars_02/",
+      "kicker": "GEOMETOR • piero",
+      "description": "Bisection of obtuse and scalene triangles through interior points, circumscribing and center-of-gravity constructions, and Piero’s exact Archimedean derivation of the cylindrical cross-vault volume (Cases VII–X).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image": "https://geometor.github.io/piero/quinque_corporibus/tractatus_4/pars_02/0125.g1.png",
+      "image_alt": "Obtuse 2-3-4 Triangle Bisection Diagram (Case VII)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
+      "labels": [
+        "quinque_corporibus-tractatus_4-pars_02-en"
+      ]
+    },
+    "quinque_corporibus/tractatus_4/pars_02/la": {
+      "id": "quinque_corporibus/tractatus_4/pars_02/la",
+      "docname": "quinque_corporibus/tractatus_4/pars_02/la",
+      "type": "la",
+      "title": "Pars II — Folia 56v–60v",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/tractatus_4/pars_02/la.html",
+      "kicker": "GEOMETOR • piero",
+      "description": "1 rem cum 16\\frac{4}{5} deducta 1 re, fit 16 res \\frac{4}{5}, detracto 1 censu 1. Adequa partes, habebis 16 res \\frac{4}{5} equales uni censui et 42 numero. Dimidies res, erit quelibet pars 8\\frac{2}{5}, multiplica in se conficiunt…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image": "https://geometor.github.io/piero/quinque_corporibus/tractatus_4/pars_02/0118.g1_300w_93581396.webp",
+      "image_alt": "Obtuse 2-3-4 Triangle Bisection Diagram (Case VII)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
+      "labels": [
+        "quinque_corporibus-tractatus_4-pars_02-la"
+      ]
+    },
+    "quinque_corporibus/tractatus_4/pars_02/notes": {
+      "id": "quinque_corporibus/tractatus_4/pars_02/notes",
+      "docname": "quinque_corporibus/tractatus_4/pars_02/notes",
+      "type": "notes",
+      "title": "Notes — Part II — Folios 56v–60v",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/tractatus_4/pars_02/notes.html",
+      "kicker": "GEOMETOR • piero",
+      "description": "Bisection of obtuse and scalene triangles through interior points, circumscribing and center-of-gravity constructions, and Piero’s exact Archimedean derivation of the cylindrical cross-vault volume (Cases VII–X).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image": "https://geometor.github.io/piero/quinque_corporibus/tractatus_4/pars_02/0118.g1_300w_93581396.webp",
+      "image_alt": "Obtuse 2-3-4 Triangle Bisection Diagram (Case VII)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
+      "labels": [
+        "quinque_corporibus-tractatus_4-pars_02-notes"
+      ]
+    },
+    "quinque_corporibus/tractatus_4/pars_02/summary": {
+      "id": "quinque_corporibus/tractatus_4/pars_02/summary",
+      "docname": "quinque_corporibus/tractatus_4/pars_02/summary",
+      "type": "summary",
+      "title": "Summary — Part II — Folios 56v–60v",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/tractatus_4/pars_02/summary.html",
+      "kicker": "GEOMETOR • piero",
+      "description": "Bisection of obtuse and scalene triangles through interior points, circumscribing and center-of-gravity constructions, and Piero’s exact Archimedean derivation of the cylindrical cross-vault volume (Cases VII–X).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image": "https://geometor.github.io/piero/quinque_corporibus/tractatus_4/pars_02/0118.g1_300w_93581396.webp",
+      "image_alt": "Obtuse 2-3-4 Triangle Bisection Diagram (Case VII)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
+      "labels": [
+        "quinque_corporibus-tractatus_4-pars_02-summary"
+      ]
+    },
+    "quinque_corporibus/tractatus_4/pars_03/index": {
+      "id": "quinque_corporibus/tractatus_4/pars_03/index",
+      "docname": "quinque_corporibus/tractatus_4/pars_03/index",
+      "type": "section",
+      "title": "Part III — Folios 61r–64v",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/tractatus_4/pars_03/",
+      "kicker": "GEOMETOR • piero",
+      "description": "Concave groin-vault surface area (Case XI), 13-14-15 triangular pyramid circumscribing a sphere (Case XII), obliquely sectioned square pyramid and cone (first Case XIV), and maximal sphere in a triangular pyramid (second Case XIV).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image": "https://geometor.github.io/piero/quinque_corporibus/tractatus_4/pars_03/0129.g1.png",
+      "image_alt": "Case XI — Perspective Groin Cross-Vault (Testudo per Modum Crucis)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
+      "labels": [
+        "quinque_corporibus-tractatus_4-pars_03-en"
+      ]
+    },
+    "quinque_corporibus/tractatus_4/pars_03/la": {
+      "id": "quinque_corporibus/tractatus_4/pars_03/la",
+      "docname": "quinque_corporibus/tractatus_4/pars_03/la",
+      "type": "la",
+      "title": "Pars III — Folia 61r–64v",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/tractatus_4/pars_03/la.html",
+      "kicker": "GEOMETOR • piero",
+      "description": "quod aufertur a columna H per illud foramen brachia 42\\frac{2}{3}.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image": "https://geometor.github.io/piero/quinque_corporibus/tractatus_4/pars_03/0127.g1_300w_fafb7025.webp",
+      "image_alt": "Case XI — Perspective Groin Cross-Vault (Testudo per Modum Crucis)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
+      "labels": [
+        "quinque_corporibus-tractatus_4-pars_03-la"
+      ]
+    },
+    "quinque_corporibus/tractatus_4/pars_03/notes": {
+      "id": "quinque_corporibus/tractatus_4/pars_03/notes",
+      "docname": "quinque_corporibus/tractatus_4/pars_03/notes",
+      "type": "notes",
+      "title": "Notes — Part III — Folios 61r–64v",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/tractatus_4/pars_03/notes.html",
+      "kicker": "GEOMETOR • piero",
+      "description": "Concave groin-vault surface area (Case XI), 13-14-15 triangular pyramid circumscribing a sphere (Case XII), obliquely sectioned square pyramid and cone (first Case XIV), and maximal sphere in a triangular pyramid (second Case XIV).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image": "https://geometor.github.io/piero/quinque_corporibus/tractatus_4/pars_03/0127.g1_300w_fafb7025.webp",
+      "image_alt": "Case XI — Perspective Groin Cross-Vault (Testudo per Modum Crucis)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
+      "labels": [
+        "quinque_corporibus-tractatus_4-pars_03-notes"
+      ]
+    },
+    "quinque_corporibus/tractatus_4/pars_03/summary": {
+      "id": "quinque_corporibus/tractatus_4/pars_03/summary",
+      "docname": "quinque_corporibus/tractatus_4/pars_03/summary",
+      "type": "summary",
+      "title": "Summary — Part III — Folios 61r–64v",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/tractatus_4/pars_03/summary.html",
+      "kicker": "GEOMETOR • piero",
+      "description": "Concave groin-vault surface area (Case XI), 13-14-15 triangular pyramid circumscribing a sphere (Case XII), obliquely sectioned square pyramid and cone (first Case XIV), and maximal sphere in a triangular pyramid (second Case XIV).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image": "https://geometor.github.io/piero/quinque_corporibus/tractatus_4/pars_03/0127.g1_300w_fafb7025.webp",
+      "image_alt": "Case XI — Perspective Groin Cross-Vault (Testudo per Modum Crucis)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
+      "labels": [
+        "quinque_corporibus-tractatus_4-pars_03-summary"
+      ]
+    },
+    "quinque_corporibus/tractatus_4/pars_04/index": {
+      "id": "quinque_corporibus/tractatus_4/pars_04/index",
+      "docname": "quinque_corporibus/tractatus_4/pars_04/index",
+      "type": "section",
+      "title": "Part IV — Folios 65r–68r",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/tractatus_4/pars_04/",
+      "kicker": "GEOMETOR • piero",
+      "description": "Closing problems of the Fourth Treatise: the cylindrically bored sphere (Case XV), double-frustum wine barrel (Case XVI), hydrostatic displacement of a nude statue (Case XVII), and determining triangle sides from base and incircle (Case…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image": "https://geometor.github.io/piero/quinque_corporibus/tractatus_4/pars_04/0136.g1.png",
+      "image_alt": "Bored Sphere Cross-Section Sketch (Tr. IV, Case XV, f. 65r)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
+      "labels": [
+        "quinque_corporibus-tractatus_4-pars_04-en"
+      ]
+    },
+    "quinque_corporibus/tractatus_4/pars_04/la": {
+      "id": "quinque_corporibus/tractatus_4/pars_04/la",
+      "docname": "quinque_corporibus/tractatus_4/pars_04/la",
+      "type": "la",
+      "title": "Pars IV — Folia 65r–68r",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/tractatus_4/pars_04/la.html",
+      "kicker": "GEOMETOR • piero",
+      "description": "Tu scis quod BE. est .6. quod potest .36. et FE. est .4. et potest 16, quod iunctum cum .36. facit .52. Tanta est vis BF. que iuncta cum potentia .AF. que est 256. facit .308. et radix .308. est .AB. Et latus .AC. potest quantum potest…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image": "https://geometor.github.io/piero/quinque_corporibus/tractatus_4/pars_04/0135.g1_300w_31dffbf6.webp",
+      "image_alt": "Bored Sphere Cross-Section Sketch (Tr. IV, Case XV, f. 65r)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
+      "labels": [
+        "quinque_corporibus-tractatus_4-pars_04-la"
+      ]
+    },
+    "quinque_corporibus/tractatus_4/pars_04/notes": {
+      "id": "quinque_corporibus/tractatus_4/pars_04/notes",
+      "docname": "quinque_corporibus/tractatus_4/pars_04/notes",
+      "type": "notes",
+      "title": "Notes — Part IV — Folios 65r–68r",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/tractatus_4/pars_04/notes.html",
+      "kicker": "GEOMETOR • piero",
+      "description": "Closing problems of the Fourth Treatise: the cylindrically bored sphere (Case XV), double-frustum wine barrel (Case XVI), hydrostatic displacement of a nude statue (Case XVII), and determining triangle sides from base and incircle (Case…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image": "https://geometor.github.io/piero/quinque_corporibus/tractatus_4/pars_04/0135.g1_300w_31dffbf6.webp",
+      "image_alt": "Bored Sphere Cross-Section Sketch (Tr. IV, Case XV, f. 65r)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
+      "labels": [
+        "quinque_corporibus-tractatus_4-pars_04-notes"
+      ]
+    },
+    "quinque_corporibus/tractatus_4/pars_04/summary": {
+      "id": "quinque_corporibus/tractatus_4/pars_04/summary",
+      "docname": "quinque_corporibus/tractatus_4/pars_04/summary",
+      "type": "summary",
+      "title": "Summary — Part IV — Folios 65r–68r",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/tractatus_4/pars_04/summary.html",
+      "kicker": "GEOMETOR • piero",
+      "description": "Closing problems of the Fourth Treatise: the cylindrically bored sphere (Case XV), double-frustum wine barrel (Case XVI), hydrostatic displacement of a nude statue (Case XVII), and determining triangle sides from base and incircle (Case…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image": "https://geometor.github.io/piero/quinque_corporibus/tractatus_4/pars_04/0135.g1_300w_31dffbf6.webp",
+      "image_alt": "Bored Sphere Cross-Section Sketch (Tr. IV, Case XV, f. 65r)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
+      "labels": [
+        "quinque_corporibus-tractatus_4-pars_04-summary"
+      ]
+    },
+    "quinque_corporibus/tractatus_4/summary": {
+      "id": "quinque_corporibus/tractatus_4/summary",
+      "docname": "quinque_corporibus/tractatus_4/summary",
+      "type": "summary",
+      "title": "Summary — Fourth Treatise",
+      "url": "https://geometor.github.io/piero/quinque_corporibus/tractatus_4/summary.html",
+      "kicker": "GEOMETOR • piero",
+      "description": "The Fourth Treatise (Tractatus Quartus: De Corporibus irregularibus, Cod. Urb. lat. 632, ff. 49v–68r; scans 0104–0141; Mancini 1915, pp. 558–580; Pacioli 1509, scans 0121–0136) brings Piero della Francesca’s Libellus to its most original…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
+      "image_alt": "Summary — Fourth Treatise",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
+      "labels": [
+        "quinque_corporibus-tractatus_4-summary"
       ]
     },
     "sources/index": {
@@ -382,8 +1902,77 @@
     "connect": "connect",
     "persons": "people/index",
     "person-piero": "people/piero",
+    "quinque_corporibus-epistola-en": "quinque_corporibus/epistola/index",
+    "quinque_corporibus-epistola-la": "quinque_corporibus/epistola/la",
+    "quinque_corporibus-epistola-notes": "quinque_corporibus/epistola/notes",
+    "quinque_corporibus-epistola-summary": "quinque_corporibus/epistola/summary",
     "quinque_corporibus-index": "quinque_corporibus/index",
+    "quinque_corporibus-summary": "quinque_corporibus/summary",
     "quinque_corporibus-title-la": "quinque_corporibus/title-la",
+    "quinque_corporibus-tractatus_1": "quinque_corporibus/tractatus_1/index",
+    "quinque_corporibus-tractatus_1-pars_01-en": "quinque_corporibus/tractatus_1/pars_01/index",
+    "quinque_corporibus-tractatus_1-pars_01-la": "quinque_corporibus/tractatus_1/pars_01/la",
+    "quinque_corporibus-tractatus_1-pars_01-notes": "quinque_corporibus/tractatus_1/pars_01/notes",
+    "quinque_corporibus-tractatus_1-pars_01-summary": "quinque_corporibus/tractatus_1/pars_01/summary",
+    "quinque_corporibus-tractatus_1-pars_02-en": "quinque_corporibus/tractatus_1/pars_02/index",
+    "quinque_corporibus-tractatus_1-pars_02-la": "quinque_corporibus/tractatus_1/pars_02/la",
+    "quinque_corporibus-tractatus_1-pars_02-notes": "quinque_corporibus/tractatus_1/pars_02/notes",
+    "quinque_corporibus-tractatus_1-pars_02-summary": "quinque_corporibus/tractatus_1/pars_02/summary",
+    "quinque_corporibus-tractatus_1-pars_03-en": "quinque_corporibus/tractatus_1/pars_03/index",
+    "quinque_corporibus-tractatus_1-pars_03-la": "quinque_corporibus/tractatus_1/pars_03/la",
+    "quinque_corporibus-tractatus_1-pars_03-notes": "quinque_corporibus/tractatus_1/pars_03/notes",
+    "quinque_corporibus-tractatus_1-pars_03-summary": "quinque_corporibus/tractatus_1/pars_03/summary",
+    "quinque_corporibus-tractatus_1-pars_04-en": "quinque_corporibus/tractatus_1/pars_04/index",
+    "quinque_corporibus-tractatus_1-pars_04-la": "quinque_corporibus/tractatus_1/pars_04/la",
+    "quinque_corporibus-tractatus_1-pars_04-notes": "quinque_corporibus/tractatus_1/pars_04/notes",
+    "quinque_corporibus-tractatus_1-pars_04-summary": "quinque_corporibus/tractatus_1/pars_04/summary",
+    "quinque_corporibus-tractatus_1-summary": "quinque_corporibus/tractatus_1/summary",
+    "quinque_corporibus-tractatus_2": "quinque_corporibus/tractatus_2/index",
+    "quinque_corporibus-tractatus_2-pars_01-en": "quinque_corporibus/tractatus_2/pars_01/index",
+    "quinque_corporibus-tractatus_2-pars_01-la": "quinque_corporibus/tractatus_2/pars_01/la",
+    "quinque_corporibus-tractatus_2-pars_01-notes": "quinque_corporibus/tractatus_2/pars_01/notes",
+    "quinque_corporibus-tractatus_2-pars_01-summary": "quinque_corporibus/tractatus_2/pars_01/summary",
+    "quinque_corporibus-tractatus_2-pars_02-en": "quinque_corporibus/tractatus_2/pars_02/index",
+    "quinque_corporibus-tractatus_2-pars_02-la": "quinque_corporibus/tractatus_2/pars_02/la",
+    "quinque_corporibus-tractatus_2-pars_02-notes": "quinque_corporibus/tractatus_2/pars_02/notes",
+    "quinque_corporibus-tractatus_2-pars_02-summary": "quinque_corporibus/tractatus_2/pars_02/summary",
+    "quinque_corporibus-tractatus_2-pars_03-en": "quinque_corporibus/tractatus_2/pars_03/index",
+    "quinque_corporibus-tractatus_2-pars_03-la": "quinque_corporibus/tractatus_2/pars_03/la",
+    "quinque_corporibus-tractatus_2-pars_03-notes": "quinque_corporibus/tractatus_2/pars_03/notes",
+    "quinque_corporibus-tractatus_2-pars_03-summary": "quinque_corporibus/tractatus_2/pars_03/summary",
+    "quinque_corporibus-tractatus_2-summary": "quinque_corporibus/tractatus_2/summary",
+    "quinque_corporibus-tractatus_3": "quinque_corporibus/tractatus_3/index",
+    "quinque_corporibus-tractatus_3-pars_01-en": "quinque_corporibus/tractatus_3/pars_01/index",
+    "quinque_corporibus-tractatus_3-pars_01-la": "quinque_corporibus/tractatus_3/pars_01/la",
+    "quinque_corporibus-tractatus_3-pars_01-notes": "quinque_corporibus/tractatus_3/pars_01/notes",
+    "quinque_corporibus-tractatus_3-pars_01-summary": "quinque_corporibus/tractatus_3/pars_01/summary",
+    "quinque_corporibus-tractatus_3-pars_02-en": "quinque_corporibus/tractatus_3/pars_02/index",
+    "quinque_corporibus-tractatus_3-pars_02-la": "quinque_corporibus/tractatus_3/pars_02/la",
+    "quinque_corporibus-tractatus_3-pars_02-notes": "quinque_corporibus/tractatus_3/pars_02/notes",
+    "quinque_corporibus-tractatus_3-pars_02-summary": "quinque_corporibus/tractatus_3/pars_02/summary",
+    "quinque_corporibus-tractatus_3-pars_03-en": "quinque_corporibus/tractatus_3/pars_03/index",
+    "quinque_corporibus-tractatus_3-pars_03-la": "quinque_corporibus/tractatus_3/pars_03/la",
+    "quinque_corporibus-tractatus_3-pars_03-notes": "quinque_corporibus/tractatus_3/pars_03/notes",
+    "quinque_corporibus-tractatus_3-pars_03-summary": "quinque_corporibus/tractatus_3/pars_03/summary",
+    "quinque_corporibus-tractatus_3-summary": "quinque_corporibus/tractatus_3/summary",
+    "quinque_corporibus-tractatus_4": "quinque_corporibus/tractatus_4/index",
+    "quinque_corporibus-tractatus_4-pars_01-en": "quinque_corporibus/tractatus_4/pars_01/index",
+    "quinque_corporibus-tractatus_4-pars_01-la": "quinque_corporibus/tractatus_4/pars_01/la",
+    "quinque_corporibus-tractatus_4-pars_01-notes": "quinque_corporibus/tractatus_4/pars_01/notes",
+    "quinque_corporibus-tractatus_4-pars_01-summary": "quinque_corporibus/tractatus_4/pars_01/summary",
+    "quinque_corporibus-tractatus_4-pars_02-en": "quinque_corporibus/tractatus_4/pars_02/index",
+    "quinque_corporibus-tractatus_4-pars_02-la": "quinque_corporibus/tractatus_4/pars_02/la",
+    "quinque_corporibus-tractatus_4-pars_02-notes": "quinque_corporibus/tractatus_4/pars_02/notes",
+    "quinque_corporibus-tractatus_4-pars_02-summary": "quinque_corporibus/tractatus_4/pars_02/summary",
+    "quinque_corporibus-tractatus_4-pars_03-en": "quinque_corporibus/tractatus_4/pars_03/index",
+    "quinque_corporibus-tractatus_4-pars_03-la": "quinque_corporibus/tractatus_4/pars_03/la",
+    "quinque_corporibus-tractatus_4-pars_03-notes": "quinque_corporibus/tractatus_4/pars_03/notes",
+    "quinque_corporibus-tractatus_4-pars_03-summary": "quinque_corporibus/tractatus_4/pars_03/summary",
+    "quinque_corporibus-tractatus_4-pars_04-en": "quinque_corporibus/tractatus_4/pars_04/index",
+    "quinque_corporibus-tractatus_4-pars_04-la": "quinque_corporibus/tractatus_4/pars_04/la",
+    "quinque_corporibus-tractatus_4-pars_04-notes": "quinque_corporibus/tractatus_4/pars_04/notes",
+    "quinque_corporibus-tractatus_4-pars_04-summary": "quinque_corporibus/tractatus_4/pars_04/summary",
+    "quinque_corporibus-tractatus_4-summary": "quinque_corporibus/tractatus_4/summary",
     "sources": "sources/index",
     "source-vatican-urb-lat-632": "sources/vatican-urb-lat-632",
     "usage": "usage/index"
