@@ -18,6 +18,7 @@
 :description: Dedicated to Guidobaldo da Montefeltro, Duke of Urbino, uniting plane polygon chords, the five regular bodies inscribed in a sphere, mutual polyhedral inscriptions, five truncated Archimedean solids, and the bicylinder cross-vault.
 :excerpt: Piero della Francesca’s foundational Renaissance treatise uniting classical Euclidean stereometry with abacus radical algebra, mutual Platonic inscriptions, and Archimedean solids.
 :card_image: quinque_corporibus/tractatus_1/pars_01/0009.g1.png
+:media_style: dark-plate
 
 .. _quinque_corporibus-index:
 
