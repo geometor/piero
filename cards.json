@@ -425,14 +425,7 @@
       "description": "Prohemium (ff. 1r–1v) — Ad illustrissimum et excelsum principem Guidonem Ubaldinum Urbini Ducem, Petri Burgensis pictoris Prohemium.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/piero/_static/medallion.svg",
-      "image": "https://geometor.github.io/piero/quinque_corporibus/0001.g1_300w_03c8a4bb.webp",
-      "image_thumb": "https://geometor.github.io/piero/_thumbs/0001_g1_300w_03c8a4bb_thumb_d9cf3a4c76.webp",
-      "image_thumb_width": 209,
-      "image_thumb_height": 300,
-      "image_hero": "https://geometor.github.io/piero/_thumbs/0001_g1_300w_03c8a4bb_hero_d1e5367007.webp",
-      "image_hero_width": 209,
-      "image_hero_height": 300,
-      "image_alt": "Vatican Cod. Urb. lat. 632 crimson morocco leather front binding",
+      "image_alt": "Libellus de Quinque Corporibus Regularibus",
       "facets": {
         "author": "Petrus Pictor Burgensis (Piero della Francesca)",
         "languages": [
